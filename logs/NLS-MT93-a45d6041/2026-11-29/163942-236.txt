@@ -1,0 +1,46 @@
+# pushed 2026-11-29 16:39:42.236 (scheduled)
+# app=2.3 (build 14) device=Newland NLS-MT93 display=MT93-GL_V2.10.010_113007 android=13 (sdk 33) server=http://164.52.223.163:4636 location=TITLI FASHIONS SURAT
+# bytes 8266..11828
+
+2026-11-29 16:38:45.178  I  UhfSession: UHF reader powered down: app moved to the background
+11-29 16:38:48.538 16091 16091 E SurfaceSyncer: Failed to find sync for id=0
+11-29 16:38:48.538 16091 16091 E SurfaceSyncer: Failed to find sync for id=1
+11-29 16:38:48.538 16091 16091 E SurfaceSyncer: Failed to find sync for id=2
+11-29 16:38:48.538 16091 16091 E SurfaceSyncer: Failed to find sync for id=3
+11-29 16:38:48.538 16091 16091 E SurfaceSyncer: Failed to find sync for id=4
+11-29 16:38:50.761 16091 16124 W Parcel  : Expecting binder but got null!
+2026-11-29 16:38:50.996  W  UhfSession: Could not power up the UHF reader
+2026-11-29 16:38:53.659  I  UhfSession: UHF reader powered up
+11-29 16:38:57.537 16091 16124 W Parcel  : Expecting binder but got null!
+11-29 16:39:15.950 16091 16124 W Parcel  : Expecting binder but got null!
+11-29 16:39:16.305 16091 16091 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+2026-11-29 16:39:19.324  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-11-29 16:39:19.423  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+11-29 16:39:20.278 16091 16124 W Parcel  : Expecting binder but got null!
+2026-11-29 16:39:23.537  I  SerialService: 'VFH-3007': server holds 2 RFID(s) [1, 2]; taking the lowest free serial 3 (VFH30070003)
+11-29 16:39:25.644 16091 16124 W Parcel  : Expecting binder but got null!
+11-29 16:39:28.042 16091 16091 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+2026-11-29 16:39:29.117  I  SerialService: 'VFH-3007': server holds 2 RFID(s) [1, 2]; taking the lowest free serial 3 (VFH30070003)
+2026-11-29 16:39:32.344  I  SerialService: 'VFH-3007': server holds 2 RFID(s) [1, 2]; taking the lowest free serial 3 (VFH30070003)
+2026-11-29 16:39:33.496  I  Registration: Upload accepted for VFH30070003: HTTP 200 {"updated":1,"tags":[{"id":10455,"epc":"VFH30070003","itemCode":"VFH-3007","serialNo":3}]}
+2026-11-29 16:39:33.715  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-11-29 16:39:33.966  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-11-29 16:39:33.969  I  Registration: Uploaded 1 tag(s); 2 still pending
+2026-11-29 16:39:41.320  I  SerialService: 'VFH-3007': server holds 3 RFID(s) [1, 2, 3]; taking the lowest free serial 4 (VFH30070004)
+2026-11-29 16:39:42.075  I  Registration: Upload accepted for VFH30070004: HTTP 200 {"updated":1,"tags":[{"id":10456,"epc":"VFH30070004","itemCode":"VFH-3007","serialNo":4}]}
