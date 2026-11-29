@@ -1,0 +1,432 @@
+# pushed 2026-11-29 18:52:29.549 (backgrounded)
+# app=2.3 (build 14) device=Newland NLS-MT93 display=MT93-GL_V2.10.010_113007 android=13 (sdk 33) server=http://164.52.223.163:4636 location=TITLI FASHIONS SURAT
+# bytes 178636..237755
+
+11-29 18:45:50.298 16091 16124 W Parcel  : Expecting binder but got null!
+11-29 18:45:54.395 16091 16091 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+11-29 18:45:57.375 16091 16124 W Parcel  : Expecting binder but got null!
+11-29 18:46:01.132 16091 16091 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+2026-11-29 18:46:01.386  I  SerialService: 'JIMI-7032': GET http://164.52.223.163:4636/api/device/products/mapped?search=JIMI-7032 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-29 18:46:01.554  I  SerialService: 'JIMI-7032': GET http://164.52.223.163:4636/api/device/products/mapped?search=JIMI-7032&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-29 18:46:01.808  I  SerialService: 'JIMI-7032': GET http://164.52.223.163:4636/api/device/products/mapped?search=JIMI-7032&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-29 18:46:02.030  I  SerialService: 'JIMI-7032': GET http://164.52.223.163:4636/api/device/products/mapped?search=JIMI-7032&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-29 18:46:02.056  I  SerialService: 'JIMI-7032': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-11-29 18:46:02.057  I  SerialService: 'JIMI-7032': server holds 0 RFID(s); taking the lowest free serial 1 (JIMI70320001)
+2026-11-29 18:46:05.111  I  SerialService: 'JIMI-7032': GET http://164.52.223.163:4636/api/device/products/mapped?search=JIMI-7032 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-29 18:46:05.643  I  SerialService: 'JIMI-7032': GET http://164.52.223.163:4636/api/device/products/mapped?search=JIMI-7032&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-29 18:46:05.819  I  SerialService: 'JIMI-7032': GET http://164.52.223.163:4636/api/device/products/mapped?search=JIMI-7032&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-29 18:46:06.026  I  SerialService: 'JIMI-7032': GET http://164.52.223.163:4636/api/device/products/mapped?search=JIMI-7032&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-29 18:46:06.049  I  SerialService: 'JIMI-7032': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-11-29 18:46:06.050  I  SerialService: 'JIMI-7032': server holds 0 RFID(s); taking the lowest free serial 1 (JIMI70320001)
+2026-11-29 18:46:07.789  I  Registration: Upload accepted for JIMI70320001: HTTP 200 {"updated":1,"tags":[{"id":10490,"epc":"JIMI70320001","itemCode":"JIMI-7032","serialNo":1}]}
+2026-11-29 18:46:07.972  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-11-29 18:46:08.110  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-11-29 18:46:08.112  I  Registration: Uploaded 1 tag(s); 2 still pending
+11-29 18:46:10.214 16091 16360 E BufferQueueProducer: [SurfaceView[com.poxo.tittlifashionapplication/com.poxo.tittlifashionapplication.ui.registration.RegistrationActivity]#147(BLAST Consumer)147](id:3edb0000009b,api:4,p:1169,c:16091) cancelBuffer: BufferQueue has been abandoned
+11-29 18:46:10.215 16091 17597 E BufferQueueProducer: [SurfaceView[com.poxo.tittlifashionapplication/com.poxo.tittlifashionapplication.ui.registration.RegistrationActivity]#147(BLAST Consumer)147](id:3edb0000009b,api:4,p:1169,c:16091) cancelBuffer: BufferQueue has been abandoned
+11-29 18:46:10.216 16091 17597 E BufferQueueProducer: [SurfaceView[com.poxo.tittlifashionapplication/com.poxo.tittlifashionapplication.ui.registration.RegistrationActivity]#147(BLAST Consumer)147](id:3edb0000009b,api:4,p:1169,c:16091) cancelBuffer: BufferQueue has been abandoned
+11-29 18:46:10.217 16091 17597 E BufferQueueProducer: [SurfaceView[com.poxo.tittlifashionapplication/com.poxo.tittlifashionapplication.ui.registration.RegistrationActivity]#147(BLAST Consumer)147](id:3edb0000009b,api:4,p:1169,c:16091) cancelBuffer: BufferQueue has been abandoned
+11-29 18:46:11.203 16091 16124 W Parcel  : Expecting binder but got null!
+11-29 18:46:17.604 16091 16124 W Parcel  : Expecting binder but got null!
+11-29 18:46:18.650 16091 16107 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+11-29 18:46:18.650 16091 16107 W System  : A resource failed to call SQLiteConnection.close. 
+11-29 18:46:18.651 16091 16107 W System  : A resource failed to call SQLiteConnectionPool.close. 
+11-29 18:46:18.651 16091 16107 W System  : A resource failed to call close. 
+11-29 18:46:18.656 16091 16107 W System  : A resource failed to call CursorWindow.close. 
+11-29 18:46:18.656 16091 16107 W System  : A resource failed to call AbstractCursor.close. 
+11-29 18:46:18.657 16091 16107 W System  : A resource failed to call CursorWindow.close. 
+11-29 18:46:18.657 16091 16107 W System  : A resource failed to call AbstractCursor.close. 
+11-29 18:46:18.667 16091 16107 W System  : A resource failed to call CursorWindow.close. 
+11-29 18:46:18.667 16091 16107 W System  : A resource failed to call AbstractCursor.close. 
+2026-11-29 18:46:19.754  I  ProductSync: unmapped for location 1 needed 7 page(s): 1246 row(s), server reported 1246
+2026-11-29 18:46:19.960  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-11-29 18:46:20.067  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+11-29 18:46:21.493 16091 16124 W Parcel  : Expecting binder but got null!
+11-29 18:46:28.932 16091 16124 W Parcel  : Expecting binder but got null!
+11-29 18:46:32.324 16091 16107 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+11-29 18:46:32.324 16091 16107 W System  : A resource failed to call SQLiteConnection.close. 
+11-29 18:46:32.325 16091 16107 W System  : A resource failed to call SQLiteConnectionPool.close. 
+11-29 18:46:32.325 16091 16107 W System  : A resource failed to call close. 
+11-29 18:46:32.326 16091 16107 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+11-29 18:46:32.326 16091 16107 W System  : A resource failed to call SQLiteConnection.close. 
+11-29 18:46:32.327 16091 16107 W System  : A resource failed to call SQLiteConnectionPool.close. 
+11-29 18:46:32.327 16091 16107 W System  : A resource failed to call close. 
+11-29 18:46:33.857 16091 16107 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+11-29 18:46:33.857 16091 16107 W System  : A resource failed to call SQLiteConnection.close. 
+11-29 18:46:33.858 16091 16107 W System  : A resource failed to call SQLiteConnectionPool.close. 
+11-29 18:46:33.858 16091 16107 W System  : A resource failed to call close. 
+2026-11-29 18:46:38.344  I  SerialService: 'JIMI-7196': GET http://164.52.223.163:4636/api/device/products/mapped?search=JIMI-7196 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-29 18:46:38.548  I  SerialService: 'JIMI-7196': GET http://164.52.223.163:4636/api/device/products/mapped?search=JIMI-7196&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-29 18:46:38.733  I  SerialService: 'JIMI-7196': GET http://164.52.223.163:4636/api/device/products/mapped?search=JIMI-7196&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-29 18:46:38.997  I  SerialService: 'JIMI-7196': GET http://164.52.223.163:4636/api/device/products/mapped?search=JIMI-7196&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-29 18:46:39.024  I  SerialService: 'JIMI-7196': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-11-29 18:46:39.025  I  SerialService: 'JIMI-7196': server holds 0 RFID(s); taking the lowest free serial 1 (JIMI71960001)
+2026-11-29 18:46:40.288  I  SerialService: 'JIMI-7196': GET http://164.52.223.163:4636/api/device/products/mapped?search=JIMI-7196 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-29 18:46:40.758  I  SerialService: 'JIMI-7196': GET http://164.52.223.163:4636/api/device/products/mapped?search=JIMI-7196&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-29 18:46:40.932  I  SerialService: 'JIMI-7196': GET http://164.52.223.163:4636/api/device/products/mapped?search=JIMI-7196&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-29 18:46:41.182  I  SerialService: 'JIMI-7196': GET http://164.52.223.163:4636/api/device/products/mapped?search=JIMI-7196&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-29 18:46:41.206  I  SerialService: 'JIMI-7196': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-11-29 18:46:41.207  I  SerialService: 'JIMI-7196': server holds 0 RFID(s); taking the lowest free serial 1 (JIMI71960001)
+2026-11-29 18:46:41.872  I  Registration: Upload accepted for JIMI71960001: HTTP 200 {"updated":1,"tags":[{"id":10491,"epc":"JIMI71960001","itemCode":"JIMI-7196","serialNo":1}]}
+2026-11-29 18:46:42.068  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-11-29 18:46:42.255  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-11-29 18:46:42.257  I  Registration: Uploaded 1 tag(s); 2 still pending
+11-29 18:46:49.390 16091 16124 W Parcel  : Expecting binder but got null!
+11-29 18:46:53.659 16091 16124 W Parcel  : Expecting binder but got null!
+11-29 18:46:59.086 16091 16091 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+2026-11-29 18:46:59.681  I  SerialService: 'JIMI-7107-XXL': GET http://164.52.223.163:4636/api/device/products/mapped?search=JIMI-7107-XXL -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-29 18:46:59.840  I  SerialService: 'JIMI-7107-XXL': GET http://164.52.223.163:4636/api/device/products/mapped?search=JIMI-7107-XXL&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-29 18:47:00.001  I  SerialService: 'JIMI-7107-XXL': GET http://164.52.223.163:4636/api/device/products/mapped?search=JIMI-7107-XXL&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-29 18:47:00.328  I  SerialService: 'JIMI-7107-XXL': GET http://164.52.223.163:4636/api/device/products/mapped?search=JIMI-7107-XXL&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-29 18:47:00.357  I  SerialService: 'JIMI-7107-XXL': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-11-29 18:47:00.358  I  SerialService: 'JIMI-7107-XXL': server holds 0 RFID(s); taking the lowest free serial 1 (JIMI7107XXL0001)
+2026-11-29 18:47:05.214  I  SerialService: 'JIMI-7107-XXL': GET http://164.52.223.163:4636/api/device/products/mapped?search=JIMI-7107-XXL -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-29 18:47:05.391  I  SerialService: 'JIMI-7107-XXL': GET http://164.52.223.163:4636/api/device/products/mapped?search=JIMI-7107-XXL&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-29 18:47:05.601  I  SerialService: 'JIMI-7107-XXL': GET http://164.52.223.163:4636/api/device/products/mapped?search=JIMI-7107-XXL&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-29 18:47:05.770  I  SerialService: 'JIMI-7107-XXL': GET http://164.52.223.163:4636/api/device/products/mapped?search=JIMI-7107-XXL&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-29 18:47:05.802  I  SerialService: 'JIMI-7107-XXL': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-11-29 18:47:05.803  I  SerialService: 'JIMI-7107-XXL': server holds 0 RFID(s); taking the lowest free serial 1 (JIMI7107XXL0001)
+2026-11-29 18:47:07.894  W  Registration: Write failed: Write Failed after 3 attempts. Keep tag close and try again.
+11-29 18:47:11.752 16091 16124 W Parcel  : Expecting binder but got null!
+11-29 18:47:12.153 16091 16091 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+11-29 18:47:13.236 16091 16107 W System  : A resource failed to call CursorWindow.close. 
+11-29 18:47:13.236 16091 16107 W System  : A resource failed to call AbstractCursor.close. 
+11-29 18:47:13.238 16091 16107 W System  : A resource failed to call CursorWindow.close. 
+11-29 18:47:13.238 16091 16107 W System  : A resource failed to call AbstractCursor.close. 
+11-29 18:47:13.252 16091 16107 W System  : A resource failed to call CursorWindow.close. 
+11-29 18:47:13.252 16091 16107 W System  : A resource failed to call AbstractCursor.close. 
+11-29 18:47:13.252 16091 16107 W System  : A resource failed to call CursorWindow.close. 
+11-29 18:47:13.252 16091 16107 W System  : A resource failed to call AbstractCursor.close. 
+11-29 18:47:13.252 16091 16107 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+11-29 18:47:13.252 16091 16107 W System  : A resource failed to call SQLiteConnection.close. 
+11-29 18:47:13.253 16091 16107 W System  : A resource failed to call SQLiteConnectionPool.close. 
+11-29 18:47:13.253 16091 16107 W System  : A resource failed to call close. 
+2026-11-29 18:47:15.224  I  SerialService: 'JIMI-7107-XXL': GET http://164.52.223.163:4636/api/device/products/mapped?search=JIMI-7107-XXL -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-29 18:47:15.403  I  SerialService: 'JIMI-7107-XXL': GET http://164.52.223.163:4636/api/device/products/mapped?search=JIMI-7107-XXL&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-29 18:47:15.732  I  SerialService: 'JIMI-7107-XXL': GET http://164.52.223.163:4636/api/device/products/mapped?search=JIMI-7107-XXL&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-29 18:47:16.034  I  SerialService: 'JIMI-7107-XXL': GET http://164.52.223.163:4636/api/device/products/mapped?search=JIMI-7107-XXL&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-29 18:47:16.062  I  SerialService: 'JIMI-7107-XXL': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-11-29 18:47:16.063  I  SerialService: 'JIMI-7107-XXL': server holds 0 RFID(s); taking the lowest free serial 1 (JIMI7107XXL0001)
+2026-11-29 18:47:16.597  I  Registration: Upload accepted for JIMI7107XXL0001: HTTP 200 {"updated":1,"tags":[{"id":10492,"epc":"JIMI7107XXL0001","itemCode":"JIMI-7107-XXL","serialNo":1}]}
+2026-11-29 18:47:16.707  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-11-29 18:47:16.816  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-11-29 18:47:16.819  I  Registration: Uploaded 1 tag(s); 2 still pending
+11-29 18:47:31.675 16091 16107 W System  : A resource failed to call CursorWindow.close. 
+11-29 18:47:31.675 16091 16107 W System  : A resource failed to call AbstractCursor.close. 
+2026-11-29 18:48:27.860  I  UhfSession: UHF reader powered down: app moved to the background
+11-29 18:49:13.917 16091 16091 E SurfaceSyncer: Failed to find sync for id=0
+11-29 18:49:13.917 16091 16091 E SurfaceSyncer: Failed to find sync for id=1
+11-29 18:49:14.531 16091 16124 W Parcel  : Expecting binder but got null!
+2026-11-29 18:49:17.787  I  UhfSession: UHF reader powered up
+11-29 18:49:19.396 16091 16124 W Parcel  : Expecting binder but got null!
+2026-11-29 18:49:24.908  I  SerialService: 'JIMI-1747': GET http://164.52.223.163:4636/api/device/products/mapped?search=JIMI-1747 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-29 18:49:25.072  I  SerialService: 'JIMI-1747': GET http://164.52.223.163:4636/api/device/products/mapped?search=JIMI-1747&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-29 18:49:25.245  I  SerialService: 'JIMI-1747': GET http://164.52.223.163:4636/api/device/products/mapped?search=JIMI-1747&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-29 18:49:25.425  I  SerialService: 'JIMI-1747': GET http://164.52.223.163:4636/api/device/products/mapped?search=JIMI-1747&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-29 18:49:25.450  I  SerialService: 'JIMI-1747': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-11-29 18:49:25.452  I  SerialService: 'JIMI-1747': server holds 0 RFID(s); taking the lowest free serial 1 (JIMI17470001)
+2026-11-29 18:49:26.987  I  SerialService: 'JIMI-1747': GET http://164.52.223.163:4636/api/device/products/mapped?search=JIMI-1747 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-29 18:49:27.173  I  SerialService: 'JIMI-1747': GET http://164.52.223.163:4636/api/device/products/mapped?search=JIMI-1747&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-29 18:49:27.395  I  SerialService: 'JIMI-1747': GET http://164.52.223.163:4636/api/device/products/mapped?search=JIMI-1747&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-29 18:49:27.596  I  SerialService: 'JIMI-1747': GET http://164.52.223.163:4636/api/device/products/mapped?search=JIMI-1747&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-29 18:49:27.623  I  SerialService: 'JIMI-1747': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-11-29 18:49:27.624  I  SerialService: 'JIMI-1747': server holds 0 RFID(s); taking the lowest free serial 1 (JIMI17470001)
+2026-11-29 18:49:28.412  I  Registration: Upload accepted for JIMI17470001: HTTP 200 {"updated":1,"tags":[{"id":10493,"epc":"JIMI17470001","itemCode":"JIMI-1747","serialNo":1}]}
+2026-11-29 18:49:28.525  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-11-29 18:49:28.631  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-11-29 18:49:28.634  I  Registration: Uploaded 1 tag(s); 2 still pending
+11-29 18:49:37.464 16091 16124 W Parcel  : Expecting binder but got null!
+11-29 18:49:41.705 16091 16124 W Parcel  : Expecting binder but got null!
+2026-11-29 18:49:44.656  I  SerialService: 'JIMI-7112-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=JIMI-7112-XL -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-29 18:49:44.827  I  SerialService: 'JIMI-7112-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=JIMI-7112-XL&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-29 18:49:44.999  I  SerialService: 'JIMI-7112-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=JIMI-7112-XL&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-29 18:49:45.185  I  SerialService: 'JIMI-7112-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=JIMI-7112-XL&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-29 18:49:45.208  I  SerialService: 'JIMI-7112-XL': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-11-29 18:49:45.209  I  SerialService: 'JIMI-7112-XL': server holds 0 RFID(s); taking the lowest free serial 1 (JIMI7112XL0001)
+2026-11-29 18:49:46.889  I  SerialService: 'JIMI-7112-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=JIMI-7112-XL -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-29 18:49:47.213  I  SerialService: 'JIMI-7112-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=JIMI-7112-XL&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-29 18:49:47.475  I  SerialService: 'JIMI-7112-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=JIMI-7112-XL&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-29 18:49:47.656  I  SerialService: 'JIMI-7112-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=JIMI-7112-XL&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-29 18:49:47.676  I  SerialService: 'JIMI-7112-XL': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-11-29 18:49:47.677  I  SerialService: 'JIMI-7112-XL': server holds 0 RFID(s); taking the lowest free serial 1 (JIMI7112XL0001)
+2026-11-29 18:49:48.517  I  Registration: Upload accepted for JIMI7112XL0001: HTTP 200 {"updated":1,"tags":[{"id":10494,"epc":"JIMI7112XL0001","itemCode":"JIMI-7112-XL","serialNo":1}]}
+2026-11-29 18:49:48.745  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-11-29 18:49:48.853  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-11-29 18:49:48.856  I  Registration: Uploaded 1 tag(s); 2 still pending
+11-29 18:49:55.515 16091 16124 W Parcel  : Expecting binder but got null!
+11-29 18:49:58.388 16091 16107 W System  : A resource failed to call CursorWindow.close. 
+11-29 18:49:58.388 16091 16107 W System  : A resource failed to call AbstractCursor.close. 
+11-29 18:49:58.389 16091 16107 W System  : A resource failed to call CursorWindow.close. 
+11-29 18:49:58.389 16091 16107 W System  : A resource failed to call AbstractCursor.close. 
+11-29 18:49:58.394 16091 16107 W System  : A resource failed to call CursorWindow.close. 
+11-29 18:49:58.394 16091 16107 W System  : A resource failed to call AbstractCursor.close. 
+11-29 18:49:58.395 16091 16107 W System  : A resource failed to call CursorWindow.close. 
+11-29 18:49:58.395 16091 16107 W System  : A resource failed to call AbstractCursor.close. 
+11-29 18:49:58.395 16091 16107 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+11-29 18:49:58.395 16091 16107 W System  : A resource failed to call SQLiteConnection.close. 
+11-29 18:49:58.395 16091 16107 W System  : A resource failed to call SQLiteConnectionPool.close. 
+11-29 18:49:58.395 16091 16107 W System  : A resource failed to call close. 
+11-29 18:50:02.348 16091 16124 W Parcel  : Expecting binder but got null!
+2026-11-29 18:50:05.647  I  SerialService: 'JIMI-1737-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=JIMI-1737-XL -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-29 18:50:05.837  I  SerialService: 'JIMI-1737-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=JIMI-1737-XL&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-29 18:50:06.161  I  SerialService: 'JIMI-1737-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=JIMI-1737-XL&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-29 18:50:06.331  I  SerialService: 'JIMI-1737-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=JIMI-1737-XL&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-29 18:50:06.357  I  SerialService: 'JIMI-1737-XL': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-11-29 18:50:06.358  I  SerialService: 'JIMI-1737-XL': server holds 0 RFID(s); taking the lowest free serial 1 (JIMI1737XL0001)
+2026-11-29 18:50:07.995  I  SerialService: 'JIMI-1737-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=JIMI-1737-XL -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-29 18:50:08.176  I  SerialService: 'JIMI-1737-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=JIMI-1737-XL&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-29 18:50:08.342  I  SerialService: 'JIMI-1737-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=JIMI-1737-XL&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-29 18:50:08.501  I  SerialService: 'JIMI-1737-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=JIMI-1737-XL&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-29 18:50:08.535  I  SerialService: 'JIMI-1737-XL': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-11-29 18:50:08.536  I  SerialService: 'JIMI-1737-XL': server holds 0 RFID(s); taking the lowest free serial 1 (JIMI1737XL0001)
+2026-11-29 18:50:09.191  I  Registration: Upload accepted for JIMI1737XL0001: HTTP 200 {"updated":1,"tags":[{"id":10495,"epc":"JIMI1737XL0001","itemCode":"JIMI-1737-XL","serialNo":1}]}
+2026-11-29 18:50:09.397  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-11-29 18:50:09.506  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-11-29 18:50:09.510  I  Registration: Uploaded 1 tag(s); 2 still pending
+11-29 18:50:13.804 16091 16124 W Parcel  : Expecting binder but got null!
+11-29 18:50:14.640 16091 16107 W System  : A resource failed to call CursorWindow.close. 
+11-29 18:50:14.640 16091 16107 W System  : A resource failed to call AbstractCursor.close. 
+11-29 18:50:14.641 16091 16107 W System  : A resource failed to call CursorWindow.close. 
+11-29 18:50:14.641 16091 16107 W System  : A resource failed to call AbstractCursor.close. 
+11-29 18:50:20.115 16091 16124 W Parcel  : Expecting binder but got null!
+2026-11-29 18:50:24.577  I  SerialService: 'JIMI-1737': GET http://164.52.223.163:4636/api/device/products/mapped?search=JIMI-1737 -> HTTP 200, 1 item(s), total=1, 0 matching row(s), no serial: {"items":[{"id":13090,"branch":"All Locations","itemCode":"JIMI-1737-XL","productName":"JIMI 1737 XL","category":"GARMENT","variant":null,"unit":"PCS","brand":"JINI NIMI DESIGN STUDIO PVT LTD","billNo":"3547","mrp":11690.00,"sellingPrice":11690.00,"qty":1.00,"locationId":null,"locationName":null,"wr
+2026-11-29 18:50:24.751  I  SerialService: 'JIMI-1737': GET http://164.52.223.163:4636/api/device/products/mapped?search=JIMI-1737&locationId=1 -> HTTP 200, 1 item(s), total=1, 0 matching row(s), no serial: {"items":[{"id":13090,"branch":"All Locations","itemCode":"JIMI-1737-XL","productName":"JIMI 1737 XL","category":"GARMENT","variant":null,"unit":"PCS","brand":"JINI NIMI DESIGN STUDIO PVT LTD","billNo":"3547","mrp":11690.00,"sellingPrice":11690.00,"qty":1.00,"locationId":null,"locationName":null,"wr
+2026-11-29 18:50:24.922  I  SerialService: 'JIMI-1737': GET http://164.52.223.163:4636/api/device/products/mapped?search=JIMI-1737&locationId=2 -> HTTP 200, 1 item(s), total=1, 0 matching row(s), no serial: {"items":[{"id":13090,"branch":"All Locations","itemCode":"JIMI-1737-XL","productName":"JIMI 1737 XL","category":"GARMENT","variant":null,"unit":"PCS","brand":"JINI NIMI DESIGN STUDIO PVT LTD","billNo":"3547","mrp":11690.00,"sellingPrice":11690.00,"qty":1.00,"locationId":null,"locationName":null,"wr
+2026-11-29 18:50:25.096  I  SerialService: 'JIMI-1737': GET http://164.52.223.163:4636/api/device/products/mapped?search=JIMI-1737&locationId=4 -> HTTP 200, 1 item(s), total=1, 0 matching row(s), no serial: {"items":[{"id":13090,"branch":"All Locations","itemCode":"JIMI-1737-XL","productName":"JIMI 1737 XL","category":"GARMENT","variant":null,"unit":"PCS","brand":"JINI NIMI DESIGN STUDIO PVT LTD","billNo":"3547","mrp":11690.00,"sellingPrice":11690.00,"qty":1.00,"locationId":null,"locationName":null,"wr
+2026-11-29 18:50:25.121  I  SerialService: 'JIMI-1737': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-11-29 18:50:25.122  I  SerialService: 'JIMI-1737': server holds 0 RFID(s); taking the lowest free serial 1 (JIMI17370001)
+2026-11-29 18:50:27.784  I  SerialService: 'JIMI-1737': GET http://164.52.223.163:4636/api/device/products/mapped?search=JIMI-1737 -> HTTP 200, 1 item(s), total=1, 0 matching row(s), no serial: {"items":[{"id":13090,"branch":"All Locations","itemCode":"JIMI-1737-XL","productName":"JIMI 1737 XL","category":"GARMENT","variant":null,"unit":"PCS","brand":"JINI NIMI DESIGN STUDIO PVT LTD","billNo":"3547","mrp":11690.00,"sellingPrice":11690.00,"qty":1.00,"locationId":null,"locationName":null,"wr
+2026-11-29 18:50:27.955  I  SerialService: 'JIMI-1737': GET http://164.52.223.163:4636/api/device/products/mapped?search=JIMI-1737&locationId=1 -> HTTP 200, 1 item(s), total=1, 0 matching row(s), no serial: {"items":[{"id":13090,"branch":"All Locations","itemCode":"JIMI-1737-XL","productName":"JIMI 1737 XL","category":"GARMENT","variant":null,"unit":"PCS","brand":"JINI NIMI DESIGN STUDIO PVT LTD","billNo":"3547","mrp":11690.00,"sellingPrice":11690.00,"qty":1.00,"locationId":null,"locationName":null,"wr
+2026-11-29 18:50:28.134  I  SerialService: 'JIMI-1737': GET http://164.52.223.163:4636/api/device/products/mapped?search=JIMI-1737&locationId=2 -> HTTP 200, 1 item(s), total=1, 0 matching row(s), no serial: {"items":[{"id":13090,"branch":"All Locations","itemCode":"JIMI-1737-XL","productName":"JIMI 1737 XL","category":"GARMENT","variant":null,"unit":"PCS","brand":"JINI NIMI DESIGN STUDIO PVT LTD","billNo":"3547","mrp":11690.00,"sellingPrice":11690.00,"qty":1.00,"locationId":null,"locationName":null,"wr
+2026-11-29 18:50:28.435  I  SerialService: 'JIMI-1737': GET http://164.52.223.163:4636/api/device/products/mapped?search=JIMI-1737&locationId=4 -> HTTP 200, 1 item(s), total=1, 0 matching row(s), no serial: {"items":[{"id":13090,"branch":"All Locations","itemCode":"JIMI-1737-XL","productName":"JIMI 1737 XL","category":"GARMENT","variant":null,"unit":"PCS","brand":"JINI NIMI DESIGN STUDIO PVT LTD","billNo":"3547","mrp":11690.00,"sellingPrice":11690.00,"qty":1.00,"locationId":null,"locationName":null,"wr
+2026-11-29 18:50:28.464  I  SerialService: 'JIMI-1737': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-11-29 18:50:28.465  I  SerialService: 'JIMI-1737': server holds 0 RFID(s); taking the lowest free serial 1 (JIMI17370001)
+2026-11-29 18:50:29.179  I  Registration: Upload accepted for JIMI17370001: HTTP 200 {"updated":1,"tags":[{"id":10496,"epc":"JIMI17370001","itemCode":"JIMI-1737","serialNo":1}]}
+2026-11-29 18:50:29.296  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-11-29 18:50:29.434  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-11-29 18:50:29.437  I  Registration: Uploaded 1 tag(s); 2 still pending
+11-29 18:50:29.530 16091 16107 W System  : A resource failed to call CursorWindow.close. 
+11-29 18:50:29.530 16091 16107 W System  : A resource failed to call AbstractCursor.close. 
+11-29 18:50:29.531 16091 16107 W System  : A resource failed to call CursorWindow.close. 
+11-29 18:50:29.531 16091 16107 W System  : A resource failed to call AbstractCursor.close. 
+11-29 18:50:34.268 16091 16124 W Parcel  : Expecting binder but got null!
+11-29 18:50:38.387 16091 16124 W Parcel  : Expecting binder but got null!
+2026-11-29 18:50:45.028  I  SerialService: 'JIMI-1741': GET http://164.52.223.163:4636/api/device/products/mapped?search=JIMI-1741 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-29 18:50:45.222  I  SerialService: 'JIMI-1741': GET http://164.52.223.163:4636/api/device/products/mapped?search=JIMI-1741&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-29 18:50:45.493  I  SerialService: 'JIMI-1741': GET http://164.52.223.163:4636/api/device/products/mapped?search=JIMI-1741&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-29 18:50:45.706  I  SerialService: 'JIMI-1741': GET http://164.52.223.163:4636/api/device/products/mapped?search=JIMI-1741&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-29 18:50:45.734  I  SerialService: 'JIMI-1741': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-11-29 18:50:45.735  I  SerialService: 'JIMI-1741': server holds 0 RFID(s); taking the lowest free serial 1 (JIMI17410001)
+2026-11-29 18:50:46.877  I  SerialService: 'JIMI-1741': GET http://164.52.223.163:4636/api/device/products/mapped?search=JIMI-1741 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-29 18:50:47.294  I  SerialService: 'JIMI-1741': GET http://164.52.223.163:4636/api/device/products/mapped?search=JIMI-1741&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-29 18:50:47.479  I  SerialService: 'JIMI-1741': GET http://164.52.223.163:4636/api/device/products/mapped?search=JIMI-1741&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-29 18:50:47.694  I  SerialService: 'JIMI-1741': GET http://164.52.223.163:4636/api/device/products/mapped?search=JIMI-1741&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-29 18:50:47.733  I  SerialService: 'JIMI-1741': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-11-29 18:50:47.734  I  SerialService: 'JIMI-1741': server holds 0 RFID(s); taking the lowest free serial 1 (JIMI17410001)
+2026-11-29 18:50:48.543  I  Registration: Upload accepted for JIMI17410001: HTTP 200 {"updated":1,"tags":[{"id":10497,"epc":"JIMI17410001","itemCode":"JIMI-1741","serialNo":1}]}
+2026-11-29 18:50:48.649  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-11-29 18:50:48.991  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-11-29 18:50:48.994  I  Registration: Uploaded 1 tag(s); 2 still pending
+11-29 18:50:55.448 16091 16124 W Parcel  : Expecting binder but got null!
+11-29 18:50:57.041 16091 16107 W System  : A resource failed to call CursorWindow.close. 
+11-29 18:50:57.041 16091 16107 W System  : A resource failed to call AbstractCursor.close. 
+11-29 18:50:57.041 16091 16107 W System  : A resource failed to call CursorWindow.close. 
+11-29 18:50:57.041 16091 16107 W System  : A resource failed to call AbstractCursor.close. 
+11-29 18:50:57.042 16091 16107 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+11-29 18:50:57.042 16091 16107 W System  : A resource failed to call SQLiteConnection.close. 
+11-29 18:50:57.044 16091 16107 W System  : A resource failed to call SQLiteConnectionPool.close. 
+11-29 18:50:57.044 16091 16107 W System  : A resource failed to call close. 
+11-29 18:51:00.470 16091 16124 W Parcel  : Expecting binder but got null!
+2026-11-29 18:51:02.260  I  SerialService: 'VFH-3028': GET http://164.52.223.163:4636/api/device/products/mapped?search=VFH-3028 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-29 18:51:02.520  I  SerialService: 'VFH-3028': GET http://164.52.223.163:4636/api/device/products/mapped?search=VFH-3028&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-29 18:51:02.873  I  SerialService: 'VFH-3028': GET http://164.52.223.163:4636/api/device/products/mapped?search=VFH-3028&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-29 18:51:03.073  I  SerialService: 'VFH-3028': GET http://164.52.223.163:4636/api/device/products/mapped?search=VFH-3028&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-29 18:51:03.089  I  SerialService: 'VFH-3028': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-11-29 18:51:03.090  I  SerialService: 'VFH-3028': server holds 0 RFID(s); taking the lowest free serial 1 (VFH30280001)
+2026-11-29 18:51:05.465  I  SerialService: 'VFH-3028': GET http://164.52.223.163:4636/api/device/products/mapped?search=VFH-3028 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-29 18:51:05.766  I  SerialService: 'VFH-3028': GET http://164.52.223.163:4636/api/device/products/mapped?search=VFH-3028&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-29 18:51:06.023  I  SerialService: 'VFH-3028': GET http://164.52.223.163:4636/api/device/products/mapped?search=VFH-3028&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-29 18:51:06.237  I  SerialService: 'VFH-3028': GET http://164.52.223.163:4636/api/device/products/mapped?search=VFH-3028&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-29 18:51:06.268  I  SerialService: 'VFH-3028': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-11-29 18:51:06.269  I  SerialService: 'VFH-3028': server holds 0 RFID(s); taking the lowest free serial 1 (VFH30280001)
+2026-11-29 18:51:06.808  I  Registration: Upload accepted for VFH30280001: HTTP 200 {"updated":1,"tags":[{"id":10498,"epc":"VFH30280001","itemCode":"VFH-3028","serialNo":1}]}
+2026-11-29 18:51:06.915  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-11-29 18:51:07.013  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-11-29 18:51:07.016  I  Registration: Uploaded 1 tag(s); 2 still pending
+11-29 18:51:10.088 16091 16107 W System  : A resource failed to call CursorWindow.close. 
+11-29 18:51:10.088 16091 16107 W System  : A resource failed to call AbstractCursor.close. 
+11-29 18:51:10.089 16091 16107 W System  : A resource failed to call CursorWindow.close. 
+11-29 18:51:10.089 16091 16107 W System  : A resource failed to call AbstractCursor.close. 
+11-29 18:51:10.725 16091 16124 W Parcel  : Expecting binder but got null!
+11-29 18:51:14.398 16091 16124 W Parcel  : Expecting binder but got null!
+2026-11-29 18:51:16.817  I  SerialService: 'JIMI-5124': GET http://164.52.223.163:4636/api/device/products/mapped?search=JIMI-5124 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-29 18:51:16.980  I  SerialService: 'JIMI-5124': GET http://164.52.223.163:4636/api/device/products/mapped?search=JIMI-5124&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-29 18:51:17.154  I  SerialService: 'JIMI-5124': GET http://164.52.223.163:4636/api/device/products/mapped?search=JIMI-5124&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-29 18:51:17.311  I  SerialService: 'JIMI-5124': GET http://164.52.223.163:4636/api/device/products/mapped?search=JIMI-5124&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-29 18:51:17.332  I  SerialService: 'JIMI-5124': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-11-29 18:51:17.333  I  SerialService: 'JIMI-5124': server holds 0 RFID(s); taking the lowest free serial 1 (JIMI51240001)
+2026-11-29 18:51:18.776  I  SerialService: 'JIMI-5124': GET http://164.52.223.163:4636/api/device/products/mapped?search=JIMI-5124 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-29 18:51:18.962  I  SerialService: 'JIMI-5124': GET http://164.52.223.163:4636/api/device/products/mapped?search=JIMI-5124&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-29 18:51:19.125  I  SerialService: 'JIMI-5124': GET http://164.52.223.163:4636/api/device/products/mapped?search=JIMI-5124&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-29 18:51:19.356  I  SerialService: 'JIMI-5124': GET http://164.52.223.163:4636/api/device/products/mapped?search=JIMI-5124&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-29 18:51:19.385  I  SerialService: 'JIMI-5124': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-11-29 18:51:19.386  I  SerialService: 'JIMI-5124': server holds 0 RFID(s); taking the lowest free serial 1 (JIMI51240001)
+2026-11-29 18:51:20.020  I  Registration: Upload accepted for JIMI51240001: HTTP 200 {"updated":1,"tags":[{"id":10499,"epc":"JIMI51240001","itemCode":"JIMI-5124","serialNo":1}]}
+11-29 18:51:20.182 16091 16107 W System  : A resource failed to call CursorWindow.close. 
+11-29 18:51:20.182 16091 16107 W System  : A resource failed to call AbstractCursor.close. 
+11-29 18:51:20.183 16091 16107 W System  : A resource failed to call CursorWindow.close. 
+11-29 18:51:20.183 16091 16107 W System  : A resource failed to call AbstractCursor.close. 
+2026-11-29 18:51:20.480  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-11-29 18:51:20.595  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-11-29 18:51:20.597  I  Registration: Uploaded 1 tag(s); 2 still pending
+11-29 18:51:27.936 16091 16124 W Parcel  : Expecting binder but got null!
+11-29 18:51:32.029 16091 16091 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+11-29 18:51:32.676 16091 16124 W Parcel  : Expecting binder but got null!
+11-29 18:51:35.672 16091 16091 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+2026-11-29 18:51:36.102  I  SerialService: 'JIMI-1764-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=JIMI-1764-XL -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-29 18:51:36.265  I  SerialService: 'JIMI-1764-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=JIMI-1764-XL&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-29 18:51:36.531  I  SerialService: 'JIMI-1764-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=JIMI-1764-XL&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-29 18:51:36.781  I  SerialService: 'JIMI-1764-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=JIMI-1764-XL&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-29 18:51:36.807  I  SerialService: 'JIMI-1764-XL': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-11-29 18:51:36.808  I  SerialService: 'JIMI-1764-XL': server holds 0 RFID(s); taking the lowest free serial 1 (JIMI1764XL0001)
+2026-11-29 18:51:37.852  I  SerialService: 'JIMI-1764-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=JIMI-1764-XL -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-29 18:51:38.073  I  SerialService: 'JIMI-1764-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=JIMI-1764-XL&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+11-29 18:51:38.103 16091 16107 W System  : A resource failed to call CursorWindow.close. 
+11-29 18:51:38.103 16091 16107 W System  : A resource failed to call AbstractCursor.close. 
+2026-11-29 18:51:38.343  I  SerialService: 'JIMI-1764-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=JIMI-1764-XL&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-29 18:51:38.526  I  SerialService: 'JIMI-1764-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=JIMI-1764-XL&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-29 18:51:38.558  I  SerialService: 'JIMI-1764-XL': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-11-29 18:51:38.559  I  SerialService: 'JIMI-1764-XL': server holds 0 RFID(s); taking the lowest free serial 1 (JIMI1764XL0001)
+2026-11-29 18:51:39.628  I  Registration: Upload accepted for JIMI1764XL0001: HTTP 200 {"updated":1,"tags":[{"id":10500,"epc":"JIMI1764XL0001","itemCode":"JIMI-1764-XL","serialNo":1}]}
+2026-11-29 18:51:39.731  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-11-29 18:51:39.842  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-11-29 18:51:39.845  I  Registration: Uploaded 1 tag(s); 2 still pending
+11-29 18:51:53.606 16091 16107 W System  : A resource failed to call CursorWindow.close. 
+11-29 18:51:53.606 16091 16107 W System  : A resource failed to call AbstractCursor.close. 
+11-29 18:52:05.349 16091 16124 W Parcel  : Expecting binder but got null!
+11-29 18:52:10.901 16091 16124 W Parcel  : Expecting binder but got null!
+11-29 18:52:14.758 16091 16091 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+2026-11-29 18:52:18.335  I  SerialService: 'JIMI-1813-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=JIMI-1813-XL -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-29 18:52:18.511  I  SerialService: 'JIMI-1813-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=JIMI-1813-XL&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-29 18:52:18.826  I  SerialService: 'JIMI-1813-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=JIMI-1813-XL&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-29 18:52:18.996  I  SerialService: 'JIMI-1813-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=JIMI-1813-XL&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-29 18:52:19.025  I  SerialService: 'JIMI-1813-XL': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-11-29 18:52:19.027  I  SerialService: 'JIMI-1813-XL': server holds 0 RFID(s); taking the lowest free serial 1 (JIMI1813XL0001)
+2026-11-29 18:52:19.942  I  SerialService: 'JIMI-1813-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=JIMI-1813-XL -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-29 18:52:20.107  I  SerialService: 'JIMI-1813-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=JIMI-1813-XL&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-29 18:52:20.313  I  SerialService: 'JIMI-1813-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=JIMI-1813-XL&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-29 18:52:20.592  I  SerialService: 'JIMI-1813-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=JIMI-1813-XL&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-29 18:52:20.626  I  SerialService: 'JIMI-1813-XL': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-11-29 18:52:20.628  I  SerialService: 'JIMI-1813-XL': server holds 0 RFID(s); taking the lowest free serial 1 (JIMI1813XL0001)
+2026-11-29 18:52:21.235  I  Registration: Upload accepted for JIMI1813XL0001: HTTP 200 {"updated":1,"tags":[{"id":10501,"epc":"JIMI1813XL0001","itemCode":"JIMI-1813-XL","serialNo":1}]}
+2026-11-29 18:52:21.352  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+11-29 18:52:21.446 16091 16107 W System  : A resource failed to call CursorWindow.close. 
+11-29 18:52:21.446 16091 16107 W System  : A resource failed to call AbstractCursor.close. 
+11-29 18:52:21.446 16091 16107 W System  : A resource failed to call CursorWindow.close. 
+11-29 18:52:21.446 16091 16107 W System  : A resource failed to call AbstractCursor.close. 
+2026-11-29 18:52:21.450  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-11-29 18:52:21.453  I  Registration: Uploaded 1 tag(s); 2 still pending
