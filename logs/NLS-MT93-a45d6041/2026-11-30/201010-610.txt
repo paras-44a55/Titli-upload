@@ -1,0 +1,750 @@
+# pushed 2026-11-30 20:10:10.610 (scheduled)
+# app=2.3 (build 14) device=Newland NLS-MT93 display=MT93-GL_V2.10.010_113007 android=13 (sdk 33) server=http://164.52.223.163:4636 location=TITLI FASHIONS SURAT
+# bytes 280325..386024
+
+2026-11-30 20:00:06.251  I  SerialService: 'TAN-5082': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5082 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:00:06.417  I  SerialService: 'TAN-5082': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5082&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:00:06.578  I  SerialService: 'TAN-5082': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5082&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:00:06.754  I  SerialService: 'TAN-5082': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5082&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:00:06.777  I  SerialService: 'TAN-5082': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-11-30 20:00:06.779  I  SerialService: 'TAN-5082': server holds 0 RFID(s); taking the lowest free serial 1 (TAN50820001)
+2026-11-30 20:00:09.171  I  SerialService: 'TAN-5082': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5082 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:00:09.356  I  SerialService: 'TAN-5082': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5082&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:00:09.527  I  SerialService: 'TAN-5082': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5082&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:00:09.693  I  SerialService: 'TAN-5082': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5082&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:00:09.719  I  SerialService: 'TAN-5082': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-11-30 20:00:09.721  I  SerialService: 'TAN-5082': server holds 0 RFID(s); taking the lowest free serial 1 (TAN50820001)
+2026-11-30 20:00:10.297  I  Registration: Upload accepted for TAN50820001: HTTP 200 {"updated":1,"tags":[{"id":10562,"epc":"TAN50820001","itemCode":"TAN-5082","serialNo":1}]}
+2026-11-30 20:00:10.508  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-11-30 20:00:10.680  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-11-30 20:00:10.684  I  Registration: Uploaded 1 tag(s); 2 still pending
+11-30 20:00:28.336 16972 16984 W System  : A resource failed to call CursorWindow.close. 
+11-30 20:00:28.337 16972 16984 W System  : A resource failed to call AbstractCursor.close. 
+11-30 20:00:28.340 16972 16984 W System  : A resource failed to call CursorWindow.close. 
+11-30 20:00:28.340 16972 16984 W System  : A resource failed to call AbstractCursor.close. 
+11-30 20:00:49.727 16972 17003 W Parcel  : Expecting binder but got null!
+11-30 20:00:55.814 16972 16972 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+11-30 20:00:56.690 16972 17003 W Parcel  : Expecting binder but got null!
+11-30 20:01:00.390 16972 16972 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+2026-11-30 20:01:00.552  I  SerialService: 'TAN-1710-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-1710-XL -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+11-30 20:01:00.626 16972 16984 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+11-30 20:01:00.626 16972 16984 W System  : A resource failed to call SQLiteConnection.close. 
+11-30 20:01:00.626 16972 16984 W System  : A resource failed to call SQLiteConnectionPool.close. 
+11-30 20:01:00.626 16972 16984 W System  : A resource failed to call close. 
+2026-11-30 20:01:00.717  I  SerialService: 'TAN-1710-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-1710-XL&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:01:00.901  I  SerialService: 'TAN-1710-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-1710-XL&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:01:01.059  I  SerialService: 'TAN-1710-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-1710-XL&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:01:01.085  I  SerialService: 'TAN-1710-XL': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-11-30 20:01:01.087  I  SerialService: 'TAN-1710-XL': server holds 0 RFID(s); taking the lowest free serial 1 (TAN1710XL0001)
+2026-11-30 20:01:02.856  I  SerialService: 'TAN-1710-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-1710-XL -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:01:03.074  I  SerialService: 'TAN-1710-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-1710-XL&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:01:03.259  I  SerialService: 'TAN-1710-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-1710-XL&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:01:03.423  I  SerialService: 'TAN-1710-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-1710-XL&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:01:03.457  I  SerialService: 'TAN-1710-XL': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-11-30 20:01:03.459  I  SerialService: 'TAN-1710-XL': server holds 0 RFID(s); taking the lowest free serial 1 (TAN1710XL0001)
+2026-11-30 20:01:04.018  I  Registration: Upload accepted for TAN1710XL0001: HTTP 200 {"updated":1,"tags":[{"id":10566,"epc":"TAN1710XL0001","itemCode":"TAN-1710-XL","serialNo":1}]}
+2026-11-30 20:01:04.128  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-11-30 20:01:04.238  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-11-30 20:01:04.243  I  Registration: Uploaded 1 tag(s); 2 still pending
+11-30 20:01:16.054 16972 16984 W System  : A resource failed to call CursorWindow.close. 
+11-30 20:01:16.054 16972 16984 W System  : A resource failed to call AbstractCursor.close. 
+11-30 20:01:16.055 16972 16984 W System  : A resource failed to call CursorWindow.close. 
+11-30 20:01:16.055 16972 16984 W System  : A resource failed to call AbstractCursor.close. 
+11-30 20:01:17.441 16972 17003 W Parcel  : Expecting binder but got null!
+11-30 20:01:23.083 16972 16972 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+11-30 20:01:23.732 16972 17003 W Parcel  : Expecting binder but got null!
+11-30 20:01:27.597 16972 16972 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+2026-11-30 20:01:30.357  I  SerialService: 'TAN-1703-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-1703-XL -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:01:30.513  I  SerialService: 'TAN-1703-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-1703-XL&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:01:30.672  I  SerialService: 'TAN-1703-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-1703-XL&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:01:30.981  I  SerialService: 'TAN-1703-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-1703-XL&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:01:31.012  I  SerialService: 'TAN-1703-XL': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-11-30 20:01:31.014  I  SerialService: 'TAN-1703-XL': server holds 0 RFID(s); taking the lowest free serial 1 (TAN1703XL0001)
+2026-11-30 20:01:32.496  I  SerialService: 'TAN-1703-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-1703-XL -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:01:32.686  I  SerialService: 'TAN-1703-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-1703-XL&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:01:32.864  I  SerialService: 'TAN-1703-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-1703-XL&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:01:33.021  I  SerialService: 'TAN-1703-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-1703-XL&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:01:33.048  I  SerialService: 'TAN-1703-XL': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-11-30 20:01:33.049  I  SerialService: 'TAN-1703-XL': server holds 0 RFID(s); taking the lowest free serial 1 (TAN1703XL0001)
+2026-11-30 20:01:33.850  I  Registration: Upload accepted for TAN1703XL0001: HTTP 200 {"updated":1,"tags":[{"id":10569,"epc":"TAN1703XL0001","itemCode":"TAN-1703-XL","serialNo":1}]}
+2026-11-30 20:01:33.937  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-11-30 20:01:34.039  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-11-30 20:01:34.043  I  Registration: Uploaded 1 tag(s); 2 still pending
+11-30 20:01:51.695 16972 17003 W Parcel  : Expecting binder but got null!
+11-30 20:01:56.367 16972 17003 W Parcel  : Expecting binder but got null!
+2026-11-30 20:02:01.392  I  SerialService: 'TAN-5280-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5280-XL -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:02:01.591  I  SerialService: 'TAN-5280-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5280-XL&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:02:01.760  I  SerialService: 'TAN-5280-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5280-XL&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:02:01.929  I  SerialService: 'TAN-5280-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5280-XL&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:02:01.950  I  SerialService: 'TAN-5280-XL': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-11-30 20:02:01.951  I  SerialService: 'TAN-5280-XL': server holds 0 RFID(s); taking the lowest free serial 1 (TAN5280XL0001)
+2026-11-30 20:02:03.572  I  SerialService: 'TAN-5280-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5280-XL -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:02:03.775  I  SerialService: 'TAN-5280-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5280-XL&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:02:03.945  I  SerialService: 'TAN-5280-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5280-XL&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:02:04.111  I  SerialService: 'TAN-5280-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5280-XL&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:02:04.142  I  SerialService: 'TAN-5280-XL': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-11-30 20:02:04.144  I  SerialService: 'TAN-5280-XL': server holds 0 RFID(s); taking the lowest free serial 1 (TAN5280XL0001)
+11-30 20:02:04.817 16972 16984 W System  : A resource failed to call CursorWindow.close. 
+11-30 20:02:04.817 16972 16984 W System  : A resource failed to call AbstractCursor.close. 
+11-30 20:02:04.818 16972 16984 W System  : A resource failed to call CursorWindow.close. 
+11-30 20:02:04.819 16972 16984 W System  : A resource failed to call AbstractCursor.close. 
+11-30 20:02:04.833 16972 16984 W System  : A resource failed to call CursorWindow.close. 
+11-30 20:02:04.833 16972 16984 W System  : A resource failed to call AbstractCursor.close. 
+11-30 20:02:04.833 16972 16984 W System  : A resource failed to call CursorWindow.close. 
+11-30 20:02:04.833 16972 16984 W System  : A resource failed to call AbstractCursor.close. 
+2026-11-30 20:02:04.939  I  Registration: Upload accepted for TAN5280XL0001: HTTP 200 {"updated":1,"tags":[{"id":10570,"epc":"TAN5280XL0001","itemCode":"TAN-5280-XL","serialNo":1}]}
+2026-11-30 20:02:05.111  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-11-30 20:02:05.301  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-11-30 20:02:05.305  I  Registration: Uploaded 1 tag(s); 2 still pending
+11-30 20:02:10.001 16972 17003 W Parcel  : Expecting binder but got null!
+11-30 20:02:20.515 16972 17003 W Parcel  : Expecting binder but got null!
+11-30 20:02:40.102 16972 16984 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+11-30 20:02:40.102 16972 16984 W System  : A resource failed to call SQLiteConnection.close. 
+11-30 20:02:40.103 16972 16984 W System  : A resource failed to call SQLiteConnectionPool.close. 
+11-30 20:02:40.103 16972 16984 W System  : A resource failed to call close. 
+2026-11-30 20:02:55.792  I  SerialService: 'TAN-1416-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-1416-XL -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:02:55.950  I  SerialService: 'TAN-1416-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-1416-XL&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:02:56.152  I  SerialService: 'TAN-1416-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-1416-XL&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:02:56.341  I  SerialService: 'TAN-1416-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-1416-XL&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:02:56.369  I  SerialService: 'TAN-1416-XL': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-11-30 20:02:56.371  I  SerialService: 'TAN-1416-XL': server holds 0 RFID(s); taking the lowest free serial 1 (TAN1416XL0001)
+2026-11-30 20:02:57.110  I  SerialService: 'TAN-1416-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-1416-XL -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:02:57.320  I  SerialService: 'TAN-1416-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-1416-XL&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:02:57.484  I  SerialService: 'TAN-1416-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-1416-XL&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:02:57.692  I  SerialService: 'TAN-1416-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-1416-XL&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:02:57.723  I  SerialService: 'TAN-1416-XL': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-11-30 20:02:57.724  I  SerialService: 'TAN-1416-XL': server holds 0 RFID(s); taking the lowest free serial 1 (TAN1416XL0001)
+11-30 20:02:58.333 16972 16984 W System  : A resource failed to call CursorWindow.close. 
+11-30 20:02:58.334 16972 16984 W System  : A resource failed to call AbstractCursor.close. 
+11-30 20:02:58.334 16972 16984 W System  : A resource failed to call CursorWindow.close. 
+11-30 20:02:58.334 16972 16984 W System  : A resource failed to call AbstractCursor.close. 
+11-30 20:02:58.334 16972 16984 W System  : A resource failed to call close. 
+2026-11-30 20:02:58.579  I  Registration: Upload accepted for TAN1416XL0001: HTTP 200 {"updated":1,"tags":[{"id":10571,"epc":"TAN1416XL0001","itemCode":"TAN-1416-XL","serialNo":1}]}
+2026-11-30 20:02:58.714  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-11-30 20:02:58.816  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-11-30 20:02:58.819  I  Registration: Uploaded 1 tag(s); 2 still pending
+2026-11-30 20:03:06.316  I  SerialService: 'TAN-5128': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5128 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:03:06.536  I  SerialService: 'TAN-5128': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5128&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:03:06.698  I  SerialService: 'TAN-5128': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5128&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:03:06.851  I  SerialService: 'TAN-5128': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5128&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:03:06.868  I  SerialService: 'TAN-5128': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-11-30 20:03:06.870  I  SerialService: 'TAN-5128': server holds 0 RFID(s); taking the lowest free serial 1 (TAN51280001)
+2026-11-30 20:03:09.084  I  SerialService: 'TAN-5128': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5128 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:03:09.353  I  SerialService: 'TAN-5128': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5128&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:03:09.543  I  SerialService: 'TAN-5128': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5128&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:03:09.718  I  SerialService: 'TAN-5128': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5128&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:03:09.753  I  SerialService: 'TAN-5128': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-11-30 20:03:09.755  I  SerialService: 'TAN-5128': server holds 0 RFID(s); taking the lowest free serial 1 (TAN51280001)
+2026-11-30 20:03:10.542  I  Registration: Upload accepted for TAN51280001: HTTP 200 {"updated":1,"tags":[{"id":10573,"epc":"TAN51280001","itemCode":"TAN-5128","serialNo":1}]}
+2026-11-30 20:03:10.672  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-11-30 20:03:10.892  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-11-30 20:03:10.897  I  Registration: Uploaded 1 tag(s); 2 still pending
+2026-11-30 20:03:15.315  I  SerialService: 'TAN-690': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-690 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:03:15.478  I  SerialService: 'TAN-690': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-690&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:03:15.628  I  SerialService: 'TAN-690': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-690&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:03:15.775  I  SerialService: 'TAN-690': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-690&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:03:15.804  I  SerialService: 'TAN-690': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-11-30 20:03:15.805  I  SerialService: 'TAN-690': server holds 0 RFID(s); taking the lowest free serial 1 (TAN6900001)
+2026-11-30 20:03:17.493  I  SerialService: 'TAN-690': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-690 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:03:17.667  I  SerialService: 'TAN-690': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-690&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:03:17.830  I  SerialService: 'TAN-690': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-690&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:03:17.984  I  SerialService: 'TAN-690': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-690&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:03:18.010  I  SerialService: 'TAN-690': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-11-30 20:03:18.012  I  SerialService: 'TAN-690': server holds 0 RFID(s); taking the lowest free serial 1 (TAN6900001)
+2026-11-30 20:03:19.280  I  Registration: Upload accepted for TAN6900001: HTTP 200 {"updated":1,"tags":[{"id":10574,"epc":"TAN6900001","itemCode":"TAN-690","serialNo":1}]}
+2026-11-30 20:03:19.375  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-11-30 20:03:19.472  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-11-30 20:03:19.476  I  Registration: Uploaded 1 tag(s); 2 still pending
+11-30 20:03:36.309 16972 17003 W Parcel  : Expecting binder but got null!
+11-30 20:03:36.523 16972 16984 W System  : A resource failed to call CursorWindow.close. 
+11-30 20:03:36.523 16972 16984 W System  : A resource failed to call AbstractCursor.close. 
+11-30 20:03:36.523 16972 16984 W System  : A resource failed to call CursorWindow.close. 
+11-30 20:03:36.523 16972 16984 W System  : A resource failed to call AbstractCursor.close. 
+11-30 20:03:36.524 16972 16984 W System  : A resource failed to call CursorWindow.close. 
+11-30 20:03:36.524 16972 16984 W System  : A resource failed to call AbstractCursor.close. 
+11-30 20:03:36.524 16972 16984 W System  : A resource failed to call CursorWindow.close. 
+11-30 20:03:36.524 16972 16984 W System  : A resource failed to call AbstractCursor.close. 
+11-30 20:03:36.525 16972 16984 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+11-30 20:03:36.526 16972 16984 W System  : A resource failed to call SQLiteConnection.close. 
+11-30 20:03:36.526 16972 16984 W System  : A resource failed to call SQLiteConnectionPool.close. 
+11-30 20:03:41.313 16972 17003 W Parcel  : Expecting binder but got null!
+11-30 20:03:44.136 16972 16972 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+2026-11-30 20:03:44.332  I  SerialService: 'TAN-689-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-689-XL -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:03:44.529  I  SerialService: 'TAN-689-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-689-XL&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:03:44.770  I  SerialService: 'TAN-689-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-689-XL&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:03:44.932  I  SerialService: 'TAN-689-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-689-XL&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:03:44.956  I  SerialService: 'TAN-689-XL': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-11-30 20:03:44.958  I  SerialService: 'TAN-689-XL': server holds 0 RFID(s); taking the lowest free serial 1 (TAN689XL0001)
+2026-11-30 20:03:46.266  I  SerialService: 'TAN-689-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-689-XL -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:03:46.417  I  SerialService: 'TAN-689-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-689-XL&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:03:46.721  I  SerialService: 'TAN-689-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-689-XL&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:03:46.920  I  SerialService: 'TAN-689-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-689-XL&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:03:46.948  I  SerialService: 'TAN-689-XL': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-11-30 20:03:46.949  I  SerialService: 'TAN-689-XL': server holds 0 RFID(s); taking the lowest free serial 1 (TAN689XL0001)
+2026-11-30 20:03:49.318  I  Registration: Upload accepted for TAN689XL0001: HTTP 200 {"updated":1,"tags":[{"id":10577,"epc":"TAN689XL0001","itemCode":"TAN-689-XL","serialNo":1}]}
+2026-11-30 20:03:49.406  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-11-30 20:03:49.616  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-11-30 20:03:49.619  I  Registration: Uploaded 1 tag(s); 2 still pending
+11-30 20:03:54.354 16972 16984 W System  : A resource failed to call CursorWindow.close. 
+11-30 20:03:54.354 16972 16984 W System  : A resource failed to call AbstractCursor.close. 
+11-30 20:03:54.354 16972 16984 W System  : A resource failed to call CursorWindow.close. 
+11-30 20:03:54.354 16972 16984 W System  : A resource failed to call AbstractCursor.close. 
+11-30 20:04:00.335 16972 17003 W Parcel  : Expecting binder but got null!
+11-30 20:04:05.294 16972 17003 W Parcel  : Expecting binder but got null!
+11-30 20:04:10.672 16972 16972 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+2026-11-30 20:04:13.388  I  SerialService: 'TAN-5274-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5274-XL -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:04:13.593  I  SerialService: 'TAN-5274-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5274-XL&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:04:13.781  I  SerialService: 'TAN-5274-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5274-XL&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:04:13.949  I  SerialService: 'TAN-5274-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5274-XL&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:04:13.980  I  SerialService: 'TAN-5274-XL': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-11-30 20:04:13.982  I  SerialService: 'TAN-5274-XL': server holds 0 RFID(s); taking the lowest free serial 1 (TAN5274XL0001)
+2026-11-30 20:04:14.637  I  SerialService: 'TAN-5274-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5274-XL -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:04:14.805  I  SerialService: 'TAN-5274-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5274-XL&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:04:14.957  I  SerialService: 'TAN-5274-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5274-XL&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:04:15.133  I  SerialService: 'TAN-5274-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5274-XL&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:04:15.166  I  SerialService: 'TAN-5274-XL': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-11-30 20:04:15.167  I  SerialService: 'TAN-5274-XL': server holds 0 RFID(s); taking the lowest free serial 1 (TAN5274XL0001)
+2026-11-30 20:04:16.647  I  Registration: Upload accepted for TAN5274XL0001: HTTP 200 {"updated":1,"tags":[{"id":10580,"epc":"TAN5274XL0001","itemCode":"TAN-5274-XL","serialNo":1}]}
+2026-11-30 20:04:16.899  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-11-30 20:04:17.330  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-11-30 20:04:17.333  I  Registration: Uploaded 1 tag(s); 2 still pending
+11-30 20:04:33.497 16972 17003 W Parcel  : Expecting binder but got null!
+11-30 20:04:36.421 16972 16984 W System  : A resource failed to call CursorWindow.close. 
+11-30 20:04:36.421 16972 16984 W System  : A resource failed to call AbstractCursor.close. 
+11-30 20:04:36.421 16972 16984 W System  : A resource failed to call CursorWindow.close. 
+11-30 20:04:36.421 16972 16984 W System  : A resource failed to call AbstractCursor.close. 
+11-30 20:04:38.673 16972 17003 W Parcel  : Expecting binder but got null!
+2026-11-30 20:04:42.866  I  SerialService: 'TAN-1409-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-1409-XL -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:04:43.031  I  SerialService: 'TAN-1409-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-1409-XL&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:04:43.194  I  SerialService: 'TAN-1409-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-1409-XL&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:04:43.360  I  SerialService: 'TAN-1409-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-1409-XL&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:04:43.385  I  SerialService: 'TAN-1409-XL': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-11-30 20:04:43.386  I  SerialService: 'TAN-1409-XL': server holds 0 RFID(s); taking the lowest free serial 1 (TAN1409XL0001)
+2026-11-30 20:04:45.224  I  SerialService: 'TAN-1409-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-1409-XL -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:04:45.391  I  SerialService: 'TAN-1409-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-1409-XL&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:04:45.562  I  SerialService: 'TAN-1409-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-1409-XL&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:04:45.747  I  SerialService: 'TAN-1409-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-1409-XL&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:04:45.782  I  SerialService: 'TAN-1409-XL': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-11-30 20:04:45.784  I  SerialService: 'TAN-1409-XL': server holds 0 RFID(s); taking the lowest free serial 1 (TAN1409XL0001)
+2026-11-30 20:04:46.378  I  Registration: Upload accepted for TAN1409XL0001: HTTP 200 {"updated":1,"tags":[{"id":10581,"epc":"TAN1409XL0001","itemCode":"TAN-1409-XL","serialNo":1}]}
+2026-11-30 20:04:46.569  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-11-30 20:04:46.665  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-11-30 20:04:46.669  I  Registration: Uploaded 1 tag(s); 2 still pending
+11-30 20:05:02.482 16972 17003 W Parcel  : Expecting binder but got null!
+11-30 20:05:07.128 16972 17003 W Parcel  : Expecting binder but got null!
+11-30 20:05:12.290 16972 16972 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+2026-11-30 20:05:12.459  I  SerialService: 'TAN-5284-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5284-XL -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:05:12.758  I  SerialService: 'TAN-5284-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5284-XL&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:05:12.938  I  SerialService: 'TAN-5284-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5284-XL&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:05:13.097  I  SerialService: 'TAN-5284-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5284-XL&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:05:13.129  I  SerialService: 'TAN-5284-XL': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-11-30 20:05:13.130  I  SerialService: 'TAN-5284-XL': server holds 0 RFID(s); taking the lowest free serial 1 (TAN5284XL0001)
+11-30 20:05:15.024 16972 16984 W System  : A resource failed to call CursorWindow.close. 
+11-30 20:05:15.024 16972 16984 W System  : A resource failed to call AbstractCursor.close. 
+11-30 20:05:15.045 16972 16984 W System  : A resource failed to call CursorWindow.close. 
+11-30 20:05:15.046 16972 16984 W System  : A resource failed to call AbstractCursor.close. 
+11-30 20:05:15.046 16972 16984 W System  : A resource failed to call CursorWindow.close. 
+11-30 20:05:15.046 16972 16984 W System  : A resource failed to call AbstractCursor.close. 
+11-30 20:05:15.054 16972 16984 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+11-30 20:05:15.054 16972 16984 W System  : A resource failed to call SQLiteConnection.close. 
+11-30 20:05:15.054 16972 16984 W System  : A resource failed to call SQLiteConnectionPool.close. 
+11-30 20:05:15.054 16972 16984 W System  : A resource failed to call close. 
+2026-11-30 20:05:15.631  I  SerialService: 'TAN-5284-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5284-XL -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:05:15.854  I  SerialService: 'TAN-5284-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5284-XL&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:05:16.032  I  SerialService: 'TAN-5284-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5284-XL&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:05:17.167  I  SerialService: 'TAN-5284-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5284-XL&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:05:17.196  I  SerialService: 'TAN-5284-XL': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-11-30 20:05:17.197  I  SerialService: 'TAN-5284-XL': server holds 0 RFID(s); taking the lowest free serial 1 (TAN5284XL0001)
+2026-11-30 20:05:18.025  I  Registration: Upload accepted for TAN5284XL0001: HTTP 200 {"updated":1,"tags":[{"id":10586,"epc":"TAN5284XL0001","itemCode":"TAN-5284-XL","serialNo":1}]}
+2026-11-30 20:05:18.110  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-11-30 20:05:18.205  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-11-30 20:05:18.209  I  Registration: Uploaded 1 tag(s); 2 still pending
+11-30 20:05:30.782 16972 16984 W System  : A resource failed to call CursorWindow.close. 
+11-30 20:05:30.782 16972 16984 W System  : A resource failed to call AbstractCursor.close. 
+11-30 20:05:35.787 16972 17003 W Parcel  : Expecting binder but got null!
+11-30 20:05:35.812 16972 16972 W OnBackInvokedCallback: OnBackInvokedCallback is not enabled for the application.
+11-30 20:05:35.812 16972 16972 W OnBackInvokedCallback: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+2026-11-30 20:05:37.638  I  SerialService: 'TAN-619': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-619 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:05:37.821  I  SerialService: 'TAN-619': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-619&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:05:37.982  I  SerialService: 'TAN-619': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-619&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:05:38.137  I  SerialService: 'TAN-619': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-619&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:05:38.156  I  SerialService: 'TAN-619': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-11-30 20:05:38.158  I  SerialService: 'TAN-619': server holds 0 RFID(s); taking the lowest free serial 1 (TAN6190001)
+2026-11-30 20:05:43.005  I  SerialService: 'TAN-619': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-619 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+11-30 20:05:43.035 16972 16984 W System  : A resource failed to call CursorWindow.close. 
+11-30 20:05:43.035 16972 16984 W System  : A resource failed to call AbstractCursor.close. 
+11-30 20:05:43.035 16972 16984 W System  : A resource failed to call close. 
+2026-11-30 20:05:43.170  I  SerialService: 'TAN-619': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-619&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:05:43.351  I  SerialService: 'TAN-619': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-619&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:05:43.538  I  SerialService: 'TAN-619': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-619&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:05:43.567  I  SerialService: 'TAN-619': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-11-30 20:05:43.568  I  SerialService: 'TAN-619': server holds 0 RFID(s); taking the lowest free serial 1 (TAN6190001)
+2026-11-30 20:05:44.240  I  Registration: Upload accepted for TAN6190001: HTTP 200 {"updated":1,"tags":[{"id":10588,"epc":"TAN6190001","itemCode":"TAN-619","serialNo":1}]}
+2026-11-30 20:05:44.347  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-11-30 20:05:44.443  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-11-30 20:05:44.446  I  Registration: Uploaded 1 tag(s); 2 still pending
+11-30 20:05:56.774 16972 17003 W Parcel  : Expecting binder but got null!
+11-30 20:06:07.730 16972 17003 W Parcel  : Expecting binder but got null!
+11-30 20:06:10.273 16972 16984 W System  : A resource failed to call CursorWindow.close. 
+11-30 20:06:10.274 16972 16984 W System  : A resource failed to call AbstractCursor.close. 
+11-30 20:06:10.274 16972 16984 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+11-30 20:06:10.274 16972 16984 W System  : A resource failed to call SQLiteConnection.close. 
+11-30 20:06:10.275 16972 16984 W System  : A resource failed to call SQLiteConnectionPool.close. 
+2026-11-30 20:06:13.277  I  SerialService: 'TAN-5280': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5280 -> HTTP 200, 1 item(s), total=1, 0 matching row(s), no serial: {"items":[{"id":13099,"branch":"All Locations","itemCode":"TAN-5280-XL","productName":"TAN 5280 XL","category":"GARMENT","variant":null,"unit":"PCS","brand":"TANKHI DESIGNS1 PRIVATE LTD","billNo":"3947","mrp":13590.00,"sellingPrice":13590.00,"qty":1.00,"locationId":null,"locationName":null,"writtenT
+2026-11-30 20:06:13.493  I  SerialService: 'TAN-5280': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5280&locationId=1 -> HTTP 200, 1 item(s), total=1, 0 matching row(s), no serial: {"items":[{"id":13099,"branch":"All Locations","itemCode":"TAN-5280-XL","productName":"TAN 5280 XL","category":"GARMENT","variant":null,"unit":"PCS","brand":"TANKHI DESIGNS1 PRIVATE LTD","billNo":"3947","mrp":13590.00,"sellingPrice":13590.00,"qty":1.00,"locationId":null,"locationName":null,"writtenT
+2026-11-30 20:06:13.649  I  SerialService: 'TAN-5280': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5280&locationId=2 -> HTTP 200, 1 item(s), total=1, 0 matching row(s), no serial: {"items":[{"id":13099,"branch":"All Locations","itemCode":"TAN-5280-XL","productName":"TAN 5280 XL","category":"GARMENT","variant":null,"unit":"PCS","brand":"TANKHI DESIGNS1 PRIVATE LTD","billNo":"3947","mrp":13590.00,"sellingPrice":13590.00,"qty":1.00,"locationId":null,"locationName":null,"writtenT
+2026-11-30 20:06:13.825  I  SerialService: 'TAN-5280': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5280&locationId=4 -> HTTP 200, 1 item(s), total=1, 0 matching row(s), no serial: {"items":[{"id":13099,"branch":"All Locations","itemCode":"TAN-5280-XL","productName":"TAN 5280 XL","category":"GARMENT","variant":null,"unit":"PCS","brand":"TANKHI DESIGNS1 PRIVATE LTD","billNo":"3947","mrp":13590.00,"sellingPrice":13590.00,"qty":1.00,"locationId":null,"locationName":null,"writtenT
+2026-11-30 20:06:13.843  I  SerialService: 'TAN-5280': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-11-30 20:06:13.845  I  SerialService: 'TAN-5280': server holds 0 RFID(s); taking the lowest free serial 1 (TAN52800001)
+2026-11-30 20:06:15.659  I  SerialService: 'TAN-5280': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5280 -> HTTP 200, 1 item(s), total=1, 0 matching row(s), no serial: {"items":[{"id":13099,"branch":"All Locations","itemCode":"TAN-5280-XL","productName":"TAN 5280 XL","category":"GARMENT","variant":null,"unit":"PCS","brand":"TANKHI DESIGNS1 PRIVATE LTD","billNo":"3947","mrp":13590.00,"sellingPrice":13590.00,"qty":1.00,"locationId":null,"locationName":null,"writtenT
+2026-11-30 20:06:15.817  I  SerialService: 'TAN-5280': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5280&locationId=1 -> HTTP 200, 1 item(s), total=1, 0 matching row(s), no serial: {"items":[{"id":13099,"branch":"All Locations","itemCode":"TAN-5280-XL","productName":"TAN 5280 XL","category":"GARMENT","variant":null,"unit":"PCS","brand":"TANKHI DESIGNS1 PRIVATE LTD","billNo":"3947","mrp":13590.00,"sellingPrice":13590.00,"qty":1.00,"locationId":null,"locationName":null,"writtenT
+2026-11-30 20:06:15.983  I  SerialService: 'TAN-5280': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5280&locationId=2 -> HTTP 200, 1 item(s), total=1, 0 matching row(s), no serial: {"items":[{"id":13099,"branch":"All Locations","itemCode":"TAN-5280-XL","productName":"TAN 5280 XL","category":"GARMENT","variant":null,"unit":"PCS","brand":"TANKHI DESIGNS1 PRIVATE LTD","billNo":"3947","mrp":13590.00,"sellingPrice":13590.00,"qty":1.00,"locationId":null,"locationName":null,"writtenT
+2026-11-30 20:06:16.141  I  SerialService: 'TAN-5280': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5280&locationId=4 -> HTTP 200, 1 item(s), total=1, 0 matching row(s), no serial: {"items":[{"id":13099,"branch":"All Locations","itemCode":"TAN-5280-XL","productName":"TAN 5280 XL","category":"GARMENT","variant":null,"unit":"PCS","brand":"TANKHI DESIGNS1 PRIVATE LTD","billNo":"3947","mrp":13590.00,"sellingPrice":13590.00,"qty":1.00,"locationId":null,"locationName":null,"writtenT
+2026-11-30 20:06:16.172  I  SerialService: 'TAN-5280': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-11-30 20:06:16.173  I  SerialService: 'TAN-5280': server holds 0 RFID(s); taking the lowest free serial 1 (TAN52800001)
+2026-11-30 20:06:17.048  I  Registration: Upload accepted for TAN52800001: HTTP 200 {"updated":1,"tags":[{"id":10591,"epc":"TAN52800001","itemCode":"TAN-5280","serialNo":1}]}
+2026-11-30 20:06:17.158  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-11-30 20:06:17.257  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-11-30 20:06:17.260  I  Registration: Uploaded 1 tag(s); 2 still pending
+11-30 20:06:26.234 16972 16984 W System  : A resource failed to call CursorWindow.close. 
+11-30 20:06:26.234 16972 16984 W System  : A resource failed to call AbstractCursor.close. 
+11-30 20:06:26.234 16972 16984 W System  : A resource failed to call CursorWindow.close. 
+11-30 20:06:26.234 16972 16984 W System  : A resource failed to call AbstractCursor.close. 
+2026-11-30 20:06:29.739  I  SerialService: 'TAN-1616': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-1616 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:06:29.910  I  SerialService: 'TAN-1616': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-1616&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:06:30.069  I  SerialService: 'TAN-1616': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-1616&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:06:30.224  I  SerialService: 'TAN-1616': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-1616&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:06:30.248  I  SerialService: 'TAN-1616': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-11-30 20:06:30.250  I  SerialService: 'TAN-1616': server holds 0 RFID(s); taking the lowest free serial 1 (TAN16160001)
+2026-11-30 20:06:31.910  I  SerialService: 'TAN-1616': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-1616 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:06:32.066  I  SerialService: 'TAN-1616': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-1616&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:06:32.226  I  SerialService: 'TAN-1616': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-1616&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:06:32.411  I  SerialService: 'TAN-1616': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-1616&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:06:32.440  I  SerialService: 'TAN-1616': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-11-30 20:06:32.441  I  SerialService: 'TAN-1616': server holds 0 RFID(s); taking the lowest free serial 1 (TAN16160001)
+2026-11-30 20:06:32.953  I  Registration: Upload accepted for TAN16160001: HTTP 200 {"updated":1,"tags":[{"id":10594,"epc":"TAN16160001","itemCode":"TAN-1616","serialNo":1}]}
+2026-11-30 20:06:33.160  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-11-30 20:06:33.263  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-11-30 20:06:33.268  I  Registration: Uploaded 1 tag(s); 2 still pending
+11-30 20:06:37.575 16972 16984 W System  : A resource failed to call CursorWindow.close. 
+11-30 20:06:37.575 16972 16984 W System  : A resource failed to call AbstractCursor.close. 
+11-30 20:06:37.576 16972 16984 W System  : A resource failed to call CursorWindow.close. 
+11-30 20:06:37.576 16972 16984 W System  : A resource failed to call AbstractCursor.close. 
+2026-11-30 20:06:47.109  I  SerialService: 'TAN-1703': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-1703 -> HTTP 200, 1 item(s), total=1, 0 matching row(s), no serial: {"items":[{"id":13126,"branch":"All Locations","itemCode":"TAN-1703-XL","productName":"TAN 1703 XL","category":"GARMENT","variant":null,"unit":"PCS","brand":"TANKHI DESIGNS1 PRIVATE LTD","billNo":"3948","mrp":8490.00,"sellingPrice":8490.00,"qty":1.00,"locationId":null,"locationName":null,"writtenTag
+2026-11-30 20:06:47.274  I  SerialService: 'TAN-1703': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-1703&locationId=1 -> HTTP 200, 1 item(s), total=1, 0 matching row(s), no serial: {"items":[{"id":13126,"branch":"All Locations","itemCode":"TAN-1703-XL","productName":"TAN 1703 XL","category":"GARMENT","variant":null,"unit":"PCS","brand":"TANKHI DESIGNS1 PRIVATE LTD","billNo":"3948","mrp":8490.00,"sellingPrice":8490.00,"qty":1.00,"locationId":null,"locationName":null,"writtenTag
+2026-11-30 20:06:47.448  I  SerialService: 'TAN-1703': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-1703&locationId=2 -> HTTP 200, 1 item(s), total=1, 0 matching row(s), no serial: {"items":[{"id":13126,"branch":"All Locations","itemCode":"TAN-1703-XL","productName":"TAN 1703 XL","category":"GARMENT","variant":null,"unit":"PCS","brand":"TANKHI DESIGNS1 PRIVATE LTD","billNo":"3948","mrp":8490.00,"sellingPrice":8490.00,"qty":1.00,"locationId":null,"locationName":null,"writtenTag
+2026-11-30 20:06:47.616  I  SerialService: 'TAN-1703': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-1703&locationId=4 -> HTTP 200, 1 item(s), total=1, 0 matching row(s), no serial: {"items":[{"id":13126,"branch":"All Locations","itemCode":"TAN-1703-XL","productName":"TAN 1703 XL","category":"GARMENT","variant":null,"unit":"PCS","brand":"TANKHI DESIGNS1 PRIVATE LTD","billNo":"3948","mrp":8490.00,"sellingPrice":8490.00,"qty":1.00,"locationId":null,"locationName":null,"writtenTag
+2026-11-30 20:06:47.634  I  SerialService: 'TAN-1703': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-11-30 20:06:47.637  I  SerialService: 'TAN-1703': server holds 0 RFID(s); taking the lowest free serial 1 (TAN17030001)
+2026-11-30 20:06:49.469  I  SerialService: 'TAN-1703': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-1703 -> HTTP 200, 1 item(s), total=1, 0 matching row(s), no serial: {"items":[{"id":13126,"branch":"All Locations","itemCode":"TAN-1703-XL","productName":"TAN 1703 XL","category":"GARMENT","variant":null,"unit":"PCS","brand":"TANKHI DESIGNS1 PRIVATE LTD","billNo":"3948","mrp":8490.00,"sellingPrice":8490.00,"qty":1.00,"locationId":null,"locationName":null,"writtenTag
+2026-11-30 20:06:49.658  I  SerialService: 'TAN-1703': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-1703&locationId=1 -> HTTP 200, 1 item(s), total=1, 0 matching row(s), no serial: {"items":[{"id":13126,"branch":"All Locations","itemCode":"TAN-1703-XL","productName":"TAN 1703 XL","category":"GARMENT","variant":null,"unit":"PCS","brand":"TANKHI DESIGNS1 PRIVATE LTD","billNo":"3948","mrp":8490.00,"sellingPrice":8490.00,"qty":1.00,"locationId":null,"locationName":null,"writtenTag
+2026-11-30 20:06:49.832  I  SerialService: 'TAN-1703': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-1703&locationId=2 -> HTTP 200, 1 item(s), total=1, 0 matching row(s), no serial: {"items":[{"id":13126,"branch":"All Locations","itemCode":"TAN-1703-XL","productName":"TAN 1703 XL","category":"GARMENT","variant":null,"unit":"PCS","brand":"TANKHI DESIGNS1 PRIVATE LTD","billNo":"3948","mrp":8490.00,"sellingPrice":8490.00,"qty":1.00,"locationId":null,"locationName":null,"writtenTag
+2026-11-30 20:06:50.003  I  SerialService: 'TAN-1703': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-1703&locationId=4 -> HTTP 200, 1 item(s), total=1, 0 matching row(s), no serial: {"items":[{"id":13126,"branch":"All Locations","itemCode":"TAN-1703-XL","productName":"TAN 1703 XL","category":"GARMENT","variant":null,"unit":"PCS","brand":"TANKHI DESIGNS1 PRIVATE LTD","billNo":"3948","mrp":8490.00,"sellingPrice":8490.00,"qty":1.00,"locationId":null,"locationName":null,"writtenTag
+2026-11-30 20:06:50.061  I  SerialService: 'TAN-1703': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-11-30 20:06:50.062  I  SerialService: 'TAN-1703': server holds 0 RFID(s); taking the lowest free serial 1 (TAN17030001)
+2026-11-30 20:06:50.671  I  Registration: Upload accepted for TAN17030001: HTTP 200 {"updated":1,"tags":[{"id":10596,"epc":"TAN17030001","itemCode":"TAN-1703","serialNo":1}]}
+2026-11-30 20:06:50.779  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-11-30 20:06:50.877  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-11-30 20:06:50.881  I  Registration: Uploaded 1 tag(s); 2 still pending
+2026-11-30 20:07:02.464  I  SerialService: 'TAN-1419': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-1419 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:07:02.630  I  SerialService: 'TAN-1419': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-1419&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:07:02.794  I  SerialService: 'TAN-1419': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-1419&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:07:03.042  I  SerialService: 'TAN-1419': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-1419&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:07:03.067  I  SerialService: 'TAN-1419': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-11-30 20:07:03.069  I  SerialService: 'TAN-1419': server holds 0 RFID(s); taking the lowest free serial 1 (TAN14190001)
+2026-11-30 20:07:04.726  I  SerialService: 'TAN-1419': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-1419 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:07:04.891  I  SerialService: 'TAN-1419': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-1419&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:07:05.056  I  SerialService: 'TAN-1419': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-1419&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:07:05.222  I  SerialService: 'TAN-1419': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-1419&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:07:05.252  I  SerialService: 'TAN-1419': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-11-30 20:07:05.253  I  SerialService: 'TAN-1419': server holds 0 RFID(s); taking the lowest free serial 1 (TAN14190001)
+2026-11-30 20:07:06.072  I  Registration: Upload accepted for TAN14190001: HTTP 200 {"updated":1,"tags":[{"id":10597,"epc":"TAN14190001","itemCode":"TAN-1419","serialNo":1}]}
+2026-11-30 20:07:06.160  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-11-30 20:07:06.269  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-11-30 20:07:06.271  I  Registration: Uploaded 1 tag(s); 2 still pending
+11-30 20:07:10.905 16972 17003 W Parcel  : Expecting binder but got null!
+11-30 20:07:15.019 16972 17003 W Parcel  : Expecting binder but got null!
+11-30 20:07:18.327 16972 17003 W Parcel  : Expecting binder but got null!
+11-30 20:07:25.634 16972 16984 W System  : A resource failed to call CursorWindow.close. 
+11-30 20:07:25.634 16972 16984 W System  : A resource failed to call AbstractCursor.close. 
+11-30 20:07:25.634 16972 16984 W System  : A resource failed to call CursorWindow.close. 
+11-30 20:07:25.634 16972 16984 W System  : A resource failed to call AbstractCursor.close. 
+11-30 20:07:25.636 16972 16984 W System  : A resource failed to call CursorWindow.close. 
+11-30 20:07:25.636 16972 16984 W System  : A resource failed to call AbstractCursor.close. 
+11-30 20:07:25.637 16972 16984 W System  : A resource failed to call CursorWindow.close. 
+11-30 20:07:25.637 16972 16984 W System  : A resource failed to call AbstractCursor.close. 
+11-30 20:07:25.637 16972 16984 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+11-30 20:07:25.637 16972 16984 W System  : A resource failed to call SQLiteConnection.close. 
+11-30 20:07:25.637 16972 16984 W System  : A resource failed to call SQLiteConnectionPool.close. 
+11-30 20:07:25.637 16972 16984 W System  : A resource failed to call close. 
+11-30 20:07:27.611 16972 16972 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+2026-11-30 20:07:27.940  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-11-30 20:07:28.031  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+11-30 20:07:43.871 16972 17003 W Parcel  : Expecting binder but got null!
+11-30 20:07:44.157 16972 17117 E native  : E0000 00:00:1796049464.157329   17117 s2polygon.cc:956] UNION operation failed: Given edges do not form loops (indegree != outdegree)
+11-30 20:07:44.157 16972 17117 E native  : E0000 00:00:1796049464.157486   17117 s2polygon.cc:956] INTERSECTION operation failed: Given edges do not form loops (indegree != outdegree)
+11-30 20:07:44.158 16972 17117 E native  : E0000 00:00:1796049464.158222   17117 s2polygon.cc:956] UNION operation failed: Given edges do not form loops (indegree != outdegree)
+11-30 20:07:44.158 16972 17117 E native  : E0000 00:00:1796049464.158350   17117 s2polygon.cc:956] INTERSECTION operation failed: Given edges do not form loops (indegree != outdegree)
+11-30 20:07:44.161 16972 17117 E native  : E0000 00:00:1796049464.161122   17117 s2polygon.cc:956] UNION operation failed: Given edges do not form loops (indegree != outdegree)
+11-30 20:07:44.161 16972 17117 E native  : E0000 00:00:1796049464.161244   17117 s2polygon.cc:956] INTERSECTION operation failed: Given edges do not form loops (indegree != outdegree)
+11-30 20:07:44.163 16972 17117 E native  : E0000 00:00:1796049464.163237   17117 s2polygon.cc:956] UNION operation failed: Given edges do not form loops (indegree != outdegree)
+11-30 20:07:44.163 16972 17117 E native  : E0000 00:00:1796049464.163348   17117 s2polygon.cc:956] INTERSECTION operation failed: Given edges do not form loops (indegree != outdegree)
+11-30 20:07:44.163 16972 17117 E native  : E0000 00:00:1796049464.163724   17117 s2polygon.cc:956] UNION operation failed: Given edges do not form loops (indegree != outdegree)
+11-30 20:07:44.163 16972 17117 E native  : E0000 00:00:1796049464.163887   17117 s2polygon.cc:956] INTERSECTION operation failed: Given edges do not form loops (indegree != outdegree)
+11-30 20:07:48.254 16972 16972 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+11-30 20:07:50.423 16972 17003 W Parcel  : Expecting binder but got null!
+2026-11-30 20:07:56.402  I  SerialService: 'TAN-5283-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5283-XL -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:07:56.573  I  SerialService: 'TAN-5283-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5283-XL&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:07:56.739  I  SerialService: 'TAN-5283-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5283-XL&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:07:56.904  I  SerialService: 'TAN-5283-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5283-XL&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:07:56.926  I  SerialService: 'TAN-5283-XL': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-11-30 20:07:56.927  I  SerialService: 'TAN-5283-XL': server holds 0 RFID(s); taking the lowest free serial 1 (TAN5283XL0001)
+2026-11-30 20:07:58.142  I  SerialService: 'TAN-5283-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5283-XL -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:07:58.434  I  SerialService: 'TAN-5283-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5283-XL&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:07:58.622  I  SerialService: 'TAN-5283-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5283-XL&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:07:58.885  I  SerialService: 'TAN-5283-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5283-XL&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:07:58.921  I  SerialService: 'TAN-5283-XL': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-11-30 20:07:58.922  I  SerialService: 'TAN-5283-XL': server holds 0 RFID(s); taking the lowest free serial 1 (TAN5283XL0001)
+2026-11-30 20:08:01.483  I  Registration: Upload accepted for TAN5283XL0001: HTTP 200 {"updated":1,"tags":[{"id":10600,"epc":"TAN5283XL0001","itemCode":"TAN-5283-XL","serialNo":1}]}
+2026-11-30 20:08:01.593  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-11-30 20:08:01.766  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-11-30 20:08:01.773  I  Registration: Uploaded 1 tag(s); 2 still pending
+2026-11-30 20:08:06.646  I  SerialService: 'TAN-621': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-621 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:08:06.809  I  SerialService: 'TAN-621': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-621&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:08:06.967  I  SerialService: 'TAN-621': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-621&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:08:07.233  I  SerialService: 'TAN-621': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-621&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:08:07.263  I  SerialService: 'TAN-621': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-11-30 20:08:07.264  I  SerialService: 'TAN-621': server holds 0 RFID(s); taking the lowest free serial 1 (TAN6210001)
+2026-11-30 20:08:08.644  I  SerialService: 'TAN-621': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-621 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:08:09.105  I  SerialService: 'TAN-621': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-621&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:08:09.281  I  SerialService: 'TAN-621': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-621&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:08:09.464  I  SerialService: 'TAN-621': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-621&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:08:09.497  I  SerialService: 'TAN-621': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-11-30 20:08:09.499  I  SerialService: 'TAN-621': server holds 0 RFID(s); taking the lowest free serial 1 (TAN6210001)
+2026-11-30 20:08:11.208  I  Registration: Upload accepted for TAN6210001: HTTP 200 {"updated":1,"tags":[{"id":10601,"epc":"TAN6210001","itemCode":"TAN-621","serialNo":1}]}
+2026-11-30 20:08:11.331  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-11-30 20:08:11.438  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-11-30 20:08:11.441  I  Registration: Uploaded 1 tag(s); 2 still pending
+2026-11-30 20:08:23.569  I  SerialService: 'TAN-5115': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5115 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:08:23.731  I  SerialService: 'TAN-5115': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5115&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:08:24.244  I  SerialService: 'TAN-5115': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5115&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:08:24.484  I  SerialService: 'TAN-5115': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5115&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:08:24.513  I  SerialService: 'TAN-5115': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-11-30 20:08:24.517  I  SerialService: 'TAN-5115': server holds 0 RFID(s); taking the lowest free serial 1 (TAN51150001)
+2026-11-30 20:08:25.824  I  SerialService: 'TAN-5115': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5115 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:08:25.989  I  SerialService: 'TAN-5115': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5115&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:08:26.162  I  SerialService: 'TAN-5115': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5115&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:08:26.338  I  SerialService: 'TAN-5115': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5115&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:08:26.367  I  SerialService: 'TAN-5115': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-11-30 20:08:26.369  I  SerialService: 'TAN-5115': server holds 0 RFID(s); taking the lowest free serial 1 (TAN51150001)
+2026-11-30 20:08:29.569  W  Registration: Write failed: Write Failed after 3 attempts. Keep tag close and try again.
+2026-11-30 20:08:34.078  I  SerialService: 'TAN-5115': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5115 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:08:34.291  I  SerialService: 'TAN-5115': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5115&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:08:34.467  I  SerialService: 'TAN-5115': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5115&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:08:34.634  I  SerialService: 'TAN-5115': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5115&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:08:34.660  I  SerialService: 'TAN-5115': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-11-30 20:08:34.661  I  SerialService: 'TAN-5115': server holds 0 RFID(s); taking the lowest free serial 1 (TAN51150001)
+2026-11-30 20:08:35.807  I  Registration: Upload accepted for TAN51150001: HTTP 200 {"updated":1,"tags":[{"id":10605,"epc":"TAN51150001","itemCode":"TAN-5115","serialNo":1}]}
+2026-11-30 20:08:35.906  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-11-30 20:08:36.007  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-11-30 20:08:36.010  I  Registration: Uploaded 1 tag(s); 2 still pending
+11-30 20:08:39.284 16972 16984 W System  : A resource failed to call CursorWindow.close. 
+11-30 20:08:39.284 16972 16984 W System  : A resource failed to call AbstractCursor.close. 
+11-30 20:08:39.285 16972 16984 W System  : A resource failed to call CursorWindow.close. 
+11-30 20:08:39.285 16972 16984 W System  : A resource failed to call AbstractCursor.close. 
+11-30 20:08:39.285 16972 16984 W System  : A resource failed to call CursorWindow.close. 
+11-30 20:08:39.285 16972 16984 W System  : A resource failed to call AbstractCursor.close. 
+11-30 20:08:39.287 16972 16984 W System  : A resource failed to call CursorWindow.close. 
+11-30 20:08:39.287 16972 16984 W System  : A resource failed to call AbstractCursor.close. 
+11-30 20:08:39.287 16972 16984 W System  : A resource failed to call CursorWindow.close. 
+11-30 20:08:39.287 16972 16984 W System  : A resource failed to call AbstractCursor.close. 
+11-30 20:08:39.288 16972 16984 W System  : A resource failed to call CursorWindow.close. 
+11-30 20:08:39.288 16972 16984 W System  : A resource failed to call AbstractCursor.close. 
+11-30 20:08:39.288 16972 16984 W System  : A resource failed to call CursorWindow.close. 
+11-30 20:08:39.288 16972 16984 W System  : A resource failed to call AbstractCursor.close. 
+11-30 20:08:39.288 16972 16984 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+11-30 20:08:39.288 16972 16984 W System  : A resource failed to call SQLiteConnection.close. 
+11-30 20:08:39.289 16972 16984 W System  : A resource failed to call SQLiteConnectionPool.close. 
+11-30 20:08:39.289 16972 16984 W System  : A resource failed to call close. 
+2026-11-30 20:08:50.425  I  SerialService: 'TAN-5283': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5283 -> HTTP 200, 1 item(s), total=1, 0 matching row(s), no serial: {"items":[{"id":13106,"branch":"All Locations","itemCode":"TAN-5283-XL","productName":"TAN 5283 XL","category":"GARMENT","variant":null,"unit":"PCS","brand":"TANKHI DESIGNS1 PRIVATE LTD","billNo":"3947","mrp":11690.00,"sellingPrice":11690.00,"qty":1.00,"locationId":null,"locationName":null,"writtenT
+2026-11-30 20:08:50.641  I  SerialService: 'TAN-5283': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5283&locationId=1 -> HTTP 200, 1 item(s), total=1, 0 matching row(s), no serial: {"items":[{"id":13106,"branch":"All Locations","itemCode":"TAN-5283-XL","productName":"TAN 5283 XL","category":"GARMENT","variant":null,"unit":"PCS","brand":"TANKHI DESIGNS1 PRIVATE LTD","billNo":"3947","mrp":11690.00,"sellingPrice":11690.00,"qty":1.00,"locationId":null,"locationName":null,"writtenT
+2026-11-30 20:08:50.809  I  SerialService: 'TAN-5283': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5283&locationId=2 -> HTTP 200, 1 item(s), total=1, 0 matching row(s), no serial: {"items":[{"id":13106,"branch":"All Locations","itemCode":"TAN-5283-XL","productName":"TAN 5283 XL","category":"GARMENT","variant":null,"unit":"PCS","brand":"TANKHI DESIGNS1 PRIVATE LTD","billNo":"3947","mrp":11690.00,"sellingPrice":11690.00,"qty":1.00,"locationId":null,"locationName":null,"writtenT
+2026-11-30 20:08:51.012  I  SerialService: 'TAN-5283': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5283&locationId=4 -> HTTP 200, 1 item(s), total=1, 0 matching row(s), no serial: {"items":[{"id":13106,"branch":"All Locations","itemCode":"TAN-5283-XL","productName":"TAN 5283 XL","category":"GARMENT","variant":null,"unit":"PCS","brand":"TANKHI DESIGNS1 PRIVATE LTD","billNo":"3947","mrp":11690.00,"sellingPrice":11690.00,"qty":1.00,"locationId":null,"locationName":null,"writtenT
+2026-11-30 20:08:51.042  I  SerialService: 'TAN-5283': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-11-30 20:08:51.043  I  SerialService: 'TAN-5283': server holds 0 RFID(s); taking the lowest free serial 1 (TAN52830001)
+2026-11-30 20:08:53.212  I  SerialService: 'TAN-5283': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5283 -> HTTP 200, 1 item(s), total=1, 0 matching row(s), no serial: {"items":[{"id":13106,"branch":"All Locations","itemCode":"TAN-5283-XL","productName":"TAN 5283 XL","category":"GARMENT","variant":null,"unit":"PCS","brand":"TANKHI DESIGNS1 PRIVATE LTD","billNo":"3947","mrp":11690.00,"sellingPrice":11690.00,"qty":1.00,"locationId":null,"locationName":null,"writtenT
+2026-11-30 20:08:53.443  I  SerialService: 'TAN-5283': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5283&locationId=1 -> HTTP 200, 1 item(s), total=1, 0 matching row(s), no serial: {"items":[{"id":13106,"branch":"All Locations","itemCode":"TAN-5283-XL","productName":"TAN 5283 XL","category":"GARMENT","variant":null,"unit":"PCS","brand":"TANKHI DESIGNS1 PRIVATE LTD","billNo":"3947","mrp":11690.00,"sellingPrice":11690.00,"qty":1.00,"locationId":null,"locationName":null,"writtenT
+2026-11-30 20:08:53.620  I  SerialService: 'TAN-5283': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5283&locationId=2 -> HTTP 200, 1 item(s), total=1, 0 matching row(s), no serial: {"items":[{"id":13106,"branch":"All Locations","itemCode":"TAN-5283-XL","productName":"TAN 5283 XL","category":"GARMENT","variant":null,"unit":"PCS","brand":"TANKHI DESIGNS1 PRIVATE LTD","billNo":"3947","mrp":11690.00,"sellingPrice":11690.00,"qty":1.00,"locationId":null,"locationName":null,"writtenT
+2026-11-30 20:08:54.173  I  SerialService: 'TAN-5283': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5283&locationId=4 -> HTTP 200, 1 item(s), total=1, 0 matching row(s), no serial: {"items":[{"id":13106,"branch":"All Locations","itemCode":"TAN-5283-XL","productName":"TAN 5283 XL","category":"GARMENT","variant":null,"unit":"PCS","brand":"TANKHI DESIGNS1 PRIVATE LTD","billNo":"3947","mrp":11690.00,"sellingPrice":11690.00,"qty":1.00,"locationId":null,"locationName":null,"writtenT
+2026-11-30 20:08:54.200  I  SerialService: 'TAN-5283': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-11-30 20:08:54.202  I  SerialService: 'TAN-5283': server holds 0 RFID(s); taking the lowest free serial 1 (TAN52830001)
+2026-11-30 20:08:55.426  I  Registration: Upload accepted for TAN52830001: HTTP 200 {"updated":1,"tags":[{"id":10606,"epc":"TAN52830001","itemCode":"TAN-5283","serialNo":1}]}
+2026-11-30 20:08:55.600  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+11-30 20:08:55.649 16972 16984 W System  : A resource failed to call CursorWindow.close. 
+11-30 20:08:55.650 16972 16984 W System  : A resource failed to call AbstractCursor.close. 
+11-30 20:08:55.652 16972 16984 W System  : A resource failed to call CursorWindow.close. 
+11-30 20:08:55.652 16972 16984 W System  : A resource failed to call AbstractCursor.close. 
+2026-11-30 20:08:55.887  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-11-30 20:08:55.891  I  Registration: Uploaded 1 tag(s); 2 still pending
+2026-11-30 20:09:17.193  I  SerialService: 'TAN-1711': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-1711 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:09:17.455  I  SerialService: 'TAN-1711': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-1711&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:09:17.630  I  SerialService: 'TAN-1711': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-1711&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:09:18.218  I  SerialService: 'TAN-1711': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-1711&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:09:18.244  I  SerialService: 'TAN-1711': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-11-30 20:09:18.245  I  SerialService: 'TAN-1711': server holds 0 RFID(s); taking the lowest free serial 1 (TAN17110001)
+2026-11-30 20:09:20.006  I  SerialService: 'TAN-1711': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-1711 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:09:20.578  I  SerialService: 'TAN-1711': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-1711&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:09:20.756  I  SerialService: 'TAN-1711': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-1711&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:09:20.961  I  SerialService: 'TAN-1711': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-1711&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:09:20.988  I  SerialService: 'TAN-1711': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-11-30 20:09:20.989  I  SerialService: 'TAN-1711': server holds 0 RFID(s); taking the lowest free serial 1 (TAN17110001)
+2026-11-30 20:09:21.605  I  Registration: Upload accepted for TAN17110001: HTTP 200 {"updated":1,"tags":[{"id":10607,"epc":"TAN17110001","itemCode":"TAN-1711","serialNo":1}]}
+2026-11-30 20:09:21.811  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-11-30 20:09:21.958  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-11-30 20:09:21.961  I  Registration: Uploaded 1 tag(s); 2 still pending
+11-30 20:09:21.995 16972 16984 W System  : A resource failed to call CursorWindow.close. 
+11-30 20:09:21.995 16972 16984 W System  : A resource failed to call AbstractCursor.close. 
+11-30 20:09:21.996 16972 16984 W System  : A resource failed to call CursorWindow.close. 
+11-30 20:09:21.997 16972 16984 W System  : A resource failed to call AbstractCursor.close. 
+11-30 20:09:39.980 16972 17120 F native  : F0000 00:00:1796049579.980096   17120 oned_decoder_client.cc:636] Check failed: recognition_options.HasBarcodeFormat(CODE_93) 
+11-30 20:09:39.980 16972 17120 F native  : terminating.
+11-30 20:09:39.980 16972 17120 F native  : F0000 00:00:1796049579.980096   17120 oned_decoder_client.cc:636] Check failed: recognition_options.HasBarcodeFormat(CODE_93) 
+11-30 20:09:39.980 16972 17120 F native  : terminating.
+--------- beginning of crash
+11-30 20:09:39.980 16972 17120 F libc    : Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 17120 (pool-4-thread-8), pid 16972 (hionapplication)
+2026-11-30 20:09:40.595  I  Session: app=2.3 (build 14) device=Newland NLS-MT93 display=MT93-GL_V2.10.010_113007 android=13 (sdk 33) server=<not configured> location=TITLI FASHIONS SURAT
+2026-11-30 20:09:40.604  I  LogUploader: Automatic log push on: paras-44a55/Titli-upload@log every 30 min as NLS-MT93-a45d6041
+2026-11-30 20:09:40.610  I  Net: wifi connected
+2026-11-30 20:09:40.612  I  Net: wifi has internet (rssi -56 dBm)
+--------- beginning of main
+11-30 20:09:40.686 17621 17621 W hionapplication: Accessing hidden method Landroid/view/ViewGroup;->makeOptionalFitsSystemWindows()V (unsupported, reflection, allowed)
+11-30 20:09:40.739 17621 17621 E FBI     : Can't load library: dlopen failed: library "libmagtsync.so" not found
+11-30 20:09:40.822 17621 17653 W Parcel  : Expecting binder but got null!
+11-30 20:09:43.300 17621 17653 W Parcel  : Expecting binder but got null!
+11-30 20:09:43.745 17621 17764 W libc    : Access denied finding property "ro.hardware.chipname"
+2026-11-30 20:09:45.464  I  ProductSync: unmapped for location 1 needed 7 page(s): 1307 row(s), server reported 1307
+2026-11-30 20:09:45.712  I  UhfSession: UHF reader powered up
+2026-11-30 20:09:45.791  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-11-30 20:09:45.980  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+11-30 20:09:46.639 17621 17653 W Parcel  : Expecting binder but got null!
+11-30 20:09:46.992 17621 17621 W libc    : Access denied finding property "vendor.scroll.fpsgo.release"
+11-30 20:09:50.593 17621 17633 W System  : A resource failed to call close. 
+11-30 20:09:50.594 17621 17633 W System  : A resource failed to call SQLiteConnectionPool.close. 
+11-30 20:09:50.595 17621 17633 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+11-30 20:09:50.595 17621 17633 W System  : A resource failed to call SQLiteConnection.close. 
+11-30 20:09:50.742 17621 17621 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+11-30 20:09:51.420 17621 17653 W Parcel  : Expecting binder but got null!
+2026-11-30 20:09:57.158  I  SerialService: 'TAN-5094': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5094 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:09:57.328  I  SerialService: 'TAN-5094': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5094&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:09:57.640  I  SerialService: 'TAN-5094': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5094&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:09:57.923  I  SerialService: 'TAN-5094': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5094&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:09:57.937  I  SerialService: 'TAN-5094': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-11-30 20:09:57.945  I  SerialService: 'TAN-5094': server holds 0 RFID(s); taking the lowest free serial 1 (TAN50940001)
+2026-11-30 20:10:00.513  I  SerialService: 'TAN-5094': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5094 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:10:00.806  I  SerialService: 'TAN-5094': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5094&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:10:00.973  I  SerialService: 'TAN-5094': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5094&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:10:01.194  I  SerialService: 'TAN-5094': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5094&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:10:01.225  I  SerialService: 'TAN-5094': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-11-30 20:10:01.226  I  SerialService: 'TAN-5094': server holds 0 RFID(s); taking the lowest free serial 1 (TAN50940001)
+2026-11-30 20:10:01.863  I  Registration: Upload accepted for TAN50940001: HTTP 200 {"updated":1,"tags":[{"id":10608,"epc":"TAN50940001","itemCode":"TAN-5094","serialNo":1}]}
+11-30 20:10:01.929 17621 17633 W System  : A resource failed to call CursorWindow.close. 
+11-30 20:10:01.929 17621 17633 W System  : A resource failed to call AbstractCursor.close. 
+11-30 20:10:01.930 17621 17633 W System  : A resource failed to call CursorWindow.close. 
+11-30 20:10:01.930 17621 17633 W System  : A resource failed to call AbstractCursor.close. 
+2026-11-30 20:10:02.042  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-11-30 20:10:02.246  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-11-30 20:10:02.251  I  Registration: Uploaded 1 tag(s); 2 still pending
+2026-11-30 20:10:09.794  I  SerialService: 'TAN-1710': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-1710 -> HTTP 200, 1 item(s), total=1, 0 matching row(s), no serial: {"items":[{"id":13125,"branch":"All Locations","itemCode":"TAN-1710-XL","productName":"TAN 1710 XL","category":"GARMENT","variant":null,"unit":"PCS","brand":"TANKHI DESIGNS1 PRIVATE LTD","billNo":"3948","mrp":10790.00,"sellingPrice":10790.00,"qty":1.00,"locationId":null,"locationName":null,"writtenT
+2026-11-30 20:10:09.993  I  SerialService: 'TAN-1710': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-1710&locationId=1 -> HTTP 200, 1 item(s), total=1, 0 matching row(s), no serial: {"items":[{"id":13125,"branch":"All Locations","itemCode":"TAN-1710-XL","productName":"TAN 1710 XL","category":"GARMENT","variant":null,"unit":"PCS","brand":"TANKHI DESIGNS1 PRIVATE LTD","billNo":"3948","mrp":10790.00,"sellingPrice":10790.00,"qty":1.00,"locationId":null,"locationName":null,"writtenT
