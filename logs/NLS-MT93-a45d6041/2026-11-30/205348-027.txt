@@ -1,0 +1,27 @@
+# pushed 2026-11-30 20:53:48.027 (backgrounded)
+# app=2.3 (build 14) device=Newland NLS-MT93 display=MT93-GL_V2.10.010_113007 android=13 (sdk 33) server=http://164.52.223.163:4636 location=TITLI FASHIONS SURAT
+# bytes 18271..20458
+
+2026-11-30 20:47:08.493  I  UhfSession: UHF reader powered down: app moved to the background
+2026-11-30 20:52:16.811  I  UhfSession: UHF reader powered up
+11-30 20:52:34.615 17621 17653 W Parcel  : Expecting binder but got null!
+2026-11-30 20:52:34.830  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-11-30 20:52:34.921  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+11-30 20:52:35.584 17621 17653 W Parcel  : Expecting binder but got null!
+11-30 20:52:36.387 17621 17633 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+11-30 20:52:36.387 17621 17633 W System  : A resource failed to call SQLiteConnection.close. 
+11-30 20:52:36.388 17621 17633 W System  : A resource failed to call SQLiteConnectionPool.close. 
+11-30 20:52:36.388 17621 17633 W System  : A resource failed to call close. 
+11-30 20:52:47.860 17621 17653 W Parcel  : Expecting binder but got null!
+11-30 20:53:34.800 17621 17633 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+11-30 20:53:34.800 17621 17633 W System  : A resource failed to call SQLiteConnection.close. 
+11-30 20:53:34.801 17621 17633 W System  : A resource failed to call SQLiteConnectionPool.close. 
+11-30 20:53:34.801 17621 17633 W System  : A resource failed to call close. 
