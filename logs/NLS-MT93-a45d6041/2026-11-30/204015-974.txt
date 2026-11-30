@@ -1,0 +1,245 @@
+# pushed 2026-11-30 20:40:15.974 (scheduled)
+# app=2.3 (build 14) device=Newland NLS-MT93 display=MT93-GL_V2.10.010_113007 android=13 (sdk 33) server=http://164.52.223.163:4636 location=TITLI FASHIONS SURAT
+# bytes 507915..13860
+
+2026-11-30 20:27:17.483  I  UhfSession: UHF reader powered down: app moved to the background
+11-30 20:27:26.178 17621 17621 E SurfaceSyncer: Failed to find sync for id=0
+11-30 20:27:26.178 17621 17621 E SurfaceSyncer: Failed to find sync for id=1
+11-30 20:27:26.178 17621 17621 E SurfaceSyncer: Failed to find sync for id=2
+11-30 20:27:28.881 17621 17653 W Parcel  : Expecting binder but got null!
+2026-11-30 20:27:29.544  I  UhfSession: UHF reader powered up
+2026-11-30 20:27:56.349  I  UhfSession: UHF reader powered down: app moved to the background
+11-30 20:27:59.135 17621 17633 W System  : A resource failed to call close. 
+11-30 20:27:59.135 17621 17633 W System  : A resource failed to call SQLiteConnectionPool.close. 
+11-30 20:27:59.135 17621 17633 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+11-30 20:27:59.135 17621 17633 W System  : A resource failed to call SQLiteConnection.close. 
+2026-11-30 20:34:55.185  I  UhfSession: UHF reader powered up
+11-30 20:36:12.251 17621 17653 W Parcel  : Expecting binder but got null!
+2026-11-30 20:36:12.667  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-11-30 20:36:12.773  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+11-30 20:36:36.849 17621 17633 W System  : A resource failed to call close. 
+11-30 20:36:36.849 17621 17633 W System  : A resource failed to call SQLiteConnectionPool.close. 
+11-30 20:36:36.849 17621 17633 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+11-30 20:36:36.849 17621 17633 W System  : A resource failed to call SQLiteConnection.close. 
+11-30 20:36:36.852 17621 17633 W System  : A resource failed to call close. 
+11-30 20:36:36.852 17621 17633 W System  : A resource failed to call SQLiteConnectionPool.close. 
+11-30 20:36:36.852 17621 17633 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+11-30 20:36:36.852 17621 17633 W System  : A resource failed to call SQLiteConnection.close. 
+11-30 20:36:36.856 17621 17633 W System  : A resource failed to call close. 
+11-30 20:36:36.856 17621 17633 W System  : A resource failed to call SQLiteConnectionPool.close. 
+11-30 20:36:36.856 17621 17633 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+11-30 20:36:36.856 17621 17633 W System  : A resource failed to call SQLiteConnection.close. 
+2026-11-30 20:36:39.870  I  SerialService: 'KCF-40170': GET http://164.52.223.163:4636/api/device/products/mapped?search=KCF-40170 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:36:40.125  I  SerialService: 'KCF-40170': GET http://164.52.223.163:4636/api/device/products/mapped?search=KCF-40170&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:36:40.346  I  SerialService: 'KCF-40170': GET http://164.52.223.163:4636/api/device/products/mapped?search=KCF-40170&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:36:40.518  I  SerialService: 'KCF-40170': GET http://164.52.223.163:4636/api/device/products/mapped?search=KCF-40170&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:36:40.544  I  SerialService: 'KCF-40170': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-11-30 20:36:40.550  I  SerialService: 'KCF-40170': server holds 0 RFID(s); taking the lowest free serial 1 (KCF401700001)
+2026-11-30 20:36:41.857  I  SerialService: 'KCF-40170': GET http://164.52.223.163:4636/api/device/products/mapped?search=KCF-40170 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:36:42.034  I  SerialService: 'KCF-40170': GET http://164.52.223.163:4636/api/device/products/mapped?search=KCF-40170&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:36:42.218  I  SerialService: 'KCF-40170': GET http://164.52.223.163:4636/api/device/products/mapped?search=KCF-40170&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:36:42.395  I  SerialService: 'KCF-40170': GET http://164.52.223.163:4636/api/device/products/mapped?search=KCF-40170&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:36:42.430  I  SerialService: 'KCF-40170': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-11-30 20:36:42.432  I  SerialService: 'KCF-40170': server holds 0 RFID(s); taking the lowest free serial 1 (KCF401700001)
+11-30 20:36:42.855 17621 17633 W System  : A resource failed to call CursorWindow.close. 
+11-30 20:36:42.855 17621 17633 W System  : A resource failed to call AbstractCursor.close. 
+11-30 20:36:42.856 17621 17633 W System  : A resource failed to call CursorWindow.close. 
+11-30 20:36:42.856 17621 17633 W System  : A resource failed to call AbstractCursor.close. 
+11-30 20:36:42.856 17621 17633 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+11-30 20:36:42.856 17621 17633 W System  : A resource failed to call SQLiteConnection.close. 
+11-30 20:36:42.857 17621 17633 W System  : A resource failed to call SQLiteConnectionPool.close. 
+11-30 20:36:42.857 17621 17633 W System  : A resource failed to call close. 
+2026-11-30 20:36:42.990  I  Registration: Upload accepted for KCF401700001: HTTP 200 {"updated":1,"tags":[{"id":10635,"epc":"KCF401700001","itemCode":"KCF-40170","serialNo":1}]}
+2026-11-30 20:36:43.204  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-11-30 20:36:43.417  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-11-30 20:36:43.420  I  Registration: Uploaded 1 tag(s); 2 still pending
+2026-11-30 20:37:06.336  I  SerialService: 'KCF-42690': GET http://164.52.223.163:4636/api/device/products/mapped?search=KCF-42690 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:37:06.617  I  SerialService: 'KCF-42690': GET http://164.52.223.163:4636/api/device/products/mapped?search=KCF-42690&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:37:06.903  I  SerialService: 'KCF-42690': GET http://164.52.223.163:4636/api/device/products/mapped?search=KCF-42690&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:37:07.184  I  SerialService: 'KCF-42690': GET http://164.52.223.163:4636/api/device/products/mapped?search=KCF-42690&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:37:07.217  I  SerialService: 'KCF-42690': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-11-30 20:37:07.219  I  SerialService: 'KCF-42690': server holds 0 RFID(s); taking the lowest free serial 1 (KCF426900001)
+2026-11-30 20:37:10.926  I  SerialService: 'KCF-42690': GET http://164.52.223.163:4636/api/device/products/mapped?search=KCF-42690 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:37:11.114  I  SerialService: 'KCF-42690': GET http://164.52.223.163:4636/api/device/products/mapped?search=KCF-42690&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:37:11.282  I  SerialService: 'KCF-42690': GET http://164.52.223.163:4636/api/device/products/mapped?search=KCF-42690&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:37:11.462  I  SerialService: 'KCF-42690': GET http://164.52.223.163:4636/api/device/products/mapped?search=KCF-42690&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:37:11.495  I  SerialService: 'KCF-42690': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-11-30 20:37:11.496  I  SerialService: 'KCF-42690': server holds 0 RFID(s); taking the lowest free serial 1 (KCF426900001)
+2026-11-30 20:37:12.315  I  Registration: Upload accepted for KCF426900001: HTTP 200 {"updated":1,"tags":[{"id":10636,"epc":"KCF426900001","itemCode":"KCF-42690","serialNo":1}]}
+2026-11-30 20:37:12.467  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-11-30 20:37:12.655  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-11-30 20:37:12.659  I  Registration: Uploaded 1 tag(s); 2 still pending
+11-30 20:37:20.020 17621 17633 W System  : A resource failed to call CursorWindow.close. 
+11-30 20:37:20.020 17621 17633 W System  : A resource failed to call AbstractCursor.close. 
+11-30 20:37:20.020 17621 17633 W System  : A resource failed to call CursorWindow.close. 
+11-30 20:37:20.020 17621 17633 W System  : A resource failed to call AbstractCursor.close. 
+2026-11-30 20:37:25.639  I  SerialService: 'KCF-42700': GET http://164.52.223.163:4636/api/device/products/mapped?search=KCF-42700 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:37:25.823  I  SerialService: 'KCF-42700': GET http://164.52.223.163:4636/api/device/products/mapped?search=KCF-42700&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:37:26.050  I  SerialService: 'KCF-42700': GET http://164.52.223.163:4636/api/device/products/mapped?search=KCF-42700&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:37:26.324  I  SerialService: 'KCF-42700': GET http://164.52.223.163:4636/api/device/products/mapped?search=KCF-42700&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:37:26.353  I  SerialService: 'KCF-42700': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-11-30 20:37:26.354  I  SerialService: 'KCF-42700': server holds 0 RFID(s); taking the lowest free serial 1 (KCF427000001)
+2026-11-30 20:37:28.728  I  SerialService: 'KCF-42700': GET http://164.52.223.163:4636/api/device/products/mapped?search=KCF-42700 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:37:28.917  I  SerialService: 'KCF-42700': GET http://164.52.223.163:4636/api/device/products/mapped?search=KCF-42700&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:37:29.186  I  SerialService: 'KCF-42700': GET http://164.52.223.163:4636/api/device/products/mapped?search=KCF-42700&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:37:29.371  I  SerialService: 'KCF-42700': GET http://164.52.223.163:4636/api/device/products/mapped?search=KCF-42700&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:37:29.403  I  SerialService: 'KCF-42700': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-11-30 20:37:29.404  I  SerialService: 'KCF-42700': server holds 0 RFID(s); taking the lowest free serial 1 (KCF427000001)
+2026-11-30 20:37:29.941  I  Registration: Upload accepted for KCF427000001: HTTP 200 {"updated":1,"tags":[{"id":10637,"epc":"KCF427000001","itemCode":"KCF-42700","serialNo":1}]}
+2026-11-30 20:37:30.045  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-11-30 20:37:30.143  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-11-30 20:37:30.146  I  Registration: Uploaded 1 tag(s); 2 still pending
+11-30 20:37:36.774 17621 17633 W System  : A resource failed to call CursorWindow.close. 
+11-30 20:37:36.774 17621 17633 W System  : A resource failed to call AbstractCursor.close. 
+11-30 20:37:36.774 17621 17633 W System  : A resource failed to call CursorWindow.close. 
+11-30 20:37:36.774 17621 17633 W System  : A resource failed to call AbstractCursor.close. 
+2026-11-30 20:37:55.585  I  SerialService: 'KCF-42850': GET http://164.52.223.163:4636/api/device/products/mapped?search=KCF-42850 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:37:55.750  I  SerialService: 'KCF-42850': GET http://164.52.223.163:4636/api/device/products/mapped?search=KCF-42850&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:37:55.919  I  SerialService: 'KCF-42850': GET http://164.52.223.163:4636/api/device/products/mapped?search=KCF-42850&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:37:56.095  I  SerialService: 'KCF-42850': GET http://164.52.223.163:4636/api/device/products/mapped?search=KCF-42850&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:37:56.122  I  SerialService: 'KCF-42850': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-11-30 20:37:56.123  I  SerialService: 'KCF-42850': server holds 0 RFID(s); taking the lowest free serial 1 (KCF428500001)
+2026-11-30 20:37:57.170  I  SerialService: 'KCF-42850': GET http://164.52.223.163:4636/api/device/products/mapped?search=KCF-42850 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:37:57.335  I  SerialService: 'KCF-42850': GET http://164.52.223.163:4636/api/device/products/mapped?search=KCF-42850&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:37:57.566  I  SerialService: 'KCF-42850': GET http://164.52.223.163:4636/api/device/products/mapped?search=KCF-42850&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:37:57.753  I  SerialService: 'KCF-42850': GET http://164.52.223.163:4636/api/device/products/mapped?search=KCF-42850&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:37:57.786  I  SerialService: 'KCF-42850': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-11-30 20:37:57.788  I  SerialService: 'KCF-42850': server holds 0 RFID(s); taking the lowest free serial 1 (KCF428500001)
+2026-11-30 20:37:58.452  I  Registration: Upload accepted for KCF428500001: HTTP 200 {"updated":1,"tags":[{"id":10638,"epc":"KCF428500001","itemCode":"KCF-42850","serialNo":1}]}
+2026-11-30 20:37:58.710  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-11-30 20:37:58.810  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-11-30 20:37:58.814  I  Registration: Uploaded 1 tag(s); 2 still pending
+2026-11-30 20:38:16.214  I  SerialService: 'KCF-42070': GET http://164.52.223.163:4636/api/device/products/mapped?search=KCF-42070 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:38:16.385  I  SerialService: 'KCF-42070': GET http://164.52.223.163:4636/api/device/products/mapped?search=KCF-42070&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:38:16.549  I  SerialService: 'KCF-42070': GET http://164.52.223.163:4636/api/device/products/mapped?search=KCF-42070&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:38:16.717  I  SerialService: 'KCF-42070': GET http://164.52.223.163:4636/api/device/products/mapped?search=KCF-42070&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:38:16.737  I  SerialService: 'KCF-42070': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-11-30 20:38:16.738  I  SerialService: 'KCF-42070': server holds 0 RFID(s); taking the lowest free serial 1 (KCF420700001)
+2026-11-30 20:38:18.999  I  SerialService: 'KCF-42070': GET http://164.52.223.163:4636/api/device/products/mapped?search=KCF-42070 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+11-30 20:38:19.050 17621 17633 W System  : A resource failed to call CursorWindow.close. 
+11-30 20:38:19.050 17621 17633 W System  : A resource failed to call AbstractCursor.close. 
+11-30 20:38:19.055 17621 17633 W System  : A resource failed to call CursorWindow.close. 
+11-30 20:38:19.055 17621 17633 W System  : A resource failed to call AbstractCursor.close. 
+11-30 20:38:19.055 17621 17633 W System  : A resource failed to call CursorWindow.close. 
+11-30 20:38:19.055 17621 17633 W System  : A resource failed to call AbstractCursor.close. 
+2026-11-30 20:38:19.179  I  SerialService: 'KCF-42070': GET http://164.52.223.163:4636/api/device/products/mapped?search=KCF-42070&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:38:19.364  I  SerialService: 'KCF-42070': GET http://164.52.223.163:4636/api/device/products/mapped?search=KCF-42070&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:38:19.567  I  SerialService: 'KCF-42070': GET http://164.52.223.163:4636/api/device/products/mapped?search=KCF-42070&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:38:19.602  I  SerialService: 'KCF-42070': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-11-30 20:38:19.604  I  SerialService: 'KCF-42070': server holds 0 RFID(s); taking the lowest free serial 1 (KCF420700001)
+2026-11-30 20:38:20.472  I  Registration: Upload accepted for KCF420700001: HTTP 200 {"updated":1,"tags":[{"id":10639,"epc":"KCF420700001","itemCode":"KCF-42070","serialNo":1}]}
+2026-11-30 20:38:20.590  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-11-30 20:38:20.698  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-11-30 20:38:20.703  I  Registration: Uploaded 1 tag(s); 2 still pending
+2026-11-30 20:38:43.095  I  SerialService: 'KCF-35930': GET http://164.52.223.163:4636/api/device/products/mapped?search=KCF-35930 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:38:43.263  I  SerialService: 'KCF-35930': GET http://164.52.223.163:4636/api/device/products/mapped?search=KCF-35930&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:38:43.617  I  SerialService: 'KCF-35930': GET http://164.52.223.163:4636/api/device/products/mapped?search=KCF-35930&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:38:43.783  I  SerialService: 'KCF-35930': GET http://164.52.223.163:4636/api/device/products/mapped?search=KCF-35930&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:38:43.804  I  SerialService: 'KCF-35930': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-11-30 20:38:43.806  I  SerialService: 'KCF-35930': server holds 0 RFID(s); taking the lowest free serial 1 (KCF359300001)
+2026-11-30 20:38:47.291  I  SerialService: 'KCF-35930': GET http://164.52.223.163:4636/api/device/products/mapped?search=KCF-35930 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:38:47.495  I  SerialService: 'KCF-35930': GET http://164.52.223.163:4636/api/device/products/mapped?search=KCF-35930&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:38:47.944  I  SerialService: 'KCF-35930': GET http://164.52.223.163:4636/api/device/products/mapped?search=KCF-35930&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:38:48.130  I  SerialService: 'KCF-35930': GET http://164.52.223.163:4636/api/device/products/mapped?search=KCF-35930&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-11-30 20:38:48.157  I  SerialService: 'KCF-35930': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-11-30 20:38:48.159  I  SerialService: 'KCF-35930': server holds 0 RFID(s); taking the lowest free serial 1 (KCF359300001)
+2026-11-30 20:38:48.712  I  Registration: Upload accepted for KCF359300001: HTTP 200 {"updated":1,"tags":[{"id":10640,"epc":"KCF359300001","itemCode":"KCF-35930","serialNo":1}]}
+2026-11-30 20:38:48.963  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-11-30 20:38:49.079  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-11-30 20:38:49.083  I  Registration: Uploaded 1 tag(s); 2 still pending
+11-30 20:38:53.413 17621 17653 W Parcel  : Expecting binder but got null!
+11-30 20:38:57.493 17621 17633 W System  : A resource failed to call CursorWindow.close. 
+11-30 20:38:57.493 17621 17633 W System  : A resource failed to call AbstractCursor.close. 
+11-30 20:38:57.494 17621 17633 W System  : A resource failed to call CursorWindow.close. 
+11-30 20:38:57.494 17621 17633 W System  : A resource failed to call AbstractCursor.close. 
+11-30 20:38:57.497 17621 17633 W System  : A resource failed to call CursorWindow.close. 
+11-30 20:38:57.497 17621 17633 W System  : A resource failed to call AbstractCursor.close. 
+11-30 20:38:57.498 17621 17633 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+11-30 20:38:57.498 17621 17633 W System  : A resource failed to call SQLiteConnection.close. 
+11-30 20:38:57.500 17621 17633 W System  : A resource failed to call SQLiteConnectionPool.close. 
+11-30 20:38:57.500 17621 17633 W System  : A resource failed to call close. 
+11-30 20:39:09.219 17621 17621 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+11-30 20:39:14.722 17621 17653 W Parcel  : Expecting binder but got null!
+11-30 20:39:16.967 17621 17653 W Parcel  : Expecting binder but got null!
+11-30 20:39:18.225 17621 17621 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+11-30 20:39:18.801 17621 17653 W Parcel  : Expecting binder but got null!
+11-30 20:39:19.666 17621 17621 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+2026-11-30 20:39:20.066  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-11-30 20:39:20.324  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+11-30 20:39:46.737 17621 17653 W Parcel  : Expecting binder but got null!
+11-30 20:40:10.362 17621 17621 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+2026-11-30 20:40:10.630  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-11-30 20:40:10.736  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+11-30 20:40:11.454 17621 17653 W Parcel  : Expecting binder but got null!
