@@ -1,0 +1,1201 @@
+# pushed 2026-12-01 14:02:10.905 (backgrounded)
+# app=2.3 (build 14) device=Newland NLS-MT93 display=MT93-GL_V2.10.010_113007 android=13 (sdk 33) server=http://164.52.223.163:4636 location=TITLI FASHIONS SURAT
+# bytes 92546..250142
+
+12-01 13:41:18.405 17621 17653 W Parcel  : Expecting binder but got null!
+12-01 13:41:25.262 17621 17653 W Parcel  : Expecting binder but got null!
+12-01 13:41:29.655 17621 17633 W System  : A resource failed to call CursorWindow.close. 
+12-01 13:41:29.655 17621 17633 W System  : A resource failed to call AbstractCursor.close. 
+12-01 13:41:29.656 17621 17633 W System  : A resource failed to call CursorWindow.close. 
+12-01 13:41:29.656 17621 17633 W System  : A resource failed to call AbstractCursor.close. 
+12-01 13:41:29.657 17621 17633 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-01 13:41:29.657 17621 17633 W System  : A resource failed to call SQLiteConnection.close. 
+12-01 13:41:29.657 17621 17633 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-01 13:41:29.657 17621 17633 W System  : A resource failed to call close. 
+2026-12-01 13:41:32.591  I  SerialService: 'MJC-7282-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7282-XL -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:41:32.766  I  SerialService: 'MJC-7282-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7282-XL&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:41:32.951  I  SerialService: 'MJC-7282-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7282-XL&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:41:33.304  I  SerialService: 'MJC-7282-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7282-XL&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:41:33.333  I  SerialService: 'MJC-7282-XL': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-01 13:41:33.334  I  SerialService: 'MJC-7282-XL': server holds 0 RFID(s); taking the lowest free serial 1 (MJC7282XL0001)
+2026-12-01 13:41:35.240  I  SerialService: 'MJC-7282-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7282-XL -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:41:35.407  I  SerialService: 'MJC-7282-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7282-XL&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:41:35.588  I  SerialService: 'MJC-7282-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7282-XL&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:41:35.813  I  SerialService: 'MJC-7282-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7282-XL&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:41:35.845  I  SerialService: 'MJC-7282-XL': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-01 13:41:35.846  I  SerialService: 'MJC-7282-XL': server holds 0 RFID(s); taking the lowest free serial 1 (MJC7282XL0001)
+2026-12-01 13:41:36.697  I  Registration: Upload accepted for MJC7282XL0001: HTTP 200 {"updated":1,"tags":[{"id":10646,"epc":"MJC7282XL0001","itemCode":"MJC-7282-XL","serialNo":1}]}
+2026-12-01 13:41:36.787  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-01 13:41:36.887  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-01 13:41:36.891  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-01 13:41:42.965 17621 17653 W Parcel  : Expecting binder but got null!
+12-01 13:41:45.773 17621 17633 W System  : A resource failed to call CursorWindow.close. 
+12-01 13:41:45.773 17621 17633 W System  : A resource failed to call AbstractCursor.close. 
+12-01 13:41:45.773 17621 17633 W System  : A resource failed to call CursorWindow.close. 
+12-01 13:41:45.773 17621 17633 W System  : A resource failed to call AbstractCursor.close. 
+12-01 13:41:46.647 17621 17621 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+12-01 13:41:48.116 17621 17653 W Parcel  : Expecting binder but got null!
+12-01 13:41:53.655 17621 17621 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+2026-12-01 13:41:53.875  I  SerialService: 'MJC-7401-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7401-XL -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:41:54.122  I  SerialService: 'MJC-7401-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7401-XL&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:41:54.288  I  SerialService: 'MJC-7401-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7401-XL&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:41:54.460  I  SerialService: 'MJC-7401-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7401-XL&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:41:54.491  I  SerialService: 'MJC-7401-XL': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-01 13:41:54.492  I  SerialService: 'MJC-7401-XL': server holds 0 RFID(s); taking the lowest free serial 1 (MJC7401XL0001)
+2026-12-01 13:41:56.341  I  SerialService: 'MJC-7401-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7401-XL -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:41:56.523  I  SerialService: 'MJC-7401-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7401-XL&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:41:56.689  I  SerialService: 'MJC-7401-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7401-XL&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:41:56.931  I  SerialService: 'MJC-7401-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7401-XL&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:41:56.960  I  SerialService: 'MJC-7401-XL': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-01 13:41:56.962  I  SerialService: 'MJC-7401-XL': server holds 0 RFID(s); taking the lowest free serial 1 (MJC7401XL0001)
+2026-12-01 13:41:59.325  I  Registration: Upload accepted for MJC7401XL0001: HTTP 200 {"updated":1,"tags":[{"id":10647,"epc":"MJC7401XL0001","itemCode":"MJC-7401-XL","serialNo":1}]}
+2026-12-01 13:41:59.422  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+12-01 13:41:59.488 17621 17633 W System  : A resource failed to call CursorWindow.close. 
+12-01 13:41:59.488 17621 17633 W System  : A resource failed to call AbstractCursor.close. 
+12-01 13:41:59.489 17621 17633 W System  : A resource failed to call CursorWindow.close. 
+12-01 13:41:59.489 17621 17633 W System  : A resource failed to call AbstractCursor.close. 
+2026-12-01 13:41:59.539  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-01 13:41:59.541  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-01 13:42:04.199 17621 17653 W Parcel  : Expecting binder but got null!
+12-01 13:42:12.911 17621 17653 W Parcel  : Expecting binder but got null!
+12-01 13:42:24.033 17621 17653 W Parcel  : Expecting binder but got null!
+2026-12-01 13:42:26.245  I  SerialService: 'MJC-7572-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7572-XL -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:42:26.428  I  SerialService: 'MJC-7572-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7572-XL&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:42:26.617  I  SerialService: 'MJC-7572-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7572-XL&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:42:26.855  I  SerialService: 'MJC-7572-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7572-XL&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:42:26.879  I  SerialService: 'MJC-7572-XL': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-01 13:42:26.880  I  SerialService: 'MJC-7572-XL': server holds 0 RFID(s); taking the lowest free serial 1 (MJC7572XL0001)
+12-01 13:42:31.563 17621 17621 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+2026-12-01 13:42:31.718  I  SerialService: 'MJC-7541-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7541-L -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:42:31.992  I  SerialService: 'MJC-7541-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7541-L&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:42:32.167  I  SerialService: 'MJC-7541-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7541-L&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:42:32.350  I  SerialService: 'MJC-7541-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7541-L&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:42:32.381  I  SerialService: 'MJC-7541-L': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-01 13:42:32.383  I  SerialService: 'MJC-7541-L': server holds 0 RFID(s); taking the lowest free serial 1 (MJC7541L0001)
+12-01 13:42:33.299 17621 17633 W System  : A resource failed to call CursorWindow.close. 
+12-01 13:42:33.299 17621 17633 W System  : A resource failed to call AbstractCursor.close. 
+12-01 13:42:33.301 17621 17633 W System  : A resource failed to call CursorWindow.close. 
+12-01 13:42:33.301 17621 17633 W System  : A resource failed to call AbstractCursor.close. 
+2026-12-01 13:42:34.320  I  SerialService: 'MJC-7541-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7541-L -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:42:34.581  I  SerialService: 'MJC-7541-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7541-L&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:42:34.808  I  SerialService: 'MJC-7541-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7541-L&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:42:34.968  I  SerialService: 'MJC-7541-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7541-L&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:42:34.993  I  SerialService: 'MJC-7541-L': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-01 13:42:34.995  I  SerialService: 'MJC-7541-L': server holds 0 RFID(s); taking the lowest free serial 1 (MJC7541L0001)
+2026-12-01 13:42:35.824  I  Registration: Upload accepted for MJC7541L0001: HTTP 200 {"updated":1,"tags":[{"id":10648,"epc":"MJC7541L0001","itemCode":"MJC-7541-L","serialNo":1}]}
+2026-12-01 13:42:35.913  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-01 13:42:36.032  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-01 13:42:36.034  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-01 13:42:43.774 17621 17653 W Parcel  : Expecting binder but got null!
+12-01 13:42:50.737 17621 17621 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+12-01 13:42:51.514 17621 17653 W Parcel  : Expecting binder but got null!
+12-01 13:43:01.250 17621 17621 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+2026-12-01 13:43:01.516  I  SerialService: 'MJC-7382-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7382-L -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:43:01.677  I  SerialService: 'MJC-7382-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7382-L&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:43:01.847  I  SerialService: 'MJC-7382-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7382-L&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:43:02.022  I  SerialService: 'MJC-7382-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7382-L&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:43:02.050  I  SerialService: 'MJC-7382-L': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-01 13:43:02.051  I  SerialService: 'MJC-7382-L': server holds 0 RFID(s); taking the lowest free serial 1 (MJC7382L0001)
+2026-12-01 13:43:03.514  I  SerialService: 'MJC-7382-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7382-L -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:43:03.675  I  SerialService: 'MJC-7382-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7382-L&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:43:03.878  I  SerialService: 'MJC-7382-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7382-L&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:43:04.050  I  SerialService: 'MJC-7382-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7382-L&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:43:04.073  I  SerialService: 'MJC-7382-L': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-01 13:43:04.074  I  SerialService: 'MJC-7382-L': server holds 0 RFID(s); taking the lowest free serial 1 (MJC7382L0001)
+2026-12-01 13:43:04.993  I  Registration: Upload accepted for MJC7382L0001: HTTP 200 {"updated":1,"tags":[{"id":10649,"epc":"MJC7382L0001","itemCode":"MJC-7382-L","serialNo":1}]}
+2026-12-01 13:43:05.088  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-01 13:43:05.198  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-01 13:43:05.201  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-01 13:43:06.441 17621 17633 W System  : A resource failed to call CursorWindow.close. 
+12-01 13:43:06.441 17621 17633 W System  : A resource failed to call AbstractCursor.close. 
+12-01 13:43:06.441 17621 17633 W System  : A resource failed to call CursorWindow.close. 
+12-01 13:43:06.441 17621 17633 W System  : A resource failed to call AbstractCursor.close. 
+12-01 13:43:06.447 17621 17633 W System  : A resource failed to call CursorWindow.close. 
+12-01 13:43:06.447 17621 17633 W System  : A resource failed to call AbstractCursor.close. 
+12-01 13:43:06.447 17621 17633 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-01 13:43:06.448 17621 17633 W System  : A resource failed to call SQLiteConnection.close. 
+12-01 13:43:06.448 17621 17633 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-01 13:43:06.448 17621 17633 W System  : A resource failed to call close. 
+12-01 13:43:13.021 17621 17653 W Parcel  : Expecting binder but got null!
+12-01 13:43:24.717 17621 17653 W Parcel  : Expecting binder but got null!
+12-01 13:43:33.368 17621 17621 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+2026-12-01 13:43:40.041  I  SerialService: 'MJC-7433-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7433-L -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:43:40.217  I  SerialService: 'MJC-7433-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7433-L&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:43:40.378  I  SerialService: 'MJC-7433-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7433-L&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:43:40.550  I  SerialService: 'MJC-7433-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7433-L&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:43:40.571  I  SerialService: 'MJC-7433-L': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-01 13:43:40.574  I  SerialService: 'MJC-7433-L': server holds 0 RFID(s); taking the lowest free serial 1 (MJC7433L0001)
+12-01 13:43:42.055 17621 17633 W System  : A resource failed to call CursorWindow.close. 
+12-01 13:43:42.055 17621 17633 W System  : A resource failed to call AbstractCursor.close. 
+2026-12-01 13:44:14.578  I  SerialService: 'MJC-7433-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7433-L -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:44:14.739  I  SerialService: 'MJC-7433-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7433-L&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:44:14.897  I  SerialService: 'MJC-7433-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7433-L&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:44:15.067  I  SerialService: 'MJC-7433-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7433-L&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:44:15.091  I  SerialService: 'MJC-7433-L': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-01 13:44:15.093  I  SerialService: 'MJC-7433-L': server holds 0 RFID(s); taking the lowest free serial 1 (MJC7433L0001)
+12-01 13:44:15.549 17621 17633 W System  : A resource failed to call CursorWindow.close. 
+12-01 13:44:15.549 17621 17633 W System  : A resource failed to call AbstractCursor.close. 
+12-01 13:44:15.558 17621 17633 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-01 13:44:15.558 17621 17633 W System  : A resource failed to call SQLiteConnection.close. 
+12-01 13:44:15.561 17621 17633 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-01 13:44:15.561 17621 17633 W System  : A resource failed to call close. 
+2026-12-01 13:44:15.932  I  Registration: Upload accepted for MJC7433L0001: HTTP 200 {"updated":1,"tags":[{"id":10650,"epc":"MJC7433L0001","itemCode":"MJC-7433-L","serialNo":1}]}
+2026-12-01 13:44:16.030  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-01 13:44:16.118  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-01 13:44:16.121  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-01 13:44:39.997 17621 17653 W Parcel  : Expecting binder but got null!
+12-01 13:44:52.335 17621 17653 W Parcel  : Expecting binder but got null!
+12-01 13:45:02.392 17621 17621 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+2026-12-01 13:45:05.257  I  SerialService: 'MJC-7232-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7232-L -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:45:05.439  I  SerialService: 'MJC-7232-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7232-L&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:45:05.599  I  SerialService: 'MJC-7232-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7232-L&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:45:05.753  I  SerialService: 'MJC-7232-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7232-L&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:45:05.775  I  SerialService: 'MJC-7232-L': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-01 13:45:05.776  I  SerialService: 'MJC-7232-L': server holds 0 RFID(s); taking the lowest free serial 1 (MJC7232L0001)
+2026-12-01 13:45:14.373  I  SerialService: 'MJC-7232-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7232-L -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:45:14.519  I  SerialService: 'MJC-7232-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7232-L&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:45:14.713  I  SerialService: 'MJC-7232-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7232-L&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:45:14.903  I  SerialService: 'MJC-7232-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7232-L&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:45:14.933  I  SerialService: 'MJC-7232-L': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-01 13:45:14.935  I  SerialService: 'MJC-7232-L': server holds 0 RFID(s); taking the lowest free serial 1 (MJC7232L0001)
+2026-12-01 13:45:15.700  I  Registration: Upload accepted for MJC7232L0001: HTTP 200 {"updated":1,"tags":[{"id":10651,"epc":"MJC7232L0001","itemCode":"MJC-7232-L","serialNo":1}]}
+2026-12-01 13:45:15.793  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-01 13:45:15.880  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-01 13:45:15.885  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-01 13:45:25.262 17621 17653 W Parcel  : Expecting binder but got null!
+12-01 13:45:31.429 17621 17633 W System  : A resource failed to call CursorWindow.close. 
+12-01 13:45:31.429 17621 17633 W System  : A resource failed to call AbstractCursor.close. 
+12-01 13:45:31.433 17621 17633 W System  : A resource failed to call CursorWindow.close. 
+12-01 13:45:31.433 17621 17633 W System  : A resource failed to call AbstractCursor.close. 
+12-01 13:45:35.366 17621 17653 W Parcel  : Expecting binder but got null!
+2026-12-01 13:45:48.074  I  SerialService: 'MJC-7616-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7616-L -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:45:48.220  I  SerialService: 'MJC-7616-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7616-L&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:45:48.380  I  SerialService: 'MJC-7616-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7616-L&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:45:48.552  I  SerialService: 'MJC-7616-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7616-L&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:45:48.583  I  SerialService: 'MJC-7616-L': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-01 13:45:48.585  I  SerialService: 'MJC-7616-L': server holds 0 RFID(s); taking the lowest free serial 1 (MJC7616L0001)
+2026-12-01 13:45:50.520  I  SerialService: 'MJC-7616-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7616-L -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:45:50.684  I  SerialService: 'MJC-7616-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7616-L&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:45:50.847  I  SerialService: 'MJC-7616-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7616-L&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:45:51.234  I  SerialService: 'MJC-7616-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7616-L&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:45:51.259  I  SerialService: 'MJC-7616-L': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-01 13:45:51.260  I  SerialService: 'MJC-7616-L': server holds 0 RFID(s); taking the lowest free serial 1 (MJC7616L0001)
+2026-12-01 13:45:51.981  I  Registration: Upload accepted for MJC7616L0001: HTTP 200 {"updated":1,"tags":[{"id":10652,"epc":"MJC7616L0001","itemCode":"MJC-7616-L","serialNo":1}]}
+2026-12-01 13:45:52.074  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-01 13:45:52.163  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-01 13:45:52.165  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-01 13:46:04.849 17621 17633 W System  : A resource failed to call CursorWindow.close. 
+12-01 13:46:04.849 17621 17633 W System  : A resource failed to call AbstractCursor.close. 
+12-01 13:46:04.850 17621 17633 W System  : A resource failed to call CursorWindow.close. 
+12-01 13:46:04.850 17621 17633 W System  : A resource failed to call AbstractCursor.close. 
+12-01 13:46:04.856 17621 17633 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-01 13:46:04.856 17621 17633 W System  : A resource failed to call SQLiteConnection.close. 
+12-01 13:46:04.856 17621 17633 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-01 13:46:04.856 17621 17633 W System  : A resource failed to call close. 
+12-01 13:46:08.793 17621 17653 W Parcel  : Expecting binder but got null!
+12-01 13:46:14.174 17621 17653 W Parcel  : Expecting binder but got null!
+12-01 13:46:40.550 17621 17621 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+2026-12-01 13:46:44.472  I  SerialService: 'MJC-7539-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7539-L -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:46:44.663  I  SerialService: 'MJC-7539-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7539-L&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:46:44.833  I  SerialService: 'MJC-7539-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7539-L&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:46:45.000  I  SerialService: 'MJC-7539-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7539-L&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:46:45.022  I  SerialService: 'MJC-7539-L': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-01 13:46:45.023  I  SerialService: 'MJC-7539-L': server holds 0 RFID(s); taking the lowest free serial 1 (MJC7539L0001)
+2026-12-01 13:46:46.205  I  SerialService: 'MJC-7539-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7539-L -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:46:46.363  I  SerialService: 'MJC-7539-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7539-L&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:46:46.547  I  SerialService: 'MJC-7539-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7539-L&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:46:46.703  I  SerialService: 'MJC-7539-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7539-L&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:46:46.727  I  SerialService: 'MJC-7539-L': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-01 13:46:46.728  I  SerialService: 'MJC-7539-L': server holds 0 RFID(s); taking the lowest free serial 1 (MJC7539L0001)
+2026-12-01 13:46:49.174  W  Registration: Write failed: Write Failed after 3 attempts. Keep tag close and try again.
+2026-12-01 13:46:52.207  I  SerialService: 'MJC-7539-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7539-L -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:46:52.392  I  SerialService: 'MJC-7539-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7539-L&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:46:52.615  I  SerialService: 'MJC-7539-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7539-L&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:46:52.769  I  SerialService: 'MJC-7539-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7539-L&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:46:52.794  I  SerialService: 'MJC-7539-L': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-01 13:46:52.795  I  SerialService: 'MJC-7539-L': server holds 0 RFID(s); taking the lowest free serial 1 (MJC7539L0001)
+2026-12-01 13:46:53.573  I  Registration: Upload accepted for MJC7539L0001: HTTP 200 {"updated":1,"tags":[{"id":10653,"epc":"MJC7539L0001","itemCode":"MJC-7539-L","serialNo":1}]}
+2026-12-01 13:46:53.671  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-01 13:46:53.758  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-01 13:46:53.761  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-01 13:47:05.256 17621 17653 W Parcel  : Expecting binder but got null!
+12-01 13:47:14.731 17621 17621 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+12-01 13:47:15.405 17621 17653 W Parcel  : Expecting binder but got null!
+12-01 13:47:17.243 17621 17633 W System  : A resource failed to call CursorWindow.close. 
+12-01 13:47:17.243 17621 17633 W System  : A resource failed to call AbstractCursor.close. 
+12-01 13:47:17.243 17621 17633 W System  : A resource failed to call CursorWindow.close. 
+12-01 13:47:17.244 17621 17633 W System  : A resource failed to call AbstractCursor.close. 
+12-01 13:47:17.244 17621 17633 W System  : A resource failed to call CursorWindow.close. 
+12-01 13:47:17.244 17621 17633 W System  : A resource failed to call AbstractCursor.close. 
+12-01 13:47:17.245 17621 17633 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-01 13:47:17.245 17621 17633 W System  : A resource failed to call SQLiteConnection.close. 
+12-01 13:47:17.245 17621 17633 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-01 13:47:17.246 17621 17633 W System  : A resource failed to call close. 
+12-01 13:47:18.209 17621 17621 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+2026-12-01 13:47:18.357  I  SerialService: 'MJC-008-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-008-L -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:47:18.511  I  SerialService: 'MJC-008-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-008-L&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:47:18.666  I  SerialService: 'MJC-008-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-008-L&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:47:18.830  I  SerialService: 'MJC-008-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-008-L&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:47:18.855  I  SerialService: 'MJC-008-L': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-01 13:47:18.856  I  SerialService: 'MJC-008-L': server holds 0 RFID(s); taking the lowest free serial 1 (MJC008L0001)
+2026-12-01 13:47:21.661  I  SerialService: 'MJC-008-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-008-L -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:47:21.862  I  SerialService: 'MJC-008-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-008-L&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:47:22.025  I  SerialService: 'MJC-008-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-008-L&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:47:22.179  I  SerialService: 'MJC-008-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-008-L&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:47:22.205  I  SerialService: 'MJC-008-L': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-01 13:47:22.206  I  SerialService: 'MJC-008-L': server holds 0 RFID(s); taking the lowest free serial 1 (MJC008L0001)
+2026-12-01 13:47:22.782  I  Registration: Upload accepted for MJC008L0001: HTTP 200 {"updated":1,"tags":[{"id":10654,"epc":"MJC008L0001","itemCode":"MJC-008-L","serialNo":1}]}
+2026-12-01 13:47:22.870  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-01 13:47:22.957  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-01 13:47:22.962  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-01 13:47:32.092 17621 17653 W Parcel  : Expecting binder but got null!
+12-01 13:47:33.082 17621 17633 W System  : A resource failed to call CursorWindow.close. 
+12-01 13:47:33.082 17621 17633 W System  : A resource failed to call AbstractCursor.close. 
+12-01 13:47:33.083 17621 17633 W System  : A resource failed to call CursorWindow.close. 
+12-01 13:47:33.084 17621 17633 W System  : A resource failed to call AbstractCursor.close. 
+12-01 13:47:37.468 17621 17653 W Parcel  : Expecting binder but got null!
+12-01 13:47:46.866 17621 17621 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+12-01 13:47:49.147 17621 17653 W Parcel  : Expecting binder but got null!
+2026-12-01 13:47:49.630  I  SerialService: 'MJC-7605-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7605-L -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:47:49.790  I  SerialService: 'MJC-7605-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7605-L&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:47:49.964  I  SerialService: 'MJC-7605-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7605-L&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:47:50.251  I  SerialService: 'MJC-7605-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7605-L&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:47:50.276  I  SerialService: 'MJC-7605-L': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-01 13:47:50.277  I  SerialService: 'MJC-7605-L': server holds 0 RFID(s); taking the lowest free serial 1 (MJC7605L0001)
+2026-12-01 13:47:51.870  I  SerialService: 'MJC-7605-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7605-XL -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:47:52.056  I  SerialService: 'MJC-7605-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7605-XL&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:47:52.232  I  SerialService: 'MJC-7605-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7605-XL&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:47:52.506  I  SerialService: 'MJC-7605-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7605-XL&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:47:52.533  I  SerialService: 'MJC-7605-XL': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-01 13:47:52.534  I  SerialService: 'MJC-7605-XL': server holds 0 RFID(s); taking the lowest free serial 1 (MJC7605XL0001)
+2026-12-01 13:47:54.333  I  SerialService: 'MJC-7605-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7605-XL -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:47:54.531  I  SerialService: 'MJC-7605-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7605-XL&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:47:54.753  I  SerialService: 'MJC-7605-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7605-XL&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:47:54.963  I  SerialService: 'MJC-7605-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7605-XL&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:47:54.991  I  SerialService: 'MJC-7605-XL': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-01 13:47:54.992  I  SerialService: 'MJC-7605-XL': server holds 0 RFID(s); taking the lowest free serial 1 (MJC7605XL0001)
+2026-12-01 13:47:55.529  I  Registration: Upload accepted for MJC7605XL0001: HTTP 200 {"updated":1,"tags":[{"id":10655,"epc":"MJC7605XL0001","itemCode":"MJC-7605-XL","serialNo":1}]}
+2026-12-01 13:47:55.622  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-01 13:47:55.702  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-01 13:47:55.705  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-01 13:48:02.449 17621 17653 W Parcel  : Expecting binder but got null!
+12-01 13:48:03.831 17621 17633 W System  : A resource failed to call CursorWindow.close. 
+12-01 13:48:03.831 17621 17633 W System  : A resource failed to call AbstractCursor.close. 
+12-01 13:48:03.832 17621 17633 W System  : A resource failed to call CursorWindow.close. 
+12-01 13:48:03.832 17621 17633 W System  : A resource failed to call AbstractCursor.close. 
+12-01 13:48:03.833 17621 17633 W System  : A resource failed to call CursorWindow.close. 
+12-01 13:48:03.833 17621 17633 W System  : A resource failed to call AbstractCursor.close. 
+12-01 13:48:20.861 17621 17653 W Parcel  : Expecting binder but got null!
+2026-12-01 13:48:31.973  I  SerialService: 'MJC-7519-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7519-XL -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:48:32.125  I  SerialService: 'MJC-7519-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7519-XL&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:48:32.288  I  SerialService: 'MJC-7519-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7519-XL&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:48:32.491  I  SerialService: 'MJC-7519-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7519-XL&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:48:32.521  I  SerialService: 'MJC-7519-XL': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-01 13:48:32.522  I  SerialService: 'MJC-7519-XL': server holds 0 RFID(s); taking the lowest free serial 1 (MJC7519XL0001)
+2026-12-01 13:48:35.066  I  SerialService: 'MJC-7519-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7519-XL -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:48:35.225  I  SerialService: 'MJC-7519-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7519-XL&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:48:35.392  I  SerialService: 'MJC-7519-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7519-XL&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:48:35.577  I  SerialService: 'MJC-7519-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7519-XL&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:48:35.604  I  SerialService: 'MJC-7519-XL': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-01 13:48:35.605  I  SerialService: 'MJC-7519-XL': server holds 0 RFID(s); taking the lowest free serial 1 (MJC7519XL0001)
+2026-12-01 13:48:36.416  I  Registration: Upload accepted for MJC7519XL0001: HTTP 200 {"updated":1,"tags":[{"id":10656,"epc":"MJC7519XL0001","itemCode":"MJC-7519-XL","serialNo":1}]}
+2026-12-01 13:48:36.514  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-01 13:48:36.606  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-01 13:48:36.608  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-01 13:48:37.130 17621 17633 W System  : A resource failed to call CursorWindow.close. 
+12-01 13:48:37.131 17621 17633 W System  : A resource failed to call AbstractCursor.close. 
+12-01 13:48:37.132 17621 17633 W System  : A resource failed to call CursorWindow.close. 
+12-01 13:48:37.132 17621 17633 W System  : A resource failed to call AbstractCursor.close. 
+12-01 13:48:37.151 17621 17633 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-01 13:48:37.151 17621 17633 W System  : A resource failed to call SQLiteConnection.close. 
+12-01 13:48:37.151 17621 17633 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-01 13:48:37.151 17621 17633 W System  : A resource failed to call close. 
+12-01 13:48:40.971 17621 17653 W Parcel  : Expecting binder but got null!
+12-01 13:48:46.181 17621 17653 W Parcel  : Expecting binder but got null!
+2026-12-01 13:48:57.867  I  SerialService: 'MJC-7277-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7277-L -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:48:58.015  I  SerialService: 'MJC-7277-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7277-L&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:48:58.206  I  SerialService: 'MJC-7277-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7277-L&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:48:58.360  I  SerialService: 'MJC-7277-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7277-L&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:48:58.386  I  SerialService: 'MJC-7277-L': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-01 13:48:58.388  I  SerialService: 'MJC-7277-L': server holds 0 RFID(s); taking the lowest free serial 1 (MJC7277L0001)
+2026-12-01 13:48:59.228  I  SerialService: 'MJC-7277-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7277-L -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:48:59.389  I  SerialService: 'MJC-7277-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7277-L&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:48:59.552  I  SerialService: 'MJC-7277-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7277-L&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:48:59.740  I  SerialService: 'MJC-7277-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7277-L&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:48:59.762  I  SerialService: 'MJC-7277-L': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-01 13:48:59.763  I  SerialService: 'MJC-7277-L': server holds 0 RFID(s); taking the lowest free serial 1 (MJC7277L0001)
+2026-12-01 13:49:00.403  I  Registration: Upload accepted for MJC7277L0001: HTTP 200 {"updated":1,"tags":[{"id":10657,"epc":"MJC7277L0001","itemCode":"MJC-7277-L","serialNo":1}]}
+2026-12-01 13:49:00.484  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-01 13:49:00.576  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-01 13:49:00.579  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-01 13:49:05.407 17621 17653 W Parcel  : Expecting binder but got null!
+12-01 13:49:07.751 17621 17633 W System  : A resource failed to call CursorWindow.close. 
+12-01 13:49:07.751 17621 17633 W System  : A resource failed to call AbstractCursor.close. 
+12-01 13:49:07.751 17621 17633 W System  : A resource failed to call CursorWindow.close. 
+12-01 13:49:07.752 17621 17633 W System  : A resource failed to call AbstractCursor.close. 
+12-01 13:49:09.916 17621 17653 W Parcel  : Expecting binder but got null!
+2026-12-01 13:49:25.264  I  SerialService: 'MJC-7492-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7492-L -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:49:25.474  I  SerialService: 'MJC-7492-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7492-L&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:49:25.740  I  SerialService: 'MJC-7492-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7492-L&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:49:25.944  I  SerialService: 'MJC-7492-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7492-L&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:49:25.974  I  SerialService: 'MJC-7492-L': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-01 13:49:25.975  I  SerialService: 'MJC-7492-L': server holds 0 RFID(s); taking the lowest free serial 1 (MJC7492L0001)
+2026-12-01 13:49:28.196  I  SerialService: 'MJC-7492-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7492-L -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:49:28.361  I  SerialService: 'MJC-7492-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7492-L&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:49:28.524  I  SerialService: 'MJC-7492-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7492-L&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:49:28.681  I  SerialService: 'MJC-7492-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7492-L&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:49:28.702  I  SerialService: 'MJC-7492-L': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-01 13:49:28.703  I  SerialService: 'MJC-7492-L': server holds 0 RFID(s); taking the lowest free serial 1 (MJC7492L0001)
+2026-12-01 13:49:29.280  I  Registration: Upload accepted for MJC7492L0001: HTTP 200 {"updated":1,"tags":[{"id":10658,"epc":"MJC7492L0001","itemCode":"MJC-7492-L","serialNo":1}]}
+2026-12-01 13:49:29.473  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-01 13:49:29.564  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-01 13:49:29.566  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-01 13:49:36.684 17621 17653 W Parcel  : Expecting binder but got null!
+12-01 13:49:40.980 17621 17633 W System  : A resource failed to call CursorWindow.close. 
+12-01 13:49:40.980 17621 17633 W System  : A resource failed to call AbstractCursor.close. 
+12-01 13:49:40.980 17621 17633 W System  : A resource failed to call CursorWindow.close. 
+12-01 13:49:40.980 17621 17633 W System  : A resource failed to call AbstractCursor.close. 
+12-01 13:49:40.986 17621 17633 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-01 13:49:40.986 17621 17633 W System  : A resource failed to call SQLiteConnection.close. 
+12-01 13:49:40.987 17621 17633 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-01 13:49:40.987 17621 17633 W System  : A resource failed to call close. 
+12-01 13:49:48.171 17621 17653 W Parcel  : Expecting binder but got null!
+2026-12-01 13:49:55.846  I  SerialService: 'MJC-015-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-015-L -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:49:56.899  I  SerialService: 'MJC-015-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-015-L&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:49:57.074  I  SerialService: 'MJC-015-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-015-L&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:49:57.458  I  SerialService: 'MJC-015-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-015-L&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:49:57.485  I  SerialService: 'MJC-015-L': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-01 13:49:57.487  I  SerialService: 'MJC-015-L': server holds 0 RFID(s); taking the lowest free serial 1 (MJC015L0001)
+2026-12-01 13:49:58.933  I  SerialService: 'MJC-015-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-015-L -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:49:59.089  I  SerialService: 'MJC-015-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-015-L&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:49:59.257  I  SerialService: 'MJC-015-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-015-L&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:49:59.407  I  SerialService: 'MJC-015-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-015-L&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:49:59.435  I  SerialService: 'MJC-015-L': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-01 13:49:59.436  I  SerialService: 'MJC-015-L': server holds 0 RFID(s); taking the lowest free serial 1 (MJC015L0001)
+12-01 13:49:59.873 17621 17633 W System  : A resource failed to call CursorWindow.close. 
+12-01 13:49:59.873 17621 17633 W System  : A resource failed to call AbstractCursor.close. 
+12-01 13:49:59.873 17621 17633 W System  : A resource failed to call CursorWindow.close. 
+12-01 13:49:59.873 17621 17633 W System  : A resource failed to call AbstractCursor.close. 
+2026-12-01 13:49:59.994  I  Registration: Upload accepted for MJC015L0001: HTTP 200 {"updated":1,"tags":[{"id":10659,"epc":"MJC015L0001","itemCode":"MJC-015-L","serialNo":1}]}
+2026-12-01 13:50:00.092  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-01 13:50:00.273  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-01 13:50:00.277  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-01 13:50:05.377 17621 17653 W Parcel  : Expecting binder but got null!
+12-01 13:50:14.645 17621 17653 W Parcel  : Expecting binder but got null!
+12-01 13:50:24.564 17621 17621 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+2026-12-01 13:50:30.882  I  SerialService: 'MJC-7586-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7586-L -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:50:31.036  I  SerialService: 'MJC-7586-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7586-L&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:50:31.236  I  SerialService: 'MJC-7586-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7586-L&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:50:31.398  I  SerialService: 'MJC-7586-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7586-L&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:50:31.417  I  SerialService: 'MJC-7586-L': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-01 13:50:31.418  I  SerialService: 'MJC-7586-L': server holds 0 RFID(s); taking the lowest free serial 1 (MJC7586L0001)
+2026-12-01 13:50:36.788  I  SerialService: 'MJC-7586-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7586-L -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:50:36.946  I  SerialService: 'MJC-7586-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7586-L&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:50:37.107  I  SerialService: 'MJC-7586-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7586-L&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:50:37.254  I  SerialService: 'MJC-7586-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7586-L&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:50:37.279  I  SerialService: 'MJC-7586-L': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-01 13:50:37.281  I  SerialService: 'MJC-7586-L': server holds 0 RFID(s); taking the lowest free serial 1 (MJC7586L0001)
+12-01 13:50:37.376 17621 17633 W System  : A resource failed to call CursorWindow.close. 
+12-01 13:50:37.376 17621 17633 W System  : A resource failed to call AbstractCursor.close. 
+12-01 13:50:37.378 17621 17633 W System  : A resource failed to call CursorWindow.close. 
+12-01 13:50:37.378 17621 17633 W System  : A resource failed to call AbstractCursor.close. 
+12-01 13:50:37.379 17621 17633 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-01 13:50:37.379 17621 17633 W System  : A resource failed to call SQLiteConnection.close. 
+12-01 13:50:37.380 17621 17633 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-01 13:50:37.380 17621 17633 W System  : A resource failed to call close. 
+2026-12-01 13:50:38.371  I  Registration: Upload accepted for MJC7586L0001: HTTP 200 {"updated":1,"tags":[{"id":10660,"epc":"MJC7586L0001","itemCode":"MJC-7586-L","serialNo":1}]}
+2026-12-01 13:50:38.471  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-01 13:50:38.560  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-01 13:50:38.562  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-01 13:50:43.469 17621 17653 W Parcel  : Expecting binder but got null!
+12-01 13:50:48.802 17621 17653 W Parcel  : Expecting binder but got null!
+2026-12-01 13:51:01.955  I  SerialService: 'MJC-7601-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7601-L -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:51:02.106  I  SerialService: 'MJC-7601-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7601-L&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:51:02.304  I  SerialService: 'MJC-7601-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7601-L&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:51:02.484  I  SerialService: 'MJC-7601-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7601-L&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:51:02.508  I  SerialService: 'MJC-7601-L': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-01 13:51:02.509  I  SerialService: 'MJC-7601-L': server holds 0 RFID(s); taking the lowest free serial 1 (MJC7601L0001)
+2026-12-01 13:51:04.103  I  SerialService: 'MJC-7601-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7601-L -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:51:04.292  I  SerialService: 'MJC-7601-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7601-L&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:51:04.513  I  SerialService: 'MJC-7601-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7601-L&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:51:04.695  I  SerialService: 'MJC-7601-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7601-L&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:51:04.712  I  SerialService: 'MJC-7601-L': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-01 13:51:04.713  I  SerialService: 'MJC-7601-L': server holds 0 RFID(s); taking the lowest free serial 1 (MJC7601L0001)
+12-01 13:51:04.750 17621 17633 W System  : A resource failed to call CursorWindow.close. 
+12-01 13:51:04.750 17621 17633 W System  : A resource failed to call AbstractCursor.close. 
+12-01 13:51:04.751 17621 17633 W System  : A resource failed to call CursorWindow.close. 
+12-01 13:51:04.751 17621 17633 W System  : A resource failed to call AbstractCursor.close. 
+2026-12-01 13:51:05.562  I  Registration: Upload accepted for MJC7601L0001: HTTP 200 {"updated":1,"tags":[{"id":10661,"epc":"MJC7601L0001","itemCode":"MJC-7601-L","serialNo":1}]}
+2026-12-01 13:51:05.662  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-01 13:51:05.739  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-01 13:51:05.743  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-01 13:51:14.461 17621 17653 W Parcel  : Expecting binder but got null!
+12-01 13:51:18.285 17621 17653 W Parcel  : Expecting binder but got null!
+2026-12-01 13:51:22.500  I  SerialService: 'MJC-7507-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7507-L -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:51:22.651  I  SerialService: 'MJC-7507-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7507-L&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:51:22.807  I  SerialService: 'MJC-7507-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7507-L&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:51:22.962  I  SerialService: 'MJC-7507-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7507-L&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:51:22.980  I  SerialService: 'MJC-7507-L': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-01 13:51:22.981  I  SerialService: 'MJC-7507-L': server holds 0 RFID(s); taking the lowest free serial 1 (MJC7507L0001)
+2026-12-01 13:51:26.243  I  SerialService: 'MJC-7507-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7507-L -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:51:26.513  I  SerialService: 'MJC-7507-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7507-L&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:51:26.694  I  SerialService: 'MJC-7507-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7507-L&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:51:26.874  I  SerialService: 'MJC-7507-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7507-L&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:51:26.896  I  SerialService: 'MJC-7507-L': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-01 13:51:26.897  I  SerialService: 'MJC-7507-L': server holds 0 RFID(s); taking the lowest free serial 1 (MJC7507L0001)
+2026-12-01 13:51:27.743  I  Registration: Upload accepted for MJC7507L0001: HTTP 200 {"updated":1,"tags":[{"id":10662,"epc":"MJC7507L0001","itemCode":"MJC-7507-L","serialNo":1}]}
+2026-12-01 13:51:27.830  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-01 13:51:27.930  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-01 13:51:27.934  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-01 13:51:30.383 17621 17633 W System  : A resource failed to call CursorWindow.close. 
+12-01 13:51:30.383 17621 17633 W System  : A resource failed to call AbstractCursor.close. 
+12-01 13:51:30.384 17621 17633 W System  : A resource failed to call CursorWindow.close. 
+12-01 13:51:30.384 17621 17633 W System  : A resource failed to call AbstractCursor.close. 
+12-01 13:51:32.563 17621 17653 W Parcel  : Expecting binder but got null!
+12-01 13:51:36.632 17621 17653 W Parcel  : Expecting binder but got null!
+12-01 13:51:58.088 17621 17621 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+2026-12-01 13:52:01.721  I  SerialService: 'MJC-7033-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7033-L -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:52:01.876  I  SerialService: 'MJC-7033-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7033-L&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:52:02.029  I  SerialService: 'MJC-7033-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7033-L&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:52:02.184  I  SerialService: 'MJC-7033-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7033-L&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:52:02.210  I  SerialService: 'MJC-7033-L': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-01 13:52:02.212  I  SerialService: 'MJC-7033-L': server holds 0 RFID(s); taking the lowest free serial 1 (MJC7033L0001)
+2026-12-01 13:52:03.318  I  SerialService: 'MJC-7033-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7033-L -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:52:03.474  I  SerialService: 'MJC-7033-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7033-L&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:52:03.728  I  SerialService: 'MJC-7033-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7033-L&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:52:03.885  I  SerialService: 'MJC-7033-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7033-L&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:52:03.904  I  SerialService: 'MJC-7033-L': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-01 13:52:03.905  I  SerialService: 'MJC-7033-L': server holds 0 RFID(s); taking the lowest free serial 1 (MJC7033L0001)
+2026-12-01 13:52:04.651  I  Registration: Upload accepted for MJC7033L0001: HTTP 200 {"updated":1,"tags":[{"id":10663,"epc":"MJC7033L0001","itemCode":"MJC-7033-L","serialNo":1}]}
+2026-12-01 13:52:04.752  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-01 13:52:04.847  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-01 13:52:04.849  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-01 13:52:14.695 17621 17653 W Parcel  : Expecting binder but got null!
+12-01 13:52:22.496 17621 17653 W Parcel  : Expecting binder but got null!
+12-01 13:52:28.610 17621 17621 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+2026-12-01 13:52:28.773  I  SerialService: 'MJC-7450-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7450-L -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:52:28.917  I  SerialService: 'MJC-7450-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7450-L&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:52:29.072  I  SerialService: 'MJC-7450-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7450-L&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:52:29.218  I  SerialService: 'MJC-7450-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7450-L&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:52:29.242  I  SerialService: 'MJC-7450-L': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-01 13:52:29.243  I  SerialService: 'MJC-7450-L': server holds 0 RFID(s); taking the lowest free serial 1 (MJC7450L0001)
+12-01 13:52:34.402 17621 17633 W System  : A resource failed to call CursorWindow.close. 
+12-01 13:52:34.402 17621 17633 W System  : A resource failed to call AbstractCursor.close. 
+12-01 13:52:34.416 17621 17633 W System  : A resource failed to call CursorWindow.close. 
+12-01 13:52:34.416 17621 17633 W System  : A resource failed to call AbstractCursor.close. 
+12-01 13:52:34.417 17621 17633 W System  : A resource failed to call CursorWindow.close. 
+12-01 13:52:34.417 17621 17633 W System  : A resource failed to call AbstractCursor.close. 
+12-01 13:52:34.418 17621 17633 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-01 13:52:34.418 17621 17633 W System  : A resource failed to call SQLiteConnection.close. 
+12-01 13:52:34.419 17621 17633 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-01 13:52:34.419 17621 17633 W System  : A resource failed to call close. 
+2026-12-01 13:52:49.197  I  SerialService: 'MJC-7450-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7450-L -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:52:49.359  I  SerialService: 'MJC-7450-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7450-L&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:52:49.514  I  SerialService: 'MJC-7450-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7450-L&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:52:49.673  I  SerialService: 'MJC-7450-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7450-L&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:52:49.701  I  SerialService: 'MJC-7450-L': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-01 13:52:49.702  I  SerialService: 'MJC-7450-L': server holds 0 RFID(s); taking the lowest free serial 1 (MJC7450L0001)
+2026-12-01 13:52:50.518  I  Registration: Upload accepted for MJC7450L0001: HTTP 200 {"updated":1,"tags":[{"id":10664,"epc":"MJC7450L0001","itemCode":"MJC-7450-L","serialNo":1}]}
+2026-12-01 13:52:50.601  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-01 13:52:50.702  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-01 13:52:50.706  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-01 13:52:54.421 17621 17633 W System  : A resource failed to call CursorWindow.close. 
+12-01 13:52:54.421 17621 17633 W System  : A resource failed to call AbstractCursor.close. 
+2026-12-01 13:53:10.408  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-01 13:53:10.503  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+12-01 13:53:10.945 17621 17653 W Parcel  : Expecting binder but got null!
+12-01 13:53:16.770 17621 17653 W Parcel  : Expecting binder but got null!
+12-01 13:53:25.492 17621 17621 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+2026-12-01 13:53:28.545  I  SerialService: 'MJC-7234-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7234-L -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:53:28.709  I  SerialService: 'MJC-7234-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7234-L&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:53:28.859  I  SerialService: 'MJC-7234-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7234-L&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:53:29.053  I  SerialService: 'MJC-7234-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7234-L&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:53:29.073  I  SerialService: 'MJC-7234-L': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-01 13:53:29.074  I  SerialService: 'MJC-7234-L': server holds 0 RFID(s); taking the lowest free serial 1 (MJC7234L0001)
+2026-12-01 13:53:30.122  I  SerialService: 'MJC-7234-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7234-L -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:53:30.273  I  SerialService: 'MJC-7234-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7234-L&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:53:30.432  I  SerialService: 'MJC-7234-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7234-L&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:53:30.614  I  SerialService: 'MJC-7234-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7234-L&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:53:30.639  I  SerialService: 'MJC-7234-L': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-01 13:53:30.640  I  SerialService: 'MJC-7234-L': server holds 0 RFID(s); taking the lowest free serial 1 (MJC7234L0001)
+2026-12-01 13:53:31.415  I  Registration: Upload accepted for MJC7234L0001: HTTP 200 {"updated":1,"tags":[{"id":10665,"epc":"MJC7234L0001","itemCode":"MJC-7234-L","serialNo":1}]}
+2026-12-01 13:53:31.510  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-01 13:53:31.598  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-01 13:53:31.601  I  Registration: Uploaded 1 tag(s); 2 still pending
+2026-12-01 13:53:43.866  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-01 13:53:43.966  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+12-01 13:53:44.302 17621 17653 W Parcel  : Expecting binder but got null!
+12-01 13:53:49.417 17621 17653 W Parcel  : Expecting binder but got null!
+12-01 13:53:54.833 17621 17621 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+2026-12-01 13:53:55.056  I  SerialService: 'MJC-7230-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7230-L -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:53:55.231  I  SerialService: 'MJC-7230-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7230-L&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:53:55.456  I  SerialService: 'MJC-7230-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7230-L&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:53:55.775  I  SerialService: 'MJC-7230-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7230-L&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:53:55.803  I  SerialService: 'MJC-7230-L': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-01 13:53:55.804  I  SerialService: 'MJC-7230-L': server holds 0 RFID(s); taking the lowest free serial 1 (MJC7230L0001)
+2026-12-01 13:53:57.375  I  SerialService: 'MJC-7230-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7230-L -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:53:57.654  I  SerialService: 'MJC-7230-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7230-L&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:53:57.805  I  SerialService: 'MJC-7230-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7230-L&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:53:57.961  I  SerialService: 'MJC-7230-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7230-L&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:53:57.979  I  SerialService: 'MJC-7230-L': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-01 13:53:57.982  I  SerialService: 'MJC-7230-L': server holds 0 RFID(s); taking the lowest free serial 1 (MJC7230L0001)
+2026-12-01 13:53:58.830  I  Registration: Upload accepted for MJC7230L0001: HTTP 200 {"updated":1,"tags":[{"id":10666,"epc":"MJC7230L0001","itemCode":"MJC-7230-L","serialNo":1}]}
+2026-12-01 13:53:58.972  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-01 13:53:59.072  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-01 13:53:59.075  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-01 13:54:01.337 17621 17633 W System  : A resource failed to call CursorWindow.close. 
+12-01 13:54:01.337 17621 17633 W System  : A resource failed to call AbstractCursor.close. 
+12-01 13:54:01.338 17621 17633 W System  : A resource failed to call CursorWindow.close. 
+12-01 13:54:01.338 17621 17633 W System  : A resource failed to call AbstractCursor.close. 
+12-01 13:54:01.354 17621 17633 W System  : A resource failed to call CursorWindow.close. 
+12-01 13:54:01.354 17621 17633 W System  : A resource failed to call AbstractCursor.close. 
+12-01 13:54:01.354 17621 17633 W System  : A resource failed to call CursorWindow.close. 
+12-01 13:54:01.354 17621 17633 W System  : A resource failed to call AbstractCursor.close. 
+12-01 13:54:01.355 17621 17633 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-01 13:54:01.355 17621 17633 W System  : A resource failed to call SQLiteConnection.close. 
+12-01 13:54:01.355 17621 17633 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-01 13:54:01.355 17621 17633 W System  : A resource failed to call close. 
+12-01 13:54:03.728 17621 17653 W Parcel  : Expecting binder but got null!
+12-01 13:54:17.631 17621 17653 W Parcel  : Expecting binder but got null!
+12-01 13:54:23.930 17621 17621 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+2026-12-01 13:54:24.105  I  SerialService: 'MJC-7445-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7445-L -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:54:24.261  I  SerialService: 'MJC-7445-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7445-L&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:54:24.493  I  SerialService: 'MJC-7445-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7445-L&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:54:24.704  I  SerialService: 'MJC-7445-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7445-L&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:54:24.735  I  SerialService: 'MJC-7445-L': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-01 13:54:24.736  I  SerialService: 'MJC-7445-L': server holds 0 RFID(s); taking the lowest free serial 1 (MJC7445L0001)
+2026-12-01 13:54:26.428  I  SerialService: 'MJC-7445-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7445-L -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:54:26.586  I  SerialService: 'MJC-7445-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7445-L&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:54:26.914  I  SerialService: 'MJC-7445-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7445-L&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:54:27.059  I  SerialService: 'MJC-7445-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7445-L&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:54:27.086  I  SerialService: 'MJC-7445-L': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-01 13:54:27.087  I  SerialService: 'MJC-7445-L': server holds 0 RFID(s); taking the lowest free serial 1 (MJC7445L0001)
+2026-12-01 13:54:27.964  I  Registration: Upload accepted for MJC7445L0001: HTTP 200 {"updated":1,"tags":[{"id":10667,"epc":"MJC7445L0001","itemCode":"MJC-7445-L","serialNo":1}]}
+2026-12-01 13:54:28.074  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-01 13:54:28.233  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-01 13:54:28.236  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-01 13:54:32.417 17621 17653 W Parcel  : Expecting binder but got null!
+12-01 13:54:36.846 17621 17653 W Parcel  : Expecting binder but got null!
+12-01 13:54:37.956 17621 17633 W System  : A resource failed to call CursorWindow.close. 
+12-01 13:54:37.956 17621 17633 W System  : A resource failed to call AbstractCursor.close. 
+12-01 13:54:37.956 17621 17633 W System  : A resource failed to call CursorWindow.close. 
+12-01 13:54:37.956 17621 17633 W System  : A resource failed to call AbstractCursor.close. 
+2026-12-01 13:54:48.464  I  SerialService: 'MJC-7370-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7370-L -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:54:48.698  I  SerialService: 'MJC-7370-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7370-L&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:54:48.881  I  SerialService: 'MJC-7370-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7370-L&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:54:49.151  I  SerialService: 'MJC-7370-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7370-L&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:54:49.181  I  SerialService: 'MJC-7370-L': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-01 13:54:49.182  I  SerialService: 'MJC-7370-L': server holds 0 RFID(s); taking the lowest free serial 1 (MJC7370L0001)
+2026-12-01 13:54:51.969  I  SerialService: 'MJC-7370-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7370-L -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:54:52.118  I  SerialService: 'MJC-7370-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7370-L&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:54:52.282  I  SerialService: 'MJC-7370-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7370-L&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:54:52.442  I  SerialService: 'MJC-7370-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7370-L&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:54:52.476  I  SerialService: 'MJC-7370-L': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-01 13:54:52.477  I  SerialService: 'MJC-7370-L': server holds 0 RFID(s); taking the lowest free serial 1 (MJC7370L0001)
+12-01 13:54:52.965 17621 17633 W System  : A resource failed to call CursorWindow.close. 
+12-01 13:54:52.965 17621 17633 W System  : A resource failed to call AbstractCursor.close. 
+12-01 13:54:52.966 17621 17633 W System  : A resource failed to call CursorWindow.close. 
+12-01 13:54:52.967 17621 17633 W System  : A resource failed to call AbstractCursor.close. 
+2026-12-01 13:54:53.222  I  Registration: Upload accepted for MJC7370L0001: HTTP 200 {"updated":1,"tags":[{"id":10668,"epc":"MJC7370L0001","itemCode":"MJC-7370-L","serialNo":1}]}
+2026-12-01 13:54:53.306  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-01 13:54:53.407  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-01 13:54:53.410  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-01 13:55:03.681 17621 17653 W Parcel  : Expecting binder but got null!
+12-01 13:55:08.707 17621 17653 W Parcel  : Expecting binder but got null!
+12-01 13:55:20.212 17621 17621 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+2026-12-01 13:55:20.393  I  SerialService: 'MJC-7134-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7134-L -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:55:20.546  I  SerialService: 'MJC-7134-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7134-L&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:55:20.812  I  SerialService: 'MJC-7134-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7134-L&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:55:20.999  I  SerialService: 'MJC-7134-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7134-L&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:55:21.022  I  SerialService: 'MJC-7134-L': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-01 13:55:21.023  I  SerialService: 'MJC-7134-L': server holds 0 RFID(s); taking the lowest free serial 1 (MJC7134L0001)
+2026-12-01 13:55:24.123  I  SerialService: 'MJC-7134-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7134-L -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:55:24.333  I  SerialService: 'MJC-7134-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7134-L&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:55:24.554  I  SerialService: 'MJC-7134-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7134-L&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:55:24.716  I  SerialService: 'MJC-7134-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7134-L&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:55:24.746  I  SerialService: 'MJC-7134-L': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-01 13:55:24.748  I  SerialService: 'MJC-7134-L': server holds 0 RFID(s); taking the lowest free serial 1 (MJC7134L0001)
+2026-12-01 13:55:25.646  I  Registration: Upload accepted for MJC7134L0001: HTTP 200 {"updated":1,"tags":[{"id":10669,"epc":"MJC7134L0001","itemCode":"MJC-7134-L","serialNo":1}]}
+2026-12-01 13:55:25.748  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-01 13:55:25.875  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-01 13:55:25.878  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-01 13:55:26.062 17621 17633 W System  : A resource failed to call CursorWindow.close. 
+12-01 13:55:26.062 17621 17633 W System  : A resource failed to call AbstractCursor.close. 
+12-01 13:55:26.063 17621 17633 W System  : A resource failed to call CursorWindow.close. 
+12-01 13:55:26.063 17621 17633 W System  : A resource failed to call AbstractCursor.close. 
+12-01 13:55:26.069 17621 17633 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-01 13:55:26.070 17621 17633 W System  : A resource failed to call SQLiteConnection.close. 
+12-01 13:55:26.070 17621 17633 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-01 13:55:26.070 17621 17633 W System  : A resource failed to call close. 
+12-01 13:55:31.181 17621 17653 W Parcel  : Expecting binder but got null!
+12-01 13:55:38.765 17621 17653 W Parcel  : Expecting binder but got null!
+2026-12-01 13:56:08.202  I  SerialService: 'MJC-7602-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7602-L -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:56:08.505  I  SerialService: 'MJC-7602-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7602-L&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:56:08.673  I  SerialService: 'MJC-7602-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7602-L&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:56:08.859  I  SerialService: 'MJC-7602-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7602-L&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:56:08.888  I  SerialService: 'MJC-7602-L': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-01 13:56:08.889  I  SerialService: 'MJC-7602-L': server holds 0 RFID(s); taking the lowest free serial 1 (MJC7602L0001)
+2026-12-01 13:56:10.313  I  SerialService: 'MJC-7602-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7602-L -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:56:10.534  I  SerialService: 'MJC-7602-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7602-L&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:56:10.731  I  SerialService: 'MJC-7602-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7602-L&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:56:10.917  I  SerialService: 'MJC-7602-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7602-L&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:56:10.945  I  SerialService: 'MJC-7602-L': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-01 13:56:10.946  I  SerialService: 'MJC-7602-L': server holds 0 RFID(s); taking the lowest free serial 1 (MJC7602L0001)
+2026-12-01 13:56:11.867  I  Registration: Upload accepted for MJC7602L0001: HTTP 200 {"updated":1,"tags":[{"id":10670,"epc":"MJC7602L0001","itemCode":"MJC-7602-L","serialNo":1}]}
+2026-12-01 13:56:12.051  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-01 13:56:12.180  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-01 13:56:12.182  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-01 13:56:16.357 17621 17653 W Parcel  : Expecting binder but got null!
+12-01 13:56:20.292 17621 17653 W Parcel  : Expecting binder but got null!
+12-01 13:56:34.487 17621 17633 W System  : A resource failed to call CursorWindow.close. 
+12-01 13:56:34.487 17621 17633 W System  : A resource failed to call AbstractCursor.close. 
+12-01 13:56:34.488 17621 17633 W System  : A resource failed to call CursorWindow.close. 
+12-01 13:56:34.488 17621 17633 W System  : A resource failed to call AbstractCursor.close. 
+2026-12-01 13:56:40.264  I  SerialService: 'MJC-7596-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7596-XL -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:56:40.454  I  SerialService: 'MJC-7596-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7596-XL&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:56:40.625  I  SerialService: 'MJC-7596-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7596-XL&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:56:40.837  I  SerialService: 'MJC-7596-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7596-XL&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:56:40.854  I  SerialService: 'MJC-7596-XL': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-01 13:56:40.855  I  SerialService: 'MJC-7596-XL': server holds 0 RFID(s); taking the lowest free serial 1 (MJC7596XL0001)
+12-01 13:56:41.050 17621 17653 W Parcel  : Expecting binder but got null!
+12-01 13:56:56.383 17621 17621 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+2026-12-01 13:56:56.582  I  SerialService: 'MJC-7596-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7596-XL -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:56:56.762  I  SerialService: 'MJC-7596-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7596-XL&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:56:56.921  I  SerialService: 'MJC-7596-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7596-XL&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:56:57.173  I  SerialService: 'MJC-7596-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7596-XL&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:56:57.198  I  SerialService: 'MJC-7596-XL': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-01 13:56:57.199  I  SerialService: 'MJC-7596-XL': server holds 0 RFID(s); taking the lowest free serial 1 (MJC7596XL0001)
+2026-12-01 13:56:59.081  I  SerialService: 'MJC-7596-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7596-XL -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:56:59.247  I  SerialService: 'MJC-7596-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7596-XL&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:56:59.407  I  SerialService: 'MJC-7596-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7596-XL&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:56:59.568  I  SerialService: 'MJC-7596-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7596-XL&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:56:59.598  I  SerialService: 'MJC-7596-XL': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-01 13:56:59.599  I  SerialService: 'MJC-7596-XL': server holds 0 RFID(s); taking the lowest free serial 1 (MJC7596XL0001)
+2026-12-01 13:57:00.378  I  Registration: Upload accepted for MJC7596XL0001: HTTP 200 {"updated":1,"tags":[{"id":10671,"epc":"MJC7596XL0001","itemCode":"MJC-7596-XL","serialNo":1}]}
+2026-12-01 13:57:00.468  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-01 13:57:00.602  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-01 13:57:00.604  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-01 13:57:05.110 17621 17653 W Parcel  : Expecting binder but got null!
+12-01 13:57:07.781 17621 17633 W System  : A resource failed to call CursorWindow.close. 
+12-01 13:57:07.781 17621 17633 W System  : A resource failed to call AbstractCursor.close. 
+12-01 13:57:07.781 17621 17633 W System  : A resource failed to call CursorWindow.close. 
+12-01 13:57:07.781 17621 17633 W System  : A resource failed to call AbstractCursor.close. 
+12-01 13:57:07.787 17621 17633 W System  : A resource failed to call CursorWindow.close. 
+12-01 13:57:07.788 17621 17633 W System  : A resource failed to call AbstractCursor.close. 
+12-01 13:57:07.791 17621 17633 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-01 13:57:07.791 17621 17633 W System  : A resource failed to call SQLiteConnection.close. 
+12-01 13:57:07.791 17621 17633 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-01 13:57:07.791 17621 17633 W System  : A resource failed to call close. 
+12-01 13:57:10.207 17621 17653 W Parcel  : Expecting binder but got null!
+2026-12-01 13:57:22.568  I  SerialService: 'MJC-7605-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7605-L -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:57:22.723  I  SerialService: 'MJC-7605-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7605-L&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:57:22.879  I  SerialService: 'MJC-7605-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7605-L&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:57:23.038  I  SerialService: 'MJC-7605-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7605-L&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:57:23.061  I  SerialService: 'MJC-7605-L': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-01 13:57:23.062  I  SerialService: 'MJC-7605-L': server holds 0 RFID(s); taking the lowest free serial 1 (MJC7605L0001)
+2026-12-01 13:57:23.940  I  SerialService: 'MJC-7605-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7605-L -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:57:24.096  I  SerialService: 'MJC-7605-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7605-L&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:57:24.242  I  SerialService: 'MJC-7605-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7605-L&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:57:24.392  I  SerialService: 'MJC-7605-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7605-L&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:57:24.420  I  SerialService: 'MJC-7605-L': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-01 13:57:24.421  I  SerialService: 'MJC-7605-L': server holds 0 RFID(s); taking the lowest free serial 1 (MJC7605L0001)
+2026-12-01 13:57:25.013  I  Registration: Upload accepted for MJC7605L0001: HTTP 200 {"updated":1,"tags":[{"id":10672,"epc":"MJC7605L0001","itemCode":"MJC-7605-L","serialNo":1}]}
+2026-12-01 13:57:25.113  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-01 13:57:25.201  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-01 13:57:25.204  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-01 13:57:29.887 17621 17653 W Parcel  : Expecting binder but got null!
+12-01 13:57:33.782 17621 17653 W Parcel  : Expecting binder but got null!
+2026-12-01 13:57:41.474  I  SerialService: 'MJC-7613-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7613-L -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:57:41.660  I  SerialService: 'MJC-7613-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7613-L&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:57:41.819  I  SerialService: 'MJC-7613-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7613-L&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:57:41.993  I  SerialService: 'MJC-7613-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7613-L&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:57:42.028  I  SerialService: 'MJC-7613-L': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-01 13:57:42.029  I  SerialService: 'MJC-7613-L': server holds 0 RFID(s); taking the lowest free serial 1 (MJC7613L0001)
+2026-12-01 13:57:44.047  I  SerialService: 'MJC-7613-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7613-L -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:57:44.224  I  SerialService: 'MJC-7613-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7613-L&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:57:44.389  I  SerialService: 'MJC-7613-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7613-L&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:57:44.693  I  SerialService: 'MJC-7613-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7613-L&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:57:44.719  I  SerialService: 'MJC-7613-L': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-01 13:57:44.720  I  SerialService: 'MJC-7613-L': server holds 0 RFID(s); taking the lowest free serial 1 (MJC7613L0001)
+12-01 13:57:45.439 17621 17633 W System  : A resource failed to call CursorWindow.close. 
+12-01 13:57:45.439 17621 17633 W System  : A resource failed to call AbstractCursor.close. 
+12-01 13:57:45.439 17621 17633 W System  : A resource failed to call CursorWindow.close. 
+12-01 13:57:45.439 17621 17633 W System  : A resource failed to call AbstractCursor.close. 
+12-01 13:57:45.450 17621 17633 W System  : A resource failed to call CursorWindow.close. 
+12-01 13:57:45.450 17621 17633 W System  : A resource failed to call AbstractCursor.close. 
+12-01 13:57:45.450 17621 17633 W System  : A resource failed to call CursorWindow.close. 
+12-01 13:57:45.450 17621 17633 W System  : A resource failed to call AbstractCursor.close. 
+2026-12-01 13:57:45.549  I  Registration: Upload accepted for MJC7613L0001: HTTP 200 {"updated":1,"tags":[{"id":10673,"epc":"MJC7613L0001","itemCode":"MJC-7613-L","serialNo":1}]}
+2026-12-01 13:57:45.666  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-01 13:57:45.782  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-01 13:57:45.786  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-01 13:57:50.312 17621 17653 W Parcel  : Expecting binder but got null!
+12-01 13:57:59.933 17621 17653 W Parcel  : Expecting binder but got null!
+2026-12-01 13:58:08.534  I  SerialService: 'MJC-7549-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7549-L -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:58:08.742  I  SerialService: 'MJC-7549-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7549-L&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:58:08.907  I  SerialService: 'MJC-7549-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7549-L&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:58:09.053  I  SerialService: 'MJC-7549-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7549-L&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:58:09.080  I  SerialService: 'MJC-7549-L': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-01 13:58:09.082  I  SerialService: 'MJC-7549-L': server holds 0 RFID(s); taking the lowest free serial 1 (MJC7549L0001)
+2026-12-01 13:58:12.282  I  SerialService: 'MJC-7549-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7549-L -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:58:12.440  I  SerialService: 'MJC-7549-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7549-L&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:58:12.601  I  SerialService: 'MJC-7549-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7549-L&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:58:12.778  I  SerialService: 'MJC-7549-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7549-L&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:58:12.807  I  SerialService: 'MJC-7549-L': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-01 13:58:12.808  I  SerialService: 'MJC-7549-L': server holds 0 RFID(s); taking the lowest free serial 1 (MJC7549L0001)
+2026-12-01 13:58:13.744  I  Registration: Upload accepted for MJC7549L0001: HTTP 200 {"updated":1,"tags":[{"id":10674,"epc":"MJC7549L0001","itemCode":"MJC-7549-L","serialNo":1}]}
+2026-12-01 13:58:13.922  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-01 13:58:14.031  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-01 13:58:14.035  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-01 13:58:18.770 17621 17633 W System  : A resource failed to call CursorWindow.close. 
+12-01 13:58:18.770 17621 17633 W System  : A resource failed to call AbstractCursor.close. 
+12-01 13:58:18.771 17621 17633 W System  : A resource failed to call CursorWindow.close. 
+12-01 13:58:18.771 17621 17633 W System  : A resource failed to call AbstractCursor.close. 
+12-01 13:58:18.779 17621 17633 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-01 13:58:18.779 17621 17633 W System  : A resource failed to call SQLiteConnection.close. 
+12-01 13:58:18.779 17621 17633 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-01 13:58:18.779 17621 17633 W System  : A resource failed to call close. 
+2026-12-01 13:58:30.808  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-01 13:58:30.898  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+12-01 13:58:31.693 17621 17653 W Parcel  : Expecting binder but got null!
+12-01 13:58:38.312 17621 17653 W Parcel  : Expecting binder but got null!
+12-01 13:58:43.670 17621 17621 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+2026-12-01 13:58:48.934  I  SerialService: 'MJC-7518-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7518-L -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:58:49.121  I  SerialService: 'MJC-7518-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7518-L&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:58:49.292  I  SerialService: 'MJC-7518-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7518-L&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:58:49.462  I  SerialService: 'MJC-7518-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7518-L&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:58:49.493  I  SerialService: 'MJC-7518-L': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-01 13:58:49.494  I  SerialService: 'MJC-7518-L': server holds 0 RFID(s); taking the lowest free serial 1 (MJC7518L0001)
+2026-12-01 13:58:51.135  I  SerialService: 'MJC-7518-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7518-L -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:58:51.311  I  SerialService: 'MJC-7518-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7518-L&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:58:51.459  I  SerialService: 'MJC-7518-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7518-L&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:58:51.613  I  SerialService: 'MJC-7518-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7518-L&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:58:51.648  I  SerialService: 'MJC-7518-L': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-01 13:58:51.650  I  SerialService: 'MJC-7518-L': server holds 0 RFID(s); taking the lowest free serial 1 (MJC7518L0001)
+2026-12-01 13:58:52.196  I  Registration: Upload accepted for MJC7518L0001: HTTP 200 {"updated":1,"tags":[{"id":10675,"epc":"MJC7518L0001","itemCode":"MJC-7518-L","serialNo":1}]}
+2026-12-01 13:58:52.292  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-01 13:58:52.454  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-01 13:58:52.457  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-01 13:58:57.412 17621 17653 W Parcel  : Expecting binder but got null!
+12-01 13:59:08.590 17621 17653 W Parcel  : Expecting binder but got null!
+2026-12-01 13:59:15.112  I  SerialService: 'MJC-7572-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7572-XL -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:59:15.315  I  SerialService: 'MJC-7572-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7572-XL&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:59:15.508  I  SerialService: 'MJC-7572-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7572-XL&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:59:15.773  I  SerialService: 'MJC-7572-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7572-XL&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:59:15.795  I  SerialService: 'MJC-7572-XL': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-01 13:59:15.796  I  SerialService: 'MJC-7572-XL': server holds 0 RFID(s); taking the lowest free serial 1 (MJC7572XL0001)
+2026-12-01 13:59:17.973  I  SerialService: 'MJC-7572-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7572-XL -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:59:18.162  I  SerialService: 'MJC-7572-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7572-XL&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:59:18.327  I  SerialService: 'MJC-7572-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7572-XL&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:59:18.496  I  SerialService: 'MJC-7572-XL': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7572-XL&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:59:18.526  I  SerialService: 'MJC-7572-XL': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-01 13:59:18.527  I  SerialService: 'MJC-7572-XL': server holds 0 RFID(s); taking the lowest free serial 1 (MJC7572XL0001)
+2026-12-01 13:59:19.374  I  Registration: Upload accepted for MJC7572XL0001: HTTP 200 {"updated":1,"tags":[{"id":10676,"epc":"MJC7572XL0001","itemCode":"MJC-7572-XL","serialNo":1}]}
+2026-12-01 13:59:19.515  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-01 13:59:19.612  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-01 13:59:19.614  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-01 13:59:24.084 17621 17653 W Parcel  : Expecting binder but got null!
+12-01 13:59:24.682 17621 17633 W System  : A resource failed to call CursorWindow.close. 
+12-01 13:59:24.682 17621 17633 W System  : A resource failed to call AbstractCursor.close. 
+12-01 13:59:24.682 17621 17633 W System  : A resource failed to call CursorWindow.close. 
+12-01 13:59:24.682 17621 17633 W System  : A resource failed to call AbstractCursor.close. 
+12-01 13:59:24.692 17621 17633 W System  : A resource failed to call CursorWindow.close. 
+12-01 13:59:24.692 17621 17633 W System  : A resource failed to call AbstractCursor.close. 
+12-01 13:59:24.692 17621 17633 W System  : A resource failed to call CursorWindow.close. 
+12-01 13:59:24.692 17621 17633 W System  : A resource failed to call AbstractCursor.close. 
+12-01 13:59:24.692 17621 17633 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-01 13:59:24.692 17621 17633 W System  : A resource failed to call SQLiteConnection.close. 
+12-01 13:59:24.692 17621 17633 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-01 13:59:24.692 17621 17633 W System  : A resource failed to call close. 
+12-01 13:59:36.466 17621 17653 W Parcel  : Expecting binder but got null!
+2026-12-01 13:59:44.206  I  SerialService: 'MJC-7514-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7514-L -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:59:44.374  I  SerialService: 'MJC-7514-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7514-L&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:59:44.554  I  SerialService: 'MJC-7514-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7514-L&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:59:44.715  I  SerialService: 'MJC-7514-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7514-L&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:59:44.743  I  SerialService: 'MJC-7514-L': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-01 13:59:44.744  I  SerialService: 'MJC-7514-L': server holds 0 RFID(s); taking the lowest free serial 1 (MJC7514L0001)
+2026-12-01 13:59:46.406  I  SerialService: 'MJC-7514-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7514-L -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+12-01 13:59:46.540 17621 17633 W System  : A resource failed to call CursorWindow.close. 
+12-01 13:59:46.540 17621 17633 W System  : A resource failed to call AbstractCursor.close. 
+2026-12-01 13:59:46.573  I  SerialService: 'MJC-7514-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7514-L&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:59:46.743  I  SerialService: 'MJC-7514-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7514-L&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:59:46.904  I  SerialService: 'MJC-7514-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7514-L&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:59:46.925  I  SerialService: 'MJC-7514-L': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-01 13:59:46.927  I  SerialService: 'MJC-7514-L': server holds 0 RFID(s); taking the lowest free serial 1 (MJC7514L0001)
+2026-12-01 13:59:47.777  I  Registration: Upload accepted for MJC7514L0001: HTTP 200 {"updated":1,"tags":[{"id":10677,"epc":"MJC7514L0001","itemCode":"MJC-7514-L","serialNo":1}]}
+2026-12-01 13:59:47.896  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-01 13:59:48.112  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-01 13:59:48.115  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-01 13:59:52.295 17621 17653 W Parcel  : Expecting binder but got null!
+12-01 13:59:57.044 17621 17653 W Parcel  : Expecting binder but got null!
+12-01 14:00:02.746 17621 17633 W System  : A resource failed to call CursorWindow.close. 
+12-01 14:00:02.746 17621 17633 W System  : A resource failed to call AbstractCursor.close. 
+2026-12-01 14:00:06.373  I  SerialService: 'MJC-7450-L': server holds 1 RFID(s) [1]; taking the lowest free serial 2 (MJC7450L0002)
+2026-12-01 14:00:07.721  I  SerialService: 'MJC-7450-L': server holds 1 RFID(s) [1]; taking the lowest free serial 2 (MJC7450L0002)
+2026-12-01 14:00:08.436  I  Registration: Upload accepted for MJC7450L0002: HTTP 200 {"updated":1,"tags":[{"id":10678,"epc":"MJC7450L0002","itemCode":"MJC-7450-L","serialNo":2}]}
+2026-12-01 14:00:08.532  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-01 14:00:08.624  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-01 14:00:08.626  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-01 14:00:14.762 17621 17633 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-01 14:00:14.762 17621 17633 W System  : A resource failed to call SQLiteConnection.close. 
+12-01 14:00:14.762 17621 17633 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-01 14:00:14.762 17621 17633 W System  : A resource failed to call close. 
+12-01 14:00:14.947 17621 17653 W Parcel  : Expecting binder but got null!
+12-01 14:00:47.373 17621 17653 W Parcel  : Expecting binder but got null!
+2026-12-01 14:00:53.719  I  SerialService: 'MJC-7540-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7540-L -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 14:00:53.907  I  SerialService: 'MJC-7540-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7540-L&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 14:00:54.097  I  SerialService: 'MJC-7540-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7540-L&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 14:00:54.333  I  SerialService: 'MJC-7540-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7540-L&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 14:00:54.362  I  SerialService: 'MJC-7540-L': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-01 14:00:54.363  I  SerialService: 'MJC-7540-L': server holds 0 RFID(s); taking the lowest free serial 1 (MJC7540L0001)
+2026-12-01 14:00:56.533  I  SerialService: 'MJC-7540-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7540-L -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 14:00:56.756  I  SerialService: 'MJC-7540-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7540-L&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 14:00:56.941  I  SerialService: 'MJC-7540-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7540-L&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 14:00:57.123  I  SerialService: 'MJC-7540-L': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7540-L&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 14:00:57.159  I  SerialService: 'MJC-7540-L': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-01 14:00:57.160  I  SerialService: 'MJC-7540-L': server holds 0 RFID(s); taking the lowest free serial 1 (MJC7540L0001)
+2026-12-01 14:00:57.903  I  Registration: Upload accepted for MJC7540L0001: HTTP 200 {"updated":1,"tags":[{"id":10679,"epc":"MJC7540L0001","itemCode":"MJC-7540-L","serialNo":1}]}
+2026-12-01 14:00:58.074  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-01 14:00:59.607  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-01 14:00:59.610  I  Registration: Uploaded 1 tag(s); 2 still pending
+2026-12-01 14:01:04.427  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-01 14:01:04.519  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+12-01 14:01:05.897 17621 17633 W System  : A resource failed to call CursorWindow.close. 
+12-01 14:01:05.897 17621 17633 W System  : A resource failed to call AbstractCursor.close. 
+12-01 14:01:05.897 17621 17633 W System  : A resource failed to call CursorWindow.close. 
+12-01 14:01:05.897 17621 17633 W System  : A resource failed to call AbstractCursor.close. 
+12-01 14:01:06.180 17621 17653 W Parcel  : Expecting binder but got null!
+12-01 14:01:10.453 17621 17653 W Parcel  : Expecting binder but got null!
+2026-12-01 14:01:41.485  I  SerialService: 'MJC-7572-XL-DRAPE': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7572-XL-DRAPE -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 14:01:41.850  I  SerialService: 'MJC-7572-XL-DRAPE': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7572-XL-DRAPE&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 14:01:42.047  I  SerialService: 'MJC-7572-XL-DRAPE': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7572-XL-DRAPE&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 14:01:42.206  I  SerialService: 'MJC-7572-XL-DRAPE': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7572-XL-DRAPE&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 14:01:42.234  I  SerialService: 'MJC-7572-XL-DRAPE': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-01 14:01:42.235  I  SerialService: 'MJC-7572-XL-DRAPE': server holds 0 RFID(s); taking the lowest free serial 1 (MJC7572XLDRAPE0001)
+2026-12-01 14:01:45.179  I  SerialService: 'MJC-7572-XL-DRAPE': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7572-XL-DRAPE -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 14:01:45.378  I  SerialService: 'MJC-7572-XL-DRAPE': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7572-XL-DRAPE&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 14:01:45.595  I  SerialService: 'MJC-7572-XL-DRAPE': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7572-XL-DRAPE&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 14:01:45.760  I  SerialService: 'MJC-7572-XL-DRAPE': GET http://164.52.223.163:4636/api/device/products/mapped?search=MJC-7572-XL-DRAPE&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 14:01:45.796  I  SerialService: 'MJC-7572-XL-DRAPE': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-01 14:01:45.797  I  SerialService: 'MJC-7572-XL-DRAPE': server holds 0 RFID(s); taking the lowest free serial 1 (MJC7572XLDRAPE0001)
+2026-12-01 14:01:46.529  I  Registration: Upload accepted for MJC7572XLDRAPE0001: HTTP 200 {"updated":1,"tags":[{"id":10680,"epc":"MJC7572XLDRAPE0001","itemCode":"MJC-7572-XL-DRAPE","serialNo":1}]}
+12-01 14:01:46.567 17621 17633 W System  : A resource failed to call CursorWindow.close. 
+12-01 14:01:46.567 17621 17633 W System  : A resource failed to call AbstractCursor.close. 
+12-01 14:01:46.567 17621 17633 W System  : A resource failed to call CursorWindow.close. 
+12-01 14:01:46.567 17621 17633 W System  : A resource failed to call AbstractCursor.close. 
+2026-12-01 14:01:46.614  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-01 14:01:46.710  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-01 14:01:46.715  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-01 14:01:54.794 17621 17653 W Parcel  : Expecting binder but got null!
