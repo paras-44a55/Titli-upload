@@ -1,0 +1,177 @@
+# pushed 2026-12-01 18:22:03.500 (backgrounded)
+# app=2.3 (build 14) device=Newland NLS-MT93 display=MT93-GL_V2.10.010_113007 android=13 (sdk 33) server=http://164.52.223.163:4636 location=TITLI FASHIONS SURAT
+# bytes 253840..273770
+
+12-01 18:12:30.175 17697 17713 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-01 18:12:30.175 17697 17713 W System  : A resource failed to call SQLiteConnection.close. 
+12-01 18:12:30.176 17697 17713 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-01 18:12:30.176 17697 17713 W System  : A resource failed to call close. 
+12-01 18:15:54.545 17697 17711 W hionapplication: Cleared Reference was only reachable from finalizer (only reported once)
+12-01 18:15:54.554 17697 17713 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-01 18:15:54.554 17697 17713 W System  : A resource failed to call SQLiteConnection.close. 
+12-01 18:15:54.554 17697 17713 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-01 18:15:54.554 17697 17713 W System  : A resource failed to call close. 
+12-01 18:15:54.724 17697 17732 W Parcel  : Expecting binder but got null!
+12-01 18:15:55.470 17697 17697 W CameraX-camerax: type=1400 audit(0.0:495829): avc: denied { ioctl } for path="/proc/perfmgr/perf_ioctl" dev="proc" ino=4026534111 ioctlcmd=0x6717 scontext=u:r:untrusted_app:s0:c167,c256,c512,c768 tcontext=u:object_r:proc_perfmgr:s0 tclass=file permissive=0 app=com.poxo.tittlifashionapplication
+12-01 18:15:55.564 17697 18181 W libc    : Access denied finding property "ro.hardware.chipname"
+2026-12-01 18:16:00.764  I  ProductSync: unmapped for location 1 needed 7 page(s): 1234 row(s), server reported 1234
+2026-12-01 18:16:01.072  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-01 18:16:01.216  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+12-01 18:16:02.243 17697 17732 W Parcel  : Expecting binder but got null!
+12-01 18:16:03.311 17697 17697 W libc    : Access denied finding property "vendor.scroll.fpsgo.release"
+12-01 18:16:07.864 17697 17697 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+12-01 18:16:08.926 17697 17732 W Parcel  : Expecting binder but got null!
+2026-12-01 18:16:13.120  I  SerialService: 'TAN-5093': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5093 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 18:16:13.390  I  SerialService: 'TAN-5093': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5093&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 18:16:13.579  I  SerialService: 'TAN-5093': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5093&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 18:16:13.738  I  SerialService: 'TAN-5093': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5093&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 18:16:13.769  I  SerialService: 'TAN-5093': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-01 18:16:13.772  I  SerialService: 'TAN-5093': server holds 0 RFID(s); taking the lowest free serial 1 (TAN50930001)
+2026-12-01 18:16:19.196  I  SerialService: 'TAN-5093': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5093 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 18:16:19.550  I  SerialService: 'TAN-5093': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5093&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 18:16:19.710  I  SerialService: 'TAN-5093': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5093&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 18:16:20.048  I  SerialService: 'TAN-5093': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5093&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 18:16:20.074  I  SerialService: 'TAN-5093': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-01 18:16:20.075  I  SerialService: 'TAN-5093': server holds 0 RFID(s); taking the lowest free serial 1 (TAN50930001)
+2026-12-01 18:16:20.919  I  Registration: Upload accepted for TAN50930001: HTTP 200 {"updated":1,"tags":[{"id":10681,"epc":"TAN50930001","itemCode":"TAN-5093","serialNo":1}]}
+2026-12-01 18:16:21.120  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-01 18:16:21.529  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-01 18:16:21.532  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-01 18:16:25.919 17697 17726 E BufferQueueProducer: [SurfaceView[com.poxo.tittlifashionapplication/com.poxo.tittlifashionapplication.ui.registration.RegistrationActivity]#6(BLAST Consumer)6](id:452100000008,api:4,p:1169,c:17697) queueBuffer: BufferQueue has been abandoned
+12-01 18:16:26.920 17697 17732 W Parcel  : Expecting binder but got null!
+2026-12-01 18:16:53.661  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-01 18:16:53.748  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-01 18:16:54.147  I  UhfSession: UHF reader powered down: no screen is using the reader
+12-01 18:16:54.209 17697 17732 W Parcel  : Expecting binder but got null!
+12-01 18:16:54.332 17697 17713 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-01 18:16:54.332 17697 17713 W System  : A resource failed to call SQLiteConnection.close. 
+12-01 18:16:54.332 17697 17713 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-01 18:16:54.333 17697 17713 W System  : A resource failed to call close. 
+12-01 18:16:54.339 17697 17713 W System  : A resource failed to call CursorWindow.close. 
+12-01 18:16:54.339 17697 17713 W System  : A resource failed to call AbstractCursor.close. 
+12-01 18:16:54.342 17697 17713 W System  : A resource failed to call CursorWindow.close. 
+12-01 18:16:54.342 17697 17713 W System  : A resource failed to call AbstractCursor.close. 
+12-01 18:16:54.350 17697 17713 W System  : A resource failed to call close. 
+12-01 18:16:55.224 17697 17732 W Parcel  : Expecting binder but got null!
+2026-12-01 18:16:56.656  W  UhfSession: Could not power up the UHF reader
+12-01 18:17:04.491 17697 17732 W Parcel  : Expecting binder but got null!
+12-01 18:17:09.735 17697 17697 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+12-01 18:17:10.818 17697 17713 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-01 18:17:10.818 17697 17713 W System  : A resource failed to call SQLiteConnection.close. 
+12-01 18:17:10.819 17697 17713 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-01 18:17:10.819 17697 17713 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-01 18:17:10.819 17697 17713 W System  : A resource failed to call SQLiteConnection.close. 
+12-01 18:17:10.819 17697 17713 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-01 18:17:10.819 17697 17713 W System  : A resource failed to call close. 
+12-01 18:17:11.466 17697 17713 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-01 18:17:11.466 17697 17713 W System  : A resource failed to call SQLiteConnection.close. 
+12-01 18:17:11.466 17697 17713 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-01 18:17:11.466 17697 17713 W System  : A resource failed to call close. 
+2026-12-01 18:17:13.092  I  SerialService: 'TAN-5251': server holds 1 RFID(s) [1]; taking the lowest free serial 2 (TAN52510002)
+2026-12-01 18:17:19.067  I  SerialService: 'TAN-5251': server holds 1 RFID(s) [1]; taking the lowest free serial 2 (TAN52510002)
+2026-12-01 18:17:21.620  I  UhfSession: UHF reader powered up
+2026-12-01 18:17:22.308  I  Registration: Upload accepted for TAN52510002: HTTP 200 {"updated":1,"tags":[{"id":10682,"epc":"TAN52510002","itemCode":"TAN-5251","serialNo":2}]}
+2026-12-01 18:17:22.403  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-01 18:17:22.480  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-01 18:17:22.483  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-01 18:17:27.469 17697 17726 E BufferQueueProducer: [SurfaceView[com.poxo.tittlifashionapplication/com.poxo.tittlifashionapplication.ui.registration.RegistrationActivity]#13(BLAST Consumer)13](id:452100000011,api:4,p:1169,c:17697) cancelBuffer: BufferQueue has been abandoned
+12-01 18:17:27.470 17697 17726 E BufferQueueProducer: [SurfaceView[com.poxo.tittlifashionapplication/com.poxo.tittlifashionapplication.ui.registration.RegistrationActivity]#13(BLAST Consumer)13](id:452100000011,api:4,p:1169,c:17697) cancelBuffer: BufferQueue has been abandoned
+12-01 18:17:27.470 17697 17717 E BufferQueueProducer: [SurfaceView[com.poxo.tittlifashionapplication/com.poxo.tittlifashionapplication.ui.registration.RegistrationActivity]#13(BLAST Consumer)13](id:452100000011,api:4,p:1169,c:17697) cancelBuffer: BufferQueue has been abandoned
+12-01 18:17:29.014 17697 17732 W Parcel  : Expecting binder but got null!
+2026-12-01 18:17:29.070  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-01 18:17:29.168  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+12-01 18:17:30.774 17697 17732 W Parcel  : Expecting binder but got null!
+12-01 18:17:59.676 17697 17732 W Parcel  : Expecting binder but got null!
+2026-12-01 18:17:59.731  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-01 18:17:59.838  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+12-01 18:18:05.397 17697 17732 W Parcel  : Expecting binder but got null!
+12-01 18:18:16.352 17697 17732 W Parcel  : Expecting binder but got null!
+12-01 18:18:17.259 17697 17713 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-01 18:18:17.259 17697 17713 W System  : A resource failed to call SQLiteConnection.close. 
+12-01 18:18:17.259 17697 17713 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-01 18:18:17.259 17697 17713 W System  : A resource failed to call close. 
+12-01 18:18:20.925 17697 17697 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+12-01 18:18:22.394 17697 17713 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-01 18:18:22.394 17697 17713 W System  : A resource failed to call SQLiteConnection.close. 
+12-01 18:18:22.394 17697 17713 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-01 18:18:22.394 17697 17713 W System  : A resource failed to call close. 
+12-01 18:18:22.397 17697 17713 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-01 18:18:22.397 17697 17713 W System  : A resource failed to call SQLiteConnection.close. 
+12-01 18:18:22.397 17697 17713 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-01 18:18:22.397 17697 17713 W System  : A resource failed to call close. 
+12-01 18:18:23.084 17697 17713 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-01 18:18:23.084 17697 17713 W System  : A resource failed to call SQLiteConnection.close. 
+12-01 18:18:23.085 17697 17713 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-01 18:18:23.085 17697 17713 W System  : A resource failed to call close. 
+2026-12-01 18:18:24.721  I  SerialService: 'MJC-7540-L': server holds 1 RFID(s) [1]; taking the lowest free serial 2 (MJC7540L0002)
+2026-12-01 18:18:27.755  I  SerialService: 'MJC-7540-L': server holds 1 RFID(s) [1]; taking the lowest free serial 2 (MJC7540L0002)
+2026-12-01 18:18:28.541  I  Registration: Upload accepted for MJC7540L0002: HTTP 200 {"updated":1,"tags":[{"id":10683,"epc":"MJC7540L0002","itemCode":"MJC-7540-L","serialNo":2}]}
+2026-12-01 18:18:28.649  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-01 18:18:28.727  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-01 18:18:28.731  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-01 18:18:36.583 17697 18679 E BufferQueueProducer: [SurfaceView[com.poxo.tittlifashionapplication/com.poxo.tittlifashionapplication.ui.registration.RegistrationActivity]#23(BLAST Consumer)23](id:45210000001f,api:4,p:1169,c:17697) queueBuffer: BufferQueue has been abandoned
+12-01 18:18:36.594 17697 17717 E BufferQueueProducer: [SurfaceView[com.poxo.tittlifashionapplication/com.poxo.tittlifashionapplication.ui.registration.RegistrationActivity]#23(BLAST Consumer)23](id:45210000001f,api:4,p:1169,c:17697) cancelBuffer: BufferQueue has been abandoned
+12-01 18:18:36.596 17697 17717 E BufferQueueProducer: [SurfaceView[com.poxo.tittlifashionapplication/com.poxo.tittlifashionapplication.ui.registration.RegistrationActivity]#23(BLAST Consumer)23](id:45210000001f,api:4,p:1169,c:17697) cancelBuffer: BufferQueue has been abandoned
+12-01 18:18:36.598 17697 17717 E BufferQueueProducer: [SurfaceView[com.poxo.tittlifashionapplication/com.poxo.tittlifashionapplication.ui.registration.RegistrationActivity]#23(BLAST Consumer)23](id:45210000001f,api:4,p:1169,c:17697) cancelBuffer: BufferQueue has been abandoned
+12-01 18:18:36.599 17697 17717 E BufferQueueProducer: [SurfaceView[com.poxo.tittlifashionapplication/com.poxo.tittlifashionapplication.ui.registration.RegistrationActivity]#23(BLAST Consumer)23](id:45210000001f,api:4,p:1169,c:17697) cancelBuffer: BufferQueue has been abandoned
+12-01 18:18:36.605 17697 17717 E BufferQueueProducer: [SurfaceView[com.poxo.tittlifashionapplication/com.poxo.tittlifashionapplication.ui.registration.RegistrationActivity]#23(BLAST Consumer)23](id:45210000001f,api:4,p:1169,c:17697) queueBuffer: BufferQueue has been abandoned
+2026-12-01 18:18:41.156  I  UhfSession: UHF reader powered down: no screen is using the reader
+12-01 18:18:41.201 17697 17732 W Parcel  : Expecting binder but got null!
+2026-12-01 18:18:43.668  W  UhfSession: Could not power up the UHF reader
+2026-12-01 18:18:46.245  I  UhfSession: UHF reader powered up
