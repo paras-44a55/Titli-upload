@@ -1,0 +1,124 @@
+# pushed 2026-12-01 13:09:57.291 (scheduled)
+# app=2.3 (build 14) device=Newland NLS-MT93 display=MT93-GL_V2.10.010_113007 android=13 (sdk 33) server=http://164.52.223.163:4636 location=TITLI FASHIONS SURAT
+# bytes 62515..78995
+
+2026-12-01 12:57:15.277  I  UhfSession: UHF reader powered up
+12-01 13:01:57.932 17621 17631 W hionapplication: Reducing the number of considered missed Gc histogram windows from 182 to 100
+12-01 13:01:58.702 17621 17653 W Parcel  : Expecting binder but got null!
+12-01 13:02:03.556 17621 17633 W System  : A resource failed to call close. 
+12-01 13:02:03.556 17621 17633 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-01 13:02:03.556 17621 17633 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-01 13:02:03.556 17621 17633 W System  : A resource failed to call SQLiteConnection.close. 
+12-01 13:02:03.558 17621 17633 W System  : A resource failed to call close. 
+12-01 13:02:03.558 17621 17633 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-01 13:02:03.558 17621 17633 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-01 13:02:03.558 17621 17633 W System  : A resource failed to call SQLiteConnection.close. 
+2026-12-01 13:02:08.452  I  ProductSync: unmapped for location 1 needed 7 page(s): 1273 row(s), server reported 1273
+2026-12-01 13:02:08.844  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-01 13:02:08.937  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+12-01 13:02:09.880 17621 17653 W Parcel  : Expecting binder but got null!
+12-01 13:02:14.422 17621 17633 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-01 13:02:14.423 17621 17633 W System  : A resource failed to call SQLiteConnection.close. 
+12-01 13:02:14.423 17621 17633 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-01 13:02:14.424 17621 17633 W System  : A resource failed to call close. 
+12-01 13:02:14.425 17621 17633 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-01 13:02:14.425 17621 17633 W System  : A resource failed to call SQLiteConnection.close. 
+12-01 13:02:14.425 17621 17633 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-01 13:02:14.426 17621 17633 W System  : A resource failed to call close. 
+12-01 13:02:16.448 17621 17653 W Parcel  : Expecting binder but got null!
+2026-12-01 13:02:17.937  I  SerialService: 'TAN-5251': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5251 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:02:18.088  I  SerialService: 'TAN-5251': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5251&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:02:18.248  I  SerialService: 'TAN-5251': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5251&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:02:18.417  I  SerialService: 'TAN-5251': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5251&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:02:18.432  I  SerialService: 'TAN-5251': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-01 13:02:18.434  I  SerialService: 'TAN-5251': server holds 0 RFID(s); taking the lowest free serial 1 (TAN52510001)
+2026-12-01 13:02:22.833  I  SerialService: 'TAN-5251': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5251 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:02:22.989  I  SerialService: 'TAN-5251': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5251&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:02:23.171  I  SerialService: 'TAN-5251': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5251&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:02:23.479  I  SerialService: 'TAN-5251': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-5251&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:02:23.507  I  SerialService: 'TAN-5251': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-01 13:02:23.508  I  SerialService: 'TAN-5251': server holds 0 RFID(s); taking the lowest free serial 1 (TAN52510001)
+2026-12-01 13:02:24.650  I  Registration: Upload accepted for TAN52510001: HTTP 200 {"updated":1,"tags":[{"id":10642,"epc":"TAN52510001","itemCode":"TAN-5251","serialNo":1}]}
+2026-12-01 13:02:24.833  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-01 13:02:24.914  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-01 13:02:24.917  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-01 13:02:33.793 17621 17633 W System  : A resource failed to call CursorWindow.close. 
+12-01 13:02:33.793 17621 17633 W System  : A resource failed to call AbstractCursor.close. 
+12-01 13:02:33.795 17621 17633 W System  : A resource failed to call CursorWindow.close. 
+12-01 13:02:33.796 17621 17633 W System  : A resource failed to call AbstractCursor.close. 
+12-01 13:02:35.294 17621 17862 E BufferQueueProducer: [SurfaceView[com.poxo.tittlifashionapplication/com.poxo.tittlifashionapplication.ui.registration.RegistrationActivity]#165(BLAST Consumer)165](id:44d5000000cb,api:4,p:1169,c:17621) queueBuffer: BufferQueue has been abandoned
+12-01 13:02:35.295 17621 17862 E BufferQueueProducer: [SurfaceView[com.poxo.tittlifashionapplication/com.poxo.tittlifashionapplication.ui.registration.RegistrationActivity]#165(BLAST Consumer)165](id:44d5000000cb,api:4,p:1169,c:17621) cancelBuffer: BufferQueue has been abandoned
+12-01 13:02:35.295 17621 19298 E BufferQueueProducer: [SurfaceView[com.poxo.tittlifashionapplication/com.poxo.tittlifashionapplication.ui.registration.RegistrationActivity]#165(BLAST Consumer)165](id:44d5000000cb,api:4,p:1169,c:17621) cancelBuffer: BufferQueue has been abandoned
+12-01 13:02:35.296 17621 19298 E BufferQueueProducer: [SurfaceView[com.poxo.tittlifashionapplication/com.poxo.tittlifashionapplication.ui.registration.RegistrationActivity]#165(BLAST Consumer)165](id:44d5000000cb,api:4,p:1169,c:17621) cancelBuffer: BufferQueue has been abandoned
+12-01 13:02:35.297 17621 19298 E BufferQueueProducer: [SurfaceView[com.poxo.tittlifashionapplication/com.poxo.tittlifashionapplication.ui.registration.RegistrationActivity]#165(BLAST Consumer)165](id:44d5000000cb,api:4,p:1169,c:17621) cancelBuffer: BufferQueue has been abandoned
+12-01 13:02:35.297 17621 19298 E BufferQueueProducer: [SurfaceView[com.poxo.tittlifashionapplication/com.poxo.tittlifashionapplication.ui.registration.RegistrationActivity]#165(BLAST Consumer)165](id:44d5000000cb,api:4,p:1169,c:17621) cancelBuffer: BufferQueue has been abandoned
+12-01 13:02:36.311 17621 17653 W Parcel  : Expecting binder but got null!
+12-01 13:04:09.768 17621 17653 W Parcel  : Expecting binder but got null!
+2026-12-01 13:04:10.091  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-01 13:04:10.199  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+12-01 13:04:11.248 17621 17653 W Parcel  : Expecting binder but got null!
+12-01 13:04:13.956 17621 17633 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-01 13:04:13.956 17621 17633 W System  : A resource failed to call SQLiteConnection.close. 
+12-01 13:04:13.956 17621 17633 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-01 13:04:13.956 17621 17633 W System  : A resource failed to call close. 
+12-01 13:04:16.711 17621 17653 W Parcel  : Expecting binder but got null!
+12-01 13:04:21.181 17621 17633 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-01 13:04:21.181 17621 17633 W System  : A resource failed to call SQLiteConnection.close. 
+12-01 13:04:21.182 17621 17633 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-01 13:04:21.182 17621 17633 W System  : A resource failed to call close. 
+2026-12-01 13:04:22.541  I  SerialService: 'TAN-658': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-658 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:04:22.707  I  SerialService: 'TAN-658': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-658&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:04:22.850  I  SerialService: 'TAN-658': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-658&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:04:23.157  I  SerialService: 'TAN-658': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-658&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:04:23.183  I  SerialService: 'TAN-658': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-01 13:04:23.184  I  SerialService: 'TAN-658': server holds 0 RFID(s); taking the lowest free serial 1 (TAN6580001)
+2026-12-01 13:04:26.049  I  SerialService: 'TAN-658': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-658 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:04:26.235  I  SerialService: 'TAN-658': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-658&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:04:26.418  I  SerialService: 'TAN-658': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-658&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:04:26.709  I  SerialService: 'TAN-658': GET http://164.52.223.163:4636/api/device/products/mapped?search=TAN-658&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-01 13:04:26.735  I  SerialService: 'TAN-658': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-01 13:04:26.737  I  SerialService: 'TAN-658': server holds 0 RFID(s); taking the lowest free serial 1 (TAN6580001)
+2026-12-01 13:04:27.237  I  Registration: Upload accepted for TAN6580001: HTTP 200 {"updated":1,"tags":[{"id":10643,"epc":"TAN6580001","itemCode":"TAN-658","serialNo":1}]}
+2026-12-01 13:04:27.379  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-01 13:04:27.554  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-01 13:04:27.558  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-01 13:04:30.050 17621 21285 E BufferQueueProducer: [SurfaceView[com.poxo.tittlifashionapplication/com.poxo.tittlifashionapplication.ui.registration.RegistrationActivity]#172(BLAST Consumer)172](id:44d5000000d4,api:4,p:1169,c:17621) dequeueBuffer: BufferQueue has been abandoned
+12-01 13:04:30.051 17621 19298 E BufferQueueProducer: [SurfaceView[com.poxo.tittlifashionapplication/com.poxo.tittlifashionapplication.ui.registration.RegistrationActivity]#172(BLAST Consumer)172](id:44d5000000d4,api:4,p:1169,c:17621) queueBuffer: BufferQueue has been abandoned
+12-01 13:04:30.086 17621 21285 E BufferQueueProducer: [SurfaceView[com.poxo.tittlifashionapplication/com.poxo.tittlifashionapplication.ui.registration.RegistrationActivity]#172(BLAST Consumer)172](id:44d5000000d4,api:4,p:1169,c:17621) queueBuffer: BufferQueue has been abandoned
+12-01 13:04:30.087 17621 21285 E BufferQueueProducer: [SurfaceView[com.poxo.tittlifashionapplication/com.poxo.tittlifashionapplication.ui.registration.RegistrationActivity]#172(BLAST Consumer)172](id:44d5000000d4,api:4,p:1169,c:17621) cancelBuffer: BufferQueue has been abandoned
+12-01 13:04:30.088 17621 19298 E BufferQueueProducer: [SurfaceView[com.poxo.tittlifashionapplication/com.poxo.tittlifashionapplication.ui.registration.RegistrationActivity]#172(BLAST Consumer)172](id:44d5000000d4,api:4,p:1169,c:17621) cancelBuffer: BufferQueue has been abandoned
+12-01 13:04:30.088 17621 19298 E BufferQueueProducer: [SurfaceView[com.poxo.tittlifashionapplication/com.poxo.tittlifashionapplication.ui.registration.RegistrationActivity]#172(BLAST Consumer)172](id:44d5000000d4,api:4,p:1169,c:17621) cancelBuffer: BufferQueue has been abandoned
+12-01 13:04:30.089 17621 19298 E BufferQueueProducer: [SurfaceView[com.poxo.tittlifashionapplication/com.poxo.tittlifashionapplication.ui.registration.RegistrationActivity]#172(BLAST Consumer)172](id:44d5000000d4,api:4,p:1169,c:17621) cancelBuffer: BufferQueue has been abandoned
+12-01 13:04:30.972 17621 17653 W Parcel  : Expecting binder but got null!
