@@ -1,0 +1,123 @@
+# pushed 2026-12-03 18:10:34.331 (scheduled)
+# app=2.3 (build 14) device=Newland NLS-MT93 display=MT93-GL_V2.10.010_113007 android=13 (sdk 33) server=http://164.52.223.163:4636 location=TITLI FASHIONS SURAT
+# bytes 255367..270466
+
+2026-12-03 18:08:04.678  I  UhfSession: UHF reader powered down: app moved to the background
+2026-12-03 18:08:29.535  I  UhfSession: UHF reader powered up
+12-03 18:08:38.324 25955 25988 W Parcel  : Expecting binder but got null!
+12-03 18:08:40.764 25955 25968 W System  : A resource failed to call close. 
+12-03 18:08:40.765 25955 25968 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-03 18:08:40.765 25955 25968 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-03 18:08:40.765 25955 25968 W System  : A resource failed to call SQLiteConnection.close. 
+12-03 18:08:40.769 25955 25968 W System  : A resource failed to call close. 
+12-03 18:08:40.769 25955 25968 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-03 18:08:40.769 25955 25968 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-03 18:08:40.769 25955 25968 W System  : A resource failed to call SQLiteConnection.close. 
+2026-12-03 18:08:41.282  I  ProductSync: unmapped for location 1 needed 7 page(s): 1354 row(s), server reported 1354
+2026-12-03 18:08:41.595  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-03 18:08:41.686  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+12-03 18:08:43.090 25955 25968 W System  : A resource failed to call close. 
+12-03 18:09:13.196 25955 25988 W Parcel  : Expecting binder but got null!
+12-03 18:09:14.575 25955 25968 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-03 18:09:14.575 25955 25968 W System  : A resource failed to call SQLiteConnection.close. 
+12-03 18:09:14.576 25955 25968 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-03 18:09:17.881 25955 25988 W Parcel  : Expecting binder but got null!
+2026-12-03 18:09:25.433  I  SerialService: 'DEHI-VR436': GET http://164.52.223.163:4636/api/device/products/mapped?search=DEHI-VR436 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-03 18:09:25.708  I  SerialService: 'DEHI-VR436': GET http://164.52.223.163:4636/api/device/products/mapped?search=DEHI-VR436&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-03 18:09:25.902  I  SerialService: 'DEHI-VR436': GET http://164.52.223.163:4636/api/device/products/mapped?search=DEHI-VR436&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-03 18:09:26.048  I  SerialService: 'DEHI-VR436': GET http://164.52.223.163:4636/api/device/products/mapped?search=DEHI-VR436&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-03 18:09:26.061  I  SerialService: 'DEHI-VR436': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-03 18:09:26.063  I  SerialService: 'DEHI-VR436': server holds 0 RFID(s); taking the lowest free serial 1 (DEHIVR4360001)
+2026-12-03 18:09:28.128  I  SerialService: 'DEHI-VR436': GET http://164.52.223.163:4636/api/device/products/mapped?search=DEHI-VR436 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-03 18:09:28.281  I  SerialService: 'DEHI-VR436': GET http://164.52.223.163:4636/api/device/products/mapped?search=DEHI-VR436&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-03 18:09:28.548  I  SerialService: 'DEHI-VR436': GET http://164.52.223.163:4636/api/device/products/mapped?search=DEHI-VR436&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-03 18:09:28.746  I  SerialService: 'DEHI-VR436': GET http://164.52.223.163:4636/api/device/products/mapped?search=DEHI-VR436&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-03 18:09:28.778  I  SerialService: 'DEHI-VR436': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-03 18:09:28.780  I  SerialService: 'DEHI-VR436': server holds 0 RFID(s); taking the lowest free serial 1 (DEHIVR4360001)
+2026-12-03 18:09:29.594  I  Registration: Upload accepted for DEHIVR4360001: HTTP 200 {"updated":1,"tags":[{"id":10764,"epc":"DEHIVR4360001","itemCode":"DEHI-VR436","serialNo":1}]}
+2026-12-03 18:09:29.703  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-03 18:09:29.795  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-03 18:09:29.799  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-03 18:09:58.655 25955 25968 W System  : A resource failed to call CursorWindow.close. 
+12-03 18:09:58.656 25955 25968 W System  : A resource failed to call AbstractCursor.close. 
+12-03 18:09:58.656 25955 25968 W System  : A resource failed to call CursorWindow.close. 
+12-03 18:09:58.656 25955 25968 W System  : A resource failed to call AbstractCursor.close. 
+12-03 18:10:02.995 25955 27770 F native  : F0000 00:00:1796301602.995680   27770 oned_decoder_client.cc:636] Check failed: recognition_options.HasBarcodeFormat(CODE_93) 
+12-03 18:10:02.995 25955 27770 F native  : terminating.
+12-03 18:10:02.995 25955 27770 F native  : F0000 00:00:1796301602.995680   27770 oned_decoder_client.cc:636] Check failed: recognition_options.HasBarcodeFormat(CODE_93) 
+12-03 18:10:02.995 25955 27770 F native  : terminating.
+--------- beginning of crash
+12-03 18:10:02.996 25955 27770 F libc    : Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 27770 (pool-4-thread-1), pid 25955 (hionapplication)
+2026-12-03 18:10:04.310  I  Session: app=2.3 (build 14) device=Newland NLS-MT93 display=MT93-GL_V2.10.010_113007 android=13 (sdk 33) server=<not configured> location=TITLI FASHIONS SURAT
+2026-12-03 18:10:04.319  I  LogUploader: Automatic log push on: paras-44a55/Titli-upload@log every 30 min as NLS-MT93-a45d6041
+2026-12-03 18:10:04.326  I  Net: wifi connected
+2026-12-03 18:10:04.327  I  Net: wifi has internet (rssi -62 dBm)
+--------- beginning of main
+12-03 18:10:04.407 27851 27851 W hionapplication: Accessing hidden method Landroid/view/ViewGroup;->makeOptionalFitsSystemWindows()V (unsupported, reflection, allowed)
+12-03 18:10:04.460 27851 27851 E FBI     : Can't load library: dlopen failed: library "libmagtsync.so" not found
+12-03 18:10:04.549 27851 27882 W Parcel  : Expecting binder but got null!
+12-03 18:10:04.662 27851 27882 W Parcel  : Expecting binder but got null!
+12-03 18:10:07.301 27851 27882 W Parcel  : Expecting binder but got null!
+2026-12-03 18:10:07.351  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-03 18:10:07.479  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+12-03 18:10:07.719 27851 27851 W CameraX-camerax: type=1400 audit(0.0:645324): avc: denied { ioctl } for path="/proc/perfmgr/perf_ioctl" dev="proc" ino=4026534111 ioctlcmd=0x6717 scontext=u:r:untrusted_app:s0:c167,c256,c512,c768 tcontext=u:object_r:proc_perfmgr:s0 tclass=file permissive=0 app=com.poxo.tittlifashionapplication
+12-03 18:10:07.742 27851 27999 W libc    : Access denied finding property "ro.hardware.chipname"
+2026-12-03 18:10:09.701  I  UhfSession: UHF reader powered up
+2026-12-03 18:10:11.008  I  SerialService: 'KCF-42500': GET http://164.52.223.163:4636/api/device/products/mapped?search=KCF-42500 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-03 18:10:11.195  I  SerialService: 'KCF-42500': GET http://164.52.223.163:4636/api/device/products/mapped?search=KCF-42500&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-03 18:10:11.350  I  SerialService: 'KCF-42500': GET http://164.52.223.163:4636/api/device/products/mapped?search=KCF-42500&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-03 18:10:11.756  I  SerialService: 'KCF-42500': GET http://164.52.223.163:4636/api/device/products/mapped?search=KCF-42500&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-03 18:10:11.775  I  SerialService: 'KCF-42500': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-03 18:10:11.777  I  SerialService: 'KCF-42500': server holds 0 RFID(s); taking the lowest free serial 1 (KCF425000001)
+12-03 18:10:14.295 27851 27863 W System  : A resource failed to call AbstractCursor.close. 
+2026-12-03 18:10:24.566  I  SerialService: 'KCF-42500': GET http://164.52.223.163:4636/api/device/products/mapped?search=KCF-42500 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-03 18:10:24.712  I  SerialService: 'KCF-42500': GET http://164.52.223.163:4636/api/device/products/mapped?search=KCF-42500&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-03 18:10:24.867  I  SerialService: 'KCF-42500': GET http://164.52.223.163:4636/api/device/products/mapped?search=KCF-42500&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-03 18:10:25.065  I  SerialService: 'KCF-42500': GET http://164.52.223.163:4636/api/device/products/mapped?search=KCF-42500&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-03 18:10:25.085  I  SerialService: 'KCF-42500': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-03 18:10:25.087  I  SerialService: 'KCF-42500': server holds 0 RFID(s); taking the lowest free serial 1 (KCF425000001)
+2026-12-03 18:10:25.806  I  Registration: Upload accepted for KCF425000001: HTTP 200 {"updated":1,"tags":[{"id":10765,"epc":"KCF425000001","itemCode":"KCF-42500","serialNo":1}]}
+2026-12-03 18:10:25.878  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-03 18:10:25.966  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-03 18:10:25.970  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-03 18:10:29.805 27851 27863 W System  : A resource failed to call CursorWindow.close. 
+12-03 18:10:29.805 27851 27863 W System  : A resource failed to call AbstractCursor.close. 
+12-03 18:10:33.024 27851 27865 E BufferQueueProducer: [SurfaceView[com.poxo.tittlifashionapplication/com.poxo.tittlifashionapplication.ui.registration.RegistrationActivity]#3(BLAST Consumer)3](id:6ccb00000005,api:4,p:1169,c:27851) queueBuffer: BufferQueue has been abandoned
+12-03 18:10:33.054 27851 27866 E BufferQueueProducer: [SurfaceView[com.poxo.tittlifashionapplication/com.poxo.tittlifashionapplication.ui.registration.RegistrationActivity]#3(BLAST Consumer)3](id:6ccb00000005,api:4,p:1169,c:27851) queueBuffer: BufferQueue has been abandoned
+12-03 18:10:33.079 27851 27866 E BufferQueueProducer: [SurfaceView[com.poxo.tittlifashionapplication/com.poxo.tittlifashionapplication.ui.registration.RegistrationActivity]#3(BLAST Consumer)3](id:6ccb00000005,api:4,p:1169,c:27851) queueBuffer: BufferQueue has been abandoned
+12-03 18:10:33.081 27851 27866 E BufferQueueProducer: [SurfaceView[com.poxo.tittlifashionapplication/com.poxo.tittlifashionapplication.ui.registration.RegistrationActivity]#3(BLAST Consumer)3](id:6ccb00000005,api:4,p:1169,c:27851) cancelBuffer: BufferQueue has been abandoned
+12-03 18:10:33.083 27851 27866 E BufferQueueProducer: [SurfaceView[com.poxo.tittlifashionapplication/com.poxo.tittlifashionapplication.ui.registration.RegistrationActivity]#3(BLAST Consumer)3](id:6ccb00000005,api:4,p:1169,c:27851) cancelBuffer: BufferQueue has been abandoned
+12-03 18:10:33.084 27851 27866 E BufferQueueProducer: [SurfaceView[com.poxo.tittlifashionapplication/com.poxo.tittlifashionapplication.ui.registration.RegistrationActivity]#3(BLAST Consumer)3](id:6ccb00000005,api:4,p:1169,c:27851) cancelBuffer: BufferQueue has been abandoned
+12-03 18:10:33.084 27851 27866 E BufferQueueProducer: [SurfaceView[com.poxo.tittlifashionapplication/com.poxo.tittlifashionapplication.ui.registration.RegistrationActivity]#3(BLAST Consumer)3](id:6ccb00000005,api:4,p:1169,c:27851) cancelBuffer: BufferQueue has been abandoned
