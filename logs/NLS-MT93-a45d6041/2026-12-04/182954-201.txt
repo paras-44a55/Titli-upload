@@ -1,0 +1,69 @@
+# pushed 2026-12-04 18:29:54.201 (backgrounded)
+# app=2.3 (build 14) device=Newland NLS-MT93 display=MT93-GL_V2.10.010_113007 android=13 (sdk 33) server=http://164.52.223.163:4636 location=TITLI FASHIONS SURAT
+# bytes 83789..92352
+
+2026-12-04 18:24:09.749  I  SerialService: 'SUP-12070': GET http://164.52.223.163:4636/api/device/products/mapped?search=SUP-12070 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-04 18:24:09.935  I  SerialService: 'SUP-12070': GET http://164.52.223.163:4636/api/device/products/mapped?search=SUP-12070&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-04 18:24:10.100  I  SerialService: 'SUP-12070': GET http://164.52.223.163:4636/api/device/products/mapped?search=SUP-12070&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-04 18:24:10.261  I  SerialService: 'SUP-12070': GET http://164.52.223.163:4636/api/device/products/mapped?search=SUP-12070&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-04 18:24:10.287  I  SerialService: 'SUP-12070': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-04 18:24:10.288  I  SerialService: 'SUP-12070': server holds 0 RFID(s); taking the lowest free serial 1 (SUP120700001)
+2026-12-04 18:24:11.235  I  SerialService: 'SUP-12070': GET http://164.52.223.163:4636/api/device/products/mapped?search=SUP-12070 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-04 18:24:11.396  I  SerialService: 'SUP-12070': GET http://164.52.223.163:4636/api/device/products/mapped?search=SUP-12070&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-04 18:24:11.545  I  SerialService: 'SUP-12070': GET http://164.52.223.163:4636/api/device/products/mapped?search=SUP-12070&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-04 18:24:11.733  I  SerialService: 'SUP-12070': GET http://164.52.223.163:4636/api/device/products/mapped?search=SUP-12070&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-04 18:24:11.756  I  SerialService: 'SUP-12070': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-04 18:24:11.757  I  SerialService: 'SUP-12070': server holds 0 RFID(s); taking the lowest free serial 1 (SUP120700001)
+2026-12-04 18:24:12.239  I  Registration: Upload accepted for SUP120700001: HTTP 200 {"updated":1,"tags":[{"id":10917,"epc":"SUP120700001","itemCode":"SUP-12070","serialNo":1}]}
+2026-12-04 18:24:12.468  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-04 18:24:12.615  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-04 18:24:12.618  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-04 18:24:21.462 20313 20325 W System  : A resource failed to call CursorWindow.close. 
+12-04 18:24:21.462 20313 20325 W System  : A resource failed to call AbstractCursor.close. 
+12-04 18:24:21.463 20313 20325 W System  : A resource failed to call CursorWindow.close. 
+12-04 18:24:21.463 20313 20325 W System  : A resource failed to call AbstractCursor.close. 
+2026-12-04 18:24:38.135  I  SerialService: 'OMC-6121': GET http://164.52.223.163:4636/api/device/products/mapped?search=OMC-6121 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-04 18:24:38.300  I  SerialService: 'OMC-6121': GET http://164.52.223.163:4636/api/device/products/mapped?search=OMC-6121&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-04 18:24:38.476  I  SerialService: 'OMC-6121': GET http://164.52.223.163:4636/api/device/products/mapped?search=OMC-6121&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-04 18:24:38.638  I  SerialService: 'OMC-6121': GET http://164.52.223.163:4636/api/device/products/mapped?search=OMC-6121&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-04 18:24:38.666  I  SerialService: 'OMC-6121': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-04 18:24:38.668  I  SerialService: 'OMC-6121': server holds 0 RFID(s); taking the lowest free serial 1 (OMC61210001)
+2026-12-04 18:24:45.608  I  SerialService: 'OMC-6121': GET http://164.52.223.163:4636/api/device/products/mapped?search=OMC-6121 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-04 18:24:45.766  I  SerialService: 'OMC-6121': GET http://164.52.223.163:4636/api/device/products/mapped?search=OMC-6121&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-04 18:24:45.917  I  SerialService: 'OMC-6121': GET http://164.52.223.163:4636/api/device/products/mapped?search=OMC-6121&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-04 18:24:46.094  I  SerialService: 'OMC-6121': GET http://164.52.223.163:4636/api/device/products/mapped?search=OMC-6121&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-04 18:24:46.125  I  SerialService: 'OMC-6121': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-04 18:24:46.126  I  SerialService: 'OMC-6121': server holds 0 RFID(s); taking the lowest free serial 1 (OMC61210001)
+2026-12-04 18:24:47.035  I  Registration: Upload accepted for OMC61210001: HTTP 200 {"updated":1,"tags":[{"id":10918,"epc":"OMC61210001","itemCode":"OMC-6121","serialNo":1}]}
+2026-12-04 18:24:47.193  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-04 18:24:47.276  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-04 18:24:47.279  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-04 18:24:54.116 20313 20325 W System  : A resource failed to call CursorWindow.close. 
+12-04 18:24:54.116 20313 20325 W System  : A resource failed to call AbstractCursor.close. 
+12-04 18:24:54.119 20313 20325 W System  : A resource failed to call CursorWindow.close. 
+12-04 18:24:54.120 20313 20325 W System  : A resource failed to call AbstractCursor.close. 
+12-04 18:24:54.125 20313 20325 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-04 18:24:54.125 20313 20325 W System  : A resource failed to call SQLiteConnection.close. 
+12-04 18:24:54.126 20313 20325 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-04 18:24:54.126 20313 20325 W System  : A resource failed to call close. 
+2026-12-04 18:26:04.918  I  UhfSession: UHF reader powered down: app moved to the background
+12-04 18:28:54.549 20313 20313 E SurfaceSyncer: Failed to find sync for id=0
+12-04 18:28:54.549 20313 20313 E SurfaceSyncer: Failed to find sync for id=1
+12-04 18:28:54.549 20313 20313 E SurfaceSyncer: Failed to find sync for id=2
+2026-12-04 18:28:57.034  W  UhfSession: Could not power up the UHF reader
