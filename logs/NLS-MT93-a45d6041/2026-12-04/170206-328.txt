@@ -1,0 +1,48 @@
+# pushed 2026-12-04 17:02:06.328 (scheduled)
+# app=2.3 (build 14) device=Newland NLS-MT93 display=MT93-GL_V2.10.010_113007 android=13 (sdk 33) server=http://164.52.223.163:4636 location=TITLI FASHIONS SURAT
+# bytes 413137..416931
+
+12-04 17:01:35.746  7035  7181 F native  : F0000 00:00:1796383895.746664    7181 oned_decoder_client.cc:636] Check failed: recognition_options.HasBarcodeFormat(CODE_93) 
+12-04 17:01:35.746  7035  7181 F native  : terminating.
+12-04 17:01:35.746  7035  7181 F native  : F0000 00:00:1796383895.746664    7181 oned_decoder_client.cc:636] Check failed: recognition_options.HasBarcodeFormat(CODE_93) 
+12-04 17:01:35.746  7035  7181 F native  : terminating.
+--------- beginning of crash
+12-04 17:01:35.747  7035  7181 F libc    : Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 7181 (pool-4-thread-2), pid 7035 (hionapplication)
+2026-12-04 17:01:36.311  I  Session: app=2.3 (build 14) device=Newland NLS-MT93 display=MT93-GL_V2.10.010_113007 android=13 (sdk 33) server=<not configured> location=TITLI FASHIONS SURAT
+2026-12-04 17:01:36.320  I  LogUploader: Automatic log push on: paras-44a55/Titli-upload@log every 30 min as NLS-MT93-a45d6041
+2026-12-04 17:01:36.327  I  Net: wifi connected
+2026-12-04 17:01:36.329  I  Net: wifi has internet (rssi -53 dBm)
+--------- beginning of main
+12-04 17:01:36.403  7263  7263 W hionapplication: Accessing hidden method Landroid/view/ViewGroup;->makeOptionalFitsSystemWindows()V (unsupported, reflection, allowed)
+12-04 17:01:36.456  7263  7263 E FBI     : Can't load library: dlopen failed: library "libmagtsync.so" not found
+12-04 17:01:36.541  7263  7294 W Parcel  : Expecting binder but got null!
+12-04 17:01:38.767  7263  7294 W Parcel  : Expecting binder but got null!
+2026-12-04 17:01:38.879  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-04 17:01:39.019  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+12-04 17:01:39.206  7263  7406 W libc    : Access denied finding property "ro.hardware.chipname"
+2026-12-04 17:01:41.177  I  UhfSession: UHF reader powered up
+2026-12-04 17:01:42.455  I  SerialService: 'SPSM-8083': server holds 1 RFID(s) [1]; taking the lowest free serial 2 (SPSM80830002)
+12-04 17:01:46.387  7263  7276 W System  : A resource failed to call AbstractCursor.close. 
+2026-12-04 17:01:46.892  I  SerialService: 'SPSM-8083': server holds 1 RFID(s) [1]; taking the lowest free serial 2 (SPSM80830002)
+2026-12-04 17:01:47.473  I  Registration: Upload accepted for SPSM80830002: HTTP 200 {"updated":1,"tags":[{"id":10874,"epc":"SPSM80830002","itemCode":"SPSM-8083","serialNo":2}]}
+2026-12-04 17:01:47.574  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-04 17:01:47.675  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-04 17:01:47.679  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-04 17:02:00.528  7263  7276 W System  : A resource failed to call CursorWindow.close. 
+12-04 17:02:00.528  7263  7276 W System  : A resource failed to call AbstractCursor.close. 
