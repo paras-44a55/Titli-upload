@@ -1,0 +1,51 @@
+# pushed 2026-12-04 20:20:00.432 (scheduled)
+# app=2.3 (build 14) device=Newland NLS-MT93 display=MT93-GL_V2.10.010_113007 android=13 (sdk 33) server=http://164.52.223.163:4636 location=TITLI FASHIONS SURAT
+# bytes 381058..385492
+
+2026-12-04 20:17:52.519  I  UhfSession: UHF reader powered down: app moved to the background
+12-04 20:19:03.936  2886  2886 E SurfaceSyncer: Failed to find sync for id=0
+12-04 20:19:03.936  2886  2886 E SurfaceSyncer: Failed to find sync for id=1
+12-04 20:19:03.936  2886  2886 E SurfaceSyncer: Failed to find sync for id=2
+12-04 20:19:03.936  2886  2886 E SurfaceSyncer: Failed to find sync for id=3
+2026-12-04 20:19:06.427  I  UhfSession: UHF reader powered up
+12-04 20:19:16.394  2886  2960 W Parcel  : Expecting binder but got null!
+12-04 20:19:22.948  2886  2960 W Parcel  : Expecting binder but got null!
+12-04 20:19:23.038  2886  2926 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-04 20:19:23.038  2886  2926 W System  : A resource failed to call SQLiteConnection.close. 
+12-04 20:19:23.039  2886  2926 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-04 20:19:23.039  2886  2926 W System  : A resource failed to call close. 
+2026-12-04 20:19:26.239  I  ProductSync: unmapped for location 1 needed 7 page(s): 1262 row(s), server reported 1262
+12-04 20:19:26.382  2886  2926 W System  : A resource failed to call close. 
+12-04 20:19:26.387  2886  2926 W System  : A resource failed to call close. 
+12-04 20:19:26.387  2886  2926 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-04 20:19:26.387  2886  2926 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-04 20:19:26.387  2886  2926 W System  : A resource failed to call SQLiteConnection.close. 
+2026-12-04 20:19:26.714  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-04 20:19:26.818  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+12-04 20:19:29.368  2886  2960 W Parcel  : Expecting binder but got null!
+12-04 20:19:40.507  2886  2960 W Parcel  : Expecting binder but got null!
+12-04 20:19:43.693  2886  2926 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-04 20:19:43.693  2886  2926 W System  : A resource failed to call SQLiteConnection.close. 
+12-04 20:19:43.694  2886  2926 W System  : A resource failed to call SQLiteConnectionPool.close. 
+2026-12-04 20:19:46.056  I  SerialService: 'R3S-1014': server holds 1 RFID(s) [1]; taking the lowest free serial 2 (R3S10140002)
+2026-12-04 20:19:50.495  I  SerialService: 'R3S-1014': server holds 1 RFID(s) [1]; taking the lowest free serial 2 (R3S10140002)
+2026-12-04 20:19:51.286  I  Registration: Upload accepted for R3S10140002: HTTP 200 {"updated":1,"tags":[{"id":10996,"epc":"R3S10140002","itemCode":"R3S-1014","serialNo":2}]}
+2026-12-04 20:19:51.395  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-04 20:19:51.494  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-04 20:19:51.497  I  Registration: Uploaded 1 tag(s); 2 still pending
