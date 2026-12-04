@@ -1,0 +1,70 @@
+# pushed 2026-12-04 15:42:03.363 (backgrounded)
+# app=2.3 (build 14) device=Newland NLS-MT93 display=MT93-GL_V2.10.010_113007 android=13 (sdk 33) server=http://164.52.223.163:4636 location=TITLI FASHIONS SURAT
+# bytes 232356..240303
+
+2026-12-04 15:40:14.920  W  UhfSession: Could not power up the UHF reader
+2026-12-04 15:40:36.007  I  UhfSession: UHF reader powered up
+12-04 15:40:41.396 19024 19055 W Parcel  : Expecting binder but got null!
+12-04 15:40:45.331 19024 19034 W hionapplication: Reducing the number of considered missed Gc histogram windows from 156 to 100
+12-04 15:40:45.342 19024 19036 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-04 15:40:45.342 19024 19036 W System  : A resource failed to call SQLiteConnection.close. 
+12-04 15:40:45.343 19024 19036 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-04 15:40:45.344 19024 19036 W System  : A resource failed to call close. 
+12-04 15:40:49.334 19024 19036 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-04 15:40:49.334 19024 19036 W System  : A resource failed to call SQLiteConnection.close. 
+12-04 15:40:49.336 19024 19036 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-04 15:40:49.336 19024 19036 W System  : A resource failed to call close. 
+2026-12-04 15:40:54.407  I  ProductSync: unmapped for location 1 needed 7 page(s): 1337 row(s), server reported 1337
+2026-12-04 15:40:54.858  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-04 15:40:55.040  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+12-04 15:40:56.713 19024 19055 W Parcel  : Expecting binder but got null!
+12-04 15:41:02.944 19024 19055 W Parcel  : Expecting binder but got null!
+2026-12-04 15:41:09.238  I  SerialService: 'HSEW-26040-C': GET http://164.52.223.163:4636/api/device/products/mapped?search=HSEW-26040-C -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-04 15:41:09.451  I  SerialService: 'HSEW-26040-C': GET http://164.52.223.163:4636/api/device/products/mapped?search=HSEW-26040-C&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-04 15:41:09.622  I  SerialService: 'HSEW-26040-C': GET http://164.52.223.163:4636/api/device/products/mapped?search=HSEW-26040-C&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-04 15:41:09.831  I  SerialService: 'HSEW-26040-C': GET http://164.52.223.163:4636/api/device/products/mapped?search=HSEW-26040-C&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-04 15:41:09.859  I  SerialService: 'HSEW-26040-C': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-04 15:41:09.860  I  SerialService: 'HSEW-26040-C': server holds 0 RFID(s); taking the lowest free serial 1 (HSEW26040C0001)
+2026-12-04 15:41:11.591  I  SerialService: 'HSEW-26040-C': GET http://164.52.223.163:4636/api/device/products/mapped?search=HSEW-26040-C -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-04 15:41:11.792  I  SerialService: 'HSEW-26040-C': GET http://164.52.223.163:4636/api/device/products/mapped?search=HSEW-26040-C&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-04 15:41:11.968  I  SerialService: 'HSEW-26040-C': GET http://164.52.223.163:4636/api/device/products/mapped?search=HSEW-26040-C&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-04 15:41:12.138  I  SerialService: 'HSEW-26040-C': GET http://164.52.223.163:4636/api/device/products/mapped?search=HSEW-26040-C&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-04 15:41:12.156  I  SerialService: 'HSEW-26040-C': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-04 15:41:12.158  I  SerialService: 'HSEW-26040-C': server holds 0 RFID(s); taking the lowest free serial 1 (HSEW26040C0001)
+2026-12-04 15:41:13.135  I  Registration: Upload accepted for HSEW26040C0001: HTTP 200 {"updated":1,"tags":[{"id":10830,"epc":"HSEW26040C0001","itemCode":"HSEW-26040-C","serialNo":1}]}
+2026-12-04 15:41:13.313  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-04 15:41:13.431  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-04 15:41:13.433  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-04 15:41:17.944 19024 19055 W Parcel  : Expecting binder but got null!
+12-04 15:41:21.817 19024 19024 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+12-04 15:41:22.459 19024 19055 W Parcel  : Expecting binder but got null!
+12-04 15:41:27.526 19024 19036 W System  : A resource failed to call CursorWindow.close. 
+12-04 15:41:27.526 19024 19036 W System  : A resource failed to call AbstractCursor.close. 
+12-04 15:41:27.527 19024 19036 W System  : A resource failed to call CursorWindow.close. 
+12-04 15:41:27.527 19024 19036 W System  : A resource failed to call AbstractCursor.close. 
+12-04 15:41:27.535 19024 19036 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-04 15:41:27.535 19024 19036 W System  : A resource failed to call SQLiteConnection.close. 
+12-04 15:41:27.535 19024 19036 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-04 15:41:27.535 19024 19036 W System  : A resource failed to call close. 
+12-04 15:41:27.535 19024 19036 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-04 15:41:27.535 19024 19036 W System  : A resource failed to call SQLiteConnection.close. 
+12-04 15:41:27.536 19024 19036 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-04 15:41:27.536 19024 19036 W System  : A resource failed to call close. 
+12-04 15:41:48.965 19024 19024 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+12-04 15:41:50.647 19024 19055 W Parcel  : Expecting binder but got null!
