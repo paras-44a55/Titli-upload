@@ -1,0 +1,70 @@
+# pushed 2026-12-04 17:01:21.091 (scheduled)
+# app=2.3 (build 14) device=Newland NLS-MT93 display=MT93-GL_V2.10.010_113007 android=13 (sdk 33) server=http://164.52.223.163:4636 location=TITLI FASHIONS SURAT
+# bytes 406221..413137
+
+12-04 17:00:50.535  6805  6959 F native  : F0000 00:00:1796383850.535772    6959 oned_decoder_client.cc:636] Check failed: recognition_options.HasBarcodeFormat(CODE_93) 
+12-04 17:00:50.535  6805  6959 F native  : terminating.
+12-04 17:00:50.535  6805  6959 F native  : F0000 00:00:1796383850.535772    6959 oned_decoder_client.cc:636] Check failed: recognition_options.HasBarcodeFormat(CODE_93) 
+12-04 17:00:50.535  6805  6959 F native  : terminating.
+--------- beginning of crash
+12-04 17:00:50.536  6805  6959 F libc    : Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 6959 (pool-4-thread-2), pid 6805 (hionapplication)
+2026-12-04 17:00:51.078  I  Session: app=2.3 (build 14) device=Newland NLS-MT93 display=MT93-GL_V2.10.010_113007 android=13 (sdk 33) server=<not configured> location=TITLI FASHIONS SURAT
+2026-12-04 17:00:51.086  I  LogUploader: Automatic log push on: paras-44a55/Titli-upload@log every 30 min as NLS-MT93-a45d6041
+2026-12-04 17:00:51.095  I  Net: wifi connected
+2026-12-04 17:00:51.096  I  Net: wifi has internet (rssi -52 dBm)
+--------- beginning of main
+12-04 17:00:51.172  7035  7035 W hionapplication: Accessing hidden method Landroid/view/ViewGroup;->makeOptionalFitsSystemWindows()V (unsupported, reflection, allowed)
+12-04 17:00:51.225  7035  7035 E FBI     : Can't load library: dlopen failed: library "libmagtsync.so" not found
+12-04 17:00:51.308  7035  7067 W Parcel  : Expecting binder but got null!
+12-04 17:00:53.627  7035  7067 W Parcel  : Expecting binder but got null!
+2026-12-04 17:00:53.933  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+12-04 17:00:54.062  7035  7181 W libc    : Access denied finding property "ro.hardware.chipname"
+2026-12-04 17:00:54.143  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-04 17:00:56.039  I  UhfSession: UHF reader powered up
+2026-12-04 17:01:04.258  I  SerialService: 'SPSM-8083': GET http://164.52.223.163:4636/api/device/products/mapped?search=SPSM-8083 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-04 17:01:04.511  I  SerialService: 'SPSM-8083': GET http://164.52.223.163:4636/api/device/products/mapped?search=SPSM-8083&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-04 17:01:04.715  I  SerialService: 'SPSM-8083': GET http://164.52.223.163:4636/api/device/products/mapped?search=SPSM-8083&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-04 17:01:04.892  I  SerialService: 'SPSM-8083': GET http://164.52.223.163:4636/api/device/products/mapped?search=SPSM-8083&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-04 17:01:04.913  I  SerialService: 'SPSM-8083': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-04 17:01:04.916  I  SerialService: 'SPSM-8083': server holds 0 RFID(s); taking the lowest free serial 1 (SPSM80830001)
+12-04 17:01:06.548  7035  7035 W libc    : Access denied finding property "vendor.scroll.fpsgo.release"
+2026-12-04 17:01:08.883  I  SerialService: 'SPSM-8083': GET http://164.52.223.163:4636/api/device/products/mapped?search=SPSM-8083 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-04 17:01:09.106  I  SerialService: 'SPSM-8083': GET http://164.52.223.163:4636/api/device/products/mapped?search=SPSM-8083&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-04 17:01:09.296  I  SerialService: 'SPSM-8083': GET http://164.52.223.163:4636/api/device/products/mapped?search=SPSM-8083&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-04 17:01:09.481  I  SerialService: 'SPSM-8083': GET http://164.52.223.163:4636/api/device/products/mapped?search=SPSM-8083&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-04 17:01:09.501  I  SerialService: 'SPSM-8083': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-04 17:01:09.504  I  SerialService: 'SPSM-8083': server holds 0 RFID(s); taking the lowest free serial 1 (SPSM80830001)
+2026-12-04 17:01:10.118  I  Registration: Upload accepted for SPSM80830001: HTTP 200 {"updated":1,"tags":[{"id":10873,"epc":"SPSM80830001","itemCode":"SPSM-8083","serialNo":1}]}
+2026-12-04 17:01:10.209  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-04 17:01:10.384  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-04 17:01:10.389  I  Registration: Uploaded 1 tag(s); 2 still pending
+2026-12-04 17:01:13.849  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-04 17:01:14.036  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+12-04 17:01:15.532  7035  7049 W System  : A resource failed to call CursorWindow.close. 
+12-04 17:01:15.532  7035  7049 W System  : A resource failed to call AbstractCursor.close. 
+12-04 17:01:15.537  7035  7049 W System  : A resource failed to call CursorWindow.close. 
+12-04 17:01:15.537  7035  7049 W System  : A resource failed to call AbstractCursor.close. 
