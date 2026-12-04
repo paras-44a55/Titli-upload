@@ -1,0 +1,119 @@
+# pushed 2026-12-04 17:32:32.855 (scheduled)
+# app=2.3 (build 14) device=Newland NLS-MT93 display=MT93-GL_V2.10.010_113007 android=13 (sdk 33) server=http://164.52.223.163:4636 location=TITLI FASHIONS SURAT
+# bytes 486658..500031
+
+2026-12-04 17:26:41.386  I  UhfSession: UHF reader powered down: app moved to the background
+2026-12-04 17:27:08.795  W  UhfSession: Could not power up the UHF reader
+2026-12-04 17:27:11.683  I  UhfSession: UHF reader powered up
+12-04 17:27:11.976  7263  7294 W Parcel  : Expecting binder but got null!
+2026-12-04 17:27:12.095  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-04 17:27:12.263  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+12-04 17:27:30.405  7263  7294 W Parcel  : Expecting binder but got null!
+12-04 17:27:38.365  7263  7276 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-04 17:27:38.365  7263  7276 W System  : A resource failed to call SQLiteConnection.close. 
+12-04 17:27:38.366  7263  7276 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-04 17:27:38.366  7263  7276 W System  : A resource failed to call close. 
+12-04 17:27:38.370  7263  7276 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-04 17:27:38.370  7263  7276 W System  : A resource failed to call SQLiteConnection.close. 
+12-04 17:27:38.371  7263  7276 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-04 17:27:38.371  7263  7276 W System  : A resource failed to call close. 
+12-04 17:27:40.294  7263  7263 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+12-04 17:27:41.040  7263  7294 W Parcel  : Expecting binder but got null!
+12-04 17:27:44.183  7263  7276 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-04 17:27:44.183  7263  7276 W System  : A resource failed to call SQLiteConnection.close. 
+12-04 17:27:44.183  7263  7276 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-04 17:27:44.183  7263  7276 W System  : A resource failed to call close. 
+2026-12-04 17:27:46.426  I  SerialService: 'ANC-NKZ1034': GET http://164.52.223.163:4636/api/device/products/mapped?search=ANC-NKZ1034 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-04 17:27:46.586  I  SerialService: 'ANC-NKZ1034': GET http://164.52.223.163:4636/api/device/products/mapped?search=ANC-NKZ1034&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-04 17:27:46.744  I  SerialService: 'ANC-NKZ1034': GET http://164.52.223.163:4636/api/device/products/mapped?search=ANC-NKZ1034&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-04 17:27:47.045  I  SerialService: 'ANC-NKZ1034': GET http://164.52.223.163:4636/api/device/products/mapped?search=ANC-NKZ1034&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-04 17:27:47.064  I  SerialService: 'ANC-NKZ1034': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-04 17:27:47.066  I  SerialService: 'ANC-NKZ1034': server holds 0 RFID(s); taking the lowest free serial 1 (ANCNKZ10340001)
+2026-12-04 17:27:48.961  I  SerialService: 'ANC-NKZ1034': GET http://164.52.223.163:4636/api/device/products/mapped?search=ANC-NKZ1034 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-04 17:27:49.185  I  SerialService: 'ANC-NKZ1034': GET http://164.52.223.163:4636/api/device/products/mapped?search=ANC-NKZ1034&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-04 17:27:49.369  I  SerialService: 'ANC-NKZ1034': GET http://164.52.223.163:4636/api/device/products/mapped?search=ANC-NKZ1034&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-04 17:27:49.534  I  SerialService: 'ANC-NKZ1034': GET http://164.52.223.163:4636/api/device/products/mapped?search=ANC-NKZ1034&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-04 17:27:49.565  I  SerialService: 'ANC-NKZ1034': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-04 17:27:49.568  I  SerialService: 'ANC-NKZ1034': server holds 0 RFID(s); taking the lowest free serial 1 (ANCNKZ10340001)
+2026-12-04 17:27:50.131  I  Registration: Upload accepted for ANCNKZ10340001: HTTP 200 {"updated":1,"tags":[{"id":10885,"epc":"ANCNKZ10340001","itemCode":"ANC-NKZ1034","serialNo":1}]}
+2026-12-04 17:27:50.331  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-04 17:27:50.433  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-04 17:27:50.436  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-04 17:27:59.233  7263  7276 W System  : A resource failed to call CursorWindow.close. 
+12-04 17:27:59.233  7263  7276 W System  : A resource failed to call AbstractCursor.close. 
+12-04 17:27:59.233  7263  7276 W System  : A resource failed to call CursorWindow.close. 
+12-04 17:27:59.234  7263  7276 W System  : A resource failed to call AbstractCursor.close. 
+2026-12-04 17:28:11.865  I  SerialService: 'ANC-NKZ1034': server holds 1 RFID(s) [1]; taking the lowest free serial 2 (ANCNKZ10340002)
+2026-12-04 17:28:12.373  I  Registration: Upload accepted for ANCNKZ10340002: HTTP 200 {"updated":1,"tags":[{"id":10886,"epc":"ANCNKZ10340002","itemCode":"ANC-NKZ1034","serialNo":2}]}
+2026-12-04 17:28:12.501  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-04 17:28:12.690  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-04 17:28:12.692  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-04 17:28:26.652  7263  7294 W Parcel  : Expecting binder but got null!
+12-04 17:28:32.558  7263  7276 W System  : A resource failed to call CursorWindow.close. 
+12-04 17:28:32.559  7263  7276 W System  : A resource failed to call AbstractCursor.close. 
+12-04 17:28:32.560  7263  7276 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-04 17:28:32.560  7263  7276 W System  : A resource failed to call SQLiteConnection.close. 
+12-04 17:28:32.561  7263  7276 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-04 17:28:32.561  7263  7276 W System  : A resource failed to call close. 
+12-04 17:28:55.514  7263 10578 E native  : E0000 00:00:1796385535.513862   10578 s2polygon.cc:956] UNION operation failed: Given edges do not form loops (indegree != outdegree)
+12-04 17:28:55.514  7263 10578 E native  : E0000 00:00:1796385535.514266   10578 s2polygon.cc:956] INTERSECTION operation failed: Given edges do not form loops (indegree != outdegree)
+12-04 17:28:55.515  7263 10578 E native  : E0000 00:00:1796385535.515124   10578 s2polygon.cc:956] UNION operation failed: Given edges do not form loops (indegree != outdegree)
+12-04 17:28:55.515  7263 10578 E native  : E0000 00:00:1796385535.515330   10578 s2polygon.cc:956] INTERSECTION operation failed: Given edges do not form loops (indegree != outdegree)
+2026-12-04 17:30:25.292  I  UhfSession: UHF reader powered down: app moved to the background
+2026-12-04 17:32:02.840  I  Session: app=2.3 (build 14) device=Newland NLS-MT93 display=MT93-GL_V2.10.010_113007 android=13 (sdk 33) server=<not configured> location=TITLI FASHIONS SURAT
+2026-12-04 17:32:02.850  I  LogUploader: Automatic log push on: paras-44a55/Titli-upload@log every 30 min as NLS-MT93-a45d6041
+2026-12-04 17:32:02.860  I  Net: wifi connected
+2026-12-04 17:32:02.863  I  Net: wifi has internet (rssi -59 dBm)
+--------- beginning of main
+12-04 17:32:03.016 10921 10921 W hionapplication: Accessing hidden method Landroid/view/ViewGroup;->makeOptionalFitsSystemWindows()V (unsupported, reflection, allowed)
+12-04 17:32:03.074 10921 10921 E FBI     : Can't load library: dlopen failed: library "libmagtsync.so" not found
+12-04 17:32:03.132 10921 10952 W Parcel  : Expecting binder but got null!
+12-04 17:32:03.980 10921 10952 W Parcel  : Expecting binder but got null!
+12-04 17:32:05.160 10921 10952 W Parcel  : Expecting binder but got null!
+12-04 17:32:05.620 10921 10952 W Parcel  : Expecting binder but got null!
+12-04 17:32:06.751 10921 10952 W Parcel  : Expecting binder but got null!
+2026-12-04 17:32:09.201  W  UhfSession: Could not power up the UHF reader
+2026-12-04 17:32:11.769  I  UhfSession: UHF reader powered up
+12-04 17:32:12.822 10921 10932 W hionapplication: Cleared Reference was only reachable from finalizer (only reported once)
+12-04 17:32:12.845 10921 10934 W System  : A resource failed to call close. 
+12-04 17:32:12.846 10921 10934 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-04 17:32:12.847 10921 10934 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-04 17:32:12.847 10921 10934 W System  : A resource failed to call SQLiteConnection.close. 
+12-04 17:32:12.850 10921 10934 W System  : A resource failed to call close. 
+12-04 17:32:12.851 10921 10934 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-04 17:32:12.851 10921 10934 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-04 17:32:12.852 10921 10934 W System  : A resource failed to call SQLiteConnection.close. 
+12-04 17:32:12.853 10921 10934 W System  : A resource failed to call close. 
+12-04 17:32:12.853 10921 10934 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-04 17:32:12.853 10921 10934 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-04 17:32:12.854 10921 10934 W System  : A resource failed to call SQLiteConnection.close. 
+12-04 17:32:12.859 10921 10934 W System  : A resource failed to call close. 
+12-04 17:32:12.859 10921 10934 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-04 17:32:12.859 10921 10934 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-04 17:32:12.859 10921 10934 W System  : A resource failed to call SQLiteConnection.close. 
+12-04 17:32:19.442 10921 10952 W Parcel  : Expecting binder but got null!
+12-04 17:32:20.247 10921 10921 W libc    : Access denied finding property "vendor.scroll.fpsgo.release"
