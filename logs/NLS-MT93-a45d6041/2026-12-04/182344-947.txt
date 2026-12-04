@@ -1,0 +1,190 @@
+# pushed 2026-12-04 18:23:44.947 (scheduled)
+# app=2.3 (build 14) device=Newland NLS-MT93 display=MT93-GL_V2.10.010_113007 android=13 (sdk 33) server=http://164.52.223.163:4636 location=TITLI FASHIONS SURAT
+# bytes 62976..83789
+
+2026-12-04 18:19:51.691  I  UhfSession: UHF reader powered down: app moved to the background
+12-04 18:19:53.777 20313 20313 E SurfaceSyncer: Failed to find sync for id=0
+12-04 18:19:53.777 20313 20313 E SurfaceSyncer: Failed to find sync for id=1
+12-04 18:19:53.777 20313 20313 E SurfaceSyncer: Failed to find sync for id=2
+12-04 18:19:53.856 20313 20313 E SurfaceSyncer: Failed to find sync for id=0
+12-04 18:19:53.856 20313 20313 E SurfaceSyncer: Failed to find sync for id=1
+12-04 18:19:53.856 20313 20313 E SurfaceSyncer: Failed to find sync for id=2
+12-04 18:19:55.019 20313 20342 W Parcel  : Expecting binder but got null!
+2026-12-04 18:19:56.223  W  UhfSession: Could not power up the UHF reader
+2026-12-04 18:19:59.631  I  UhfSession: UHF reader powered up
+12-04 18:20:07.652 20313 20342 W Parcel  : Expecting binder but got null!
+12-04 18:20:08.873 20313 20313 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+2026-12-04 18:20:13.390  I  SerialService: 'NFPL-17011': server holds 1 RFID(s) [1]; taking the lowest free serial 2 (NFPL170110002)
+2026-12-04 18:20:16.316  I  SerialService: 'NFPL-17011': server holds 1 RFID(s) [1]; taking the lowest free serial 2 (NFPL170110002)
+2026-12-04 18:20:16.870  I  Registration: Upload accepted for NFPL170110002: HTTP 200 {"updated":1,"tags":[{"id":10911,"epc":"NFPL170110002","itemCode":"NFPL-17011","serialNo":2}]}
+2026-12-04 18:20:17.047  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-04 18:20:17.158  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-04 18:20:17.161  I  Registration: Uploaded 1 tag(s); 2 still pending
+2026-12-04 18:20:37.422  I  SerialService: 'SNB-10554': GET http://164.52.223.163:4636/api/device/products/mapped?search=SNB-10554 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-04 18:20:37.581  I  SerialService: 'SNB-10554': GET http://164.52.223.163:4636/api/device/products/mapped?search=SNB-10554&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-04 18:20:37.756  I  SerialService: 'SNB-10554': GET http://164.52.223.163:4636/api/device/products/mapped?search=SNB-10554&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-04 18:20:37.919  I  SerialService: 'SNB-10554': GET http://164.52.223.163:4636/api/device/products/mapped?search=SNB-10554&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-04 18:20:37.936  I  SerialService: 'SNB-10554': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-04 18:20:37.938  I  SerialService: 'SNB-10554': server holds 0 RFID(s); taking the lowest free serial 1 (SNB105540001)
+2026-12-04 18:20:43.006  I  SerialService: 'SNB-10554': GET http://164.52.223.163:4636/api/device/products/mapped?search=SNB-10554 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-04 18:20:43.172  I  SerialService: 'SNB-10554': GET http://164.52.223.163:4636/api/device/products/mapped?search=SNB-10554&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-04 18:20:43.344  I  SerialService: 'SNB-10554': GET http://164.52.223.163:4636/api/device/products/mapped?search=SNB-10554&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-04 18:20:43.587  I  SerialService: 'SNB-10554': GET http://164.52.223.163:4636/api/device/products/mapped?search=SNB-10554&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-04 18:20:43.613  I  SerialService: 'SNB-10554': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-04 18:20:43.615  I  SerialService: 'SNB-10554': server holds 0 RFID(s); taking the lowest free serial 1 (SNB105540001)
+2026-12-04 18:20:44.135  I  Registration: Upload accepted for SNB105540001: HTTP 200 {"updated":1,"tags":[{"id":10912,"epc":"SNB105540001","itemCode":"SNB-10554","serialNo":1}]}
+2026-12-04 18:20:44.226  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-04 18:20:44.329  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-04 18:20:44.332  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-04 18:20:47.284 20313 20325 W System  : A resource failed to call CursorWindow.close. 
+12-04 18:20:47.284 20313 20325 W System  : A resource failed to call AbstractCursor.close. 
+12-04 18:20:47.284 20313 20325 W System  : A resource failed to call CursorWindow.close. 
+12-04 18:20:47.284 20313 20325 W System  : A resource failed to call AbstractCursor.close. 
+12-04 18:20:47.288 20313 20325 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-04 18:20:47.288 20313 20325 W System  : A resource failed to call SQLiteConnection.close. 
+12-04 18:20:47.289 20313 20325 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-04 18:20:47.289 20313 20325 W System  : A resource failed to call close. 
+2026-12-04 18:21:08.956  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-04 18:21:09.053  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+12-04 18:21:09.805 20313 20342 W Parcel  : Expecting binder but got null!
+12-04 18:21:10.411 20313 20313 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+12-04 18:21:14.576 20313 20342 W Parcel  : Expecting binder but got null!
+12-04 18:21:20.523 20313 20342 W Parcel  : Expecting binder but got null!
+12-04 18:21:20.966 20313 20313 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+12-04 18:21:22.351 20313 20313 W OnBackInvokedCallback: OnBackInvokedCallback is not enabled for the application.
+12-04 18:21:22.351 20313 20313 W OnBackInvokedCallback: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+12-04 18:21:22.857 20313 20342 W Parcel  : Expecting binder but got null!
+12-04 18:21:22.858 20313 20313 W RemoteInputConnectionImpl: requestCursorAnchorInfo on inactive InputConnection
+12-04 18:21:22.895 20313 20313 W OnBackInvokedCallback: OnBackInvokedCallback is not enabled for the application.
+12-04 18:21:22.895 20313 20313 W OnBackInvokedCallback: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+2026-12-04 18:21:29.518  I  SerialService: 'JMF-AA979': GET http://164.52.223.163:4636/api/device/products/mapped?search=JMF-AA979 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-04 18:21:29.677  I  SerialService: 'JMF-AA979': GET http://164.52.223.163:4636/api/device/products/mapped?search=JMF-AA979&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-04 18:21:29.840  I  SerialService: 'JMF-AA979': GET http://164.52.223.163:4636/api/device/products/mapped?search=JMF-AA979&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-04 18:21:30.006  I  SerialService: 'JMF-AA979': GET http://164.52.223.163:4636/api/device/products/mapped?search=JMF-AA979&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-04 18:21:30.029  I  SerialService: 'JMF-AA979': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-04 18:21:30.031  I  SerialService: 'JMF-AA979': server holds 0 RFID(s); taking the lowest free serial 1 (JMFAA9790001)
+2026-12-04 18:21:31.088  I  SerialService: 'JMF-AA979': GET http://164.52.223.163:4636/api/device/products/mapped?search=JMF-AA979 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-04 18:21:31.348  I  SerialService: 'JMF-AA979': GET http://164.52.223.163:4636/api/device/products/mapped?search=JMF-AA979&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-04 18:21:31.584  I  SerialService: 'JMF-AA979': GET http://164.52.223.163:4636/api/device/products/mapped?search=JMF-AA979&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-04 18:21:31.743  I  SerialService: 'JMF-AA979': GET http://164.52.223.163:4636/api/device/products/mapped?search=JMF-AA979&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-04 18:21:31.778  I  SerialService: 'JMF-AA979': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-04 18:21:31.779  I  SerialService: 'JMF-AA979': server holds 0 RFID(s); taking the lowest free serial 1 (JMFAA9790001)
+2026-12-04 18:21:32.680  I  Registration: Upload accepted for JMFAA9790001: HTTP 200 {"updated":1,"tags":[{"id":10913,"epc":"JMFAA9790001","itemCode":"JMF-AA979","serialNo":1}]}
+2026-12-04 18:21:32.824  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-04 18:21:32.925  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-04 18:21:32.928  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-04 18:21:52.313 20313 20325 W System  : A resource failed to call CursorWindow.close. 
+12-04 18:21:52.313 20313 20325 W System  : A resource failed to call AbstractCursor.close. 
+12-04 18:21:52.314 20313 20325 W System  : A resource failed to call CursorWindow.close. 
+12-04 18:21:52.314 20313 20325 W System  : A resource failed to call AbstractCursor.close. 
+2026-12-04 18:21:57.226  I  SerialService: 'OMC-2021': server holds 1 RFID(s) [1]; taking the lowest free serial 2 (OMC20210002)
+2026-12-04 18:22:06.552  I  SerialService: 'OMC-2021': server holds 1 RFID(s) [1]; taking the lowest free serial 2 (OMC20210002)
+2026-12-04 18:22:08.867  I  Registration: Upload accepted for OMC20210002: HTTP 200 {"updated":1,"tags":[{"id":10914,"epc":"OMC20210002","itemCode":"OMC-2021","serialNo":2}]}
+2026-12-04 18:22:09.022  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-04 18:22:09.190  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-04 18:22:09.194  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-04 18:22:29.705 20313 20325 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-04 18:22:29.705 20313 20325 W System  : A resource failed to call SQLiteConnection.close. 
+12-04 18:22:29.706 20313 20325 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-04 18:22:29.706 20313 20325 W System  : A resource failed to call close. 
+12-04 18:22:37.073 20313 20342 W Parcel  : Expecting binder but got null!
+2026-12-04 18:22:37.091  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-04 18:22:37.187  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+12-04 18:22:46.180 20313 20325 W System  : A resource failed to call close. 
+12-04 18:22:46.180 20313 20325 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-04 18:22:46.180 20313 20325 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-04 18:22:46.180 20313 20325 W System  : A resource failed to call SQLiteConnection.close. 
+2026-12-04 18:22:47.947  I  SerialService: 'OMC-1986': server holds 1 RFID(s) [1]; taking the lowest free serial 2 (OMC19860002)
+2026-12-04 18:22:49.967  I  SerialService: 'OMC-1986': server holds 1 RFID(s) [1]; taking the lowest free serial 2 (OMC19860002)
+2026-12-04 18:22:52.436  I  Registration: Upload accepted for OMC19860002: HTTP 200 {"updated":1,"tags":[{"id":10915,"epc":"OMC19860002","itemCode":"OMC-1986","serialNo":2}]}
+2026-12-04 18:22:52.524  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-04 18:22:52.644  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-04 18:22:52.648  I  Registration: Uploaded 1 tag(s); 2 still pending
+2026-12-04 18:23:18.081  I  SerialService: 'OMC-5968': GET http://164.52.223.163:4636/api/device/products/mapped?search=OMC-5968 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-04 18:23:18.233  I  SerialService: 'OMC-5968': GET http://164.52.223.163:4636/api/device/products/mapped?search=OMC-5968&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-04 18:23:18.489  I  SerialService: 'OMC-5968': GET http://164.52.223.163:4636/api/device/products/mapped?search=OMC-5968&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-04 18:23:18.681  I  SerialService: 'OMC-5968': GET http://164.52.223.163:4636/api/device/products/mapped?search=OMC-5968&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-04 18:23:18.718  I  SerialService: 'OMC-5968': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-04 18:23:18.719  I  SerialService: 'OMC-5968': server holds 0 RFID(s); taking the lowest free serial 1 (OMC59680001)
+2026-12-04 18:23:23.469  I  SerialService: 'OMC-5968': GET http://164.52.223.163:4636/api/device/products/mapped?search=OMC-5968 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-04 18:23:23.623  I  SerialService: 'OMC-5968': GET http://164.52.223.163:4636/api/device/products/mapped?search=OMC-5968&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-04 18:23:23.784  I  SerialService: 'OMC-5968': GET http://164.52.223.163:4636/api/device/products/mapped?search=OMC-5968&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-04 18:23:23.964  I  SerialService: 'OMC-5968': GET http://164.52.223.163:4636/api/device/products/mapped?search=OMC-5968&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-04 18:23:23.996  I  SerialService: 'OMC-5968': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-04 18:23:23.997  I  SerialService: 'OMC-5968': server holds 0 RFID(s); taking the lowest free serial 1 (OMC59680001)
+2026-12-04 18:23:24.513  I  Registration: Upload accepted for OMC59680001: HTTP 200 {"updated":1,"tags":[{"id":10916,"epc":"OMC59680001","itemCode":"OMC-5968","serialNo":1}]}
+2026-12-04 18:23:24.615  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-04 18:23:24.708  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-04 18:23:24.711  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-04 18:23:25.238 20313 20325 W System  : A resource failed to call CursorWindow.close. 
+12-04 18:23:25.238 20313 20325 W System  : A resource failed to call AbstractCursor.close. 
+12-04 18:23:25.241 20313 20325 W System  : A resource failed to call CursorWindow.close. 
+12-04 18:23:25.241 20313 20325 W System  : A resource failed to call AbstractCursor.close. 
+12-04 18:23:25.254 20313 20325 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-04 18:23:25.254 20313 20325 W System  : A resource failed to call SQLiteConnection.close. 
+12-04 18:23:25.255 20313 20325 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-04 18:23:25.255 20313 20325 W System  : A resource failed to call close. 
