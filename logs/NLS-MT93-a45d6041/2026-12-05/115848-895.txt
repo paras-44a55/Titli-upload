@@ -1,0 +1,128 @@
+# pushed 2026-12-05 11:58:48.895 (backgrounded)
+# app=2.3 (build 14) device=Newland NLS-MT93 display=MT93-GL_V2.10.010_113007 android=13 (sdk 33) server=http://164.52.223.163:4636 location=TITLI FASHIONS SURAT
+# bytes 443381..458711
+
+2026-12-05 11:39:11.370  I  UhfSession: UHF reader powered down: app moved to the background
+12-05 11:39:12.842  2886  2886 E SurfaceSyncer: Failed to find sync for id=0
+12-05 11:39:12.843  2886  2886 E SurfaceSyncer: Failed to find sync for id=1
+12-05 11:39:12.843  2886  2886 E SurfaceSyncer: Failed to find sync for id=2
+12-05 11:39:12.843  2886  2886 E SurfaceSyncer: Failed to find sync for id=3
+2026-12-05 11:39:15.288  W  UhfSession: Could not power up the UHF reader
+12-05 11:39:18.772  2886  2886 E SurfaceSyncer: Failed to find sync for id=0
+12-05 11:39:18.772  2886  2886 E SurfaceSyncer: Failed to find sync for id=1
+12-05 11:39:18.772  2886  2886 E SurfaceSyncer: Failed to find sync for id=2
+12-05 11:39:18.772  2886  2886 E SurfaceSyncer: Failed to find sync for id=3
+12-05 11:39:18.772  2886  2886 E SurfaceSyncer: Failed to find sync for id=4
+2026-12-05 11:39:22.121  I  UhfSession: UHF reader powered up
+2026-12-05 11:39:54.137  I  SerialService: 'RAKI-144': GET http://164.52.223.163:4636/api/device/products/mapped?search=RAKI-144 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-05 11:39:54.314  I  SerialService: 'RAKI-144': GET http://164.52.223.163:4636/api/device/products/mapped?search=RAKI-144&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-05 11:39:54.484  I  SerialService: 'RAKI-144': GET http://164.52.223.163:4636/api/device/products/mapped?search=RAKI-144&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-05 11:39:54.676  I  SerialService: 'RAKI-144': GET http://164.52.223.163:4636/api/device/products/mapped?search=RAKI-144&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-05 11:39:54.702  I  SerialService: 'RAKI-144': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-05 11:39:54.703  I  SerialService: 'RAKI-144': server holds 0 RFID(s); taking the lowest free serial 1 (RAKI1440001)
+12-05 11:40:00.615  2886  2926 W System  : A resource failed to call CursorWindow.close. 
+12-05 11:40:00.615  2886  2926 W System  : A resource failed to call AbstractCursor.close. 
+2026-12-05 11:40:01.420  I  SerialService: 'RAKI-144': GET http://164.52.223.163:4636/api/device/products/mapped?search=RAKI-144 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-05 11:40:01.595  I  SerialService: 'RAKI-144': GET http://164.52.223.163:4636/api/device/products/mapped?search=RAKI-144&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-05 11:40:01.772  I  SerialService: 'RAKI-144': GET http://164.52.223.163:4636/api/device/products/mapped?search=RAKI-144&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-05 11:40:01.937  I  SerialService: 'RAKI-144': GET http://164.52.223.163:4636/api/device/products/mapped?search=RAKI-144&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-05 11:40:01.970  I  SerialService: 'RAKI-144': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-05 11:40:01.971  I  SerialService: 'RAKI-144': server holds 0 RFID(s); taking the lowest free serial 1 (RAKI1440001)
+2026-12-05 11:40:02.474  I  Registration: Upload accepted for RAKI1440001: HTTP 200 {"updated":1,"tags":[{"id":11009,"epc":"RAKI1440001","itemCode":"RAKI-144","serialNo":1}]}
+2026-12-05 11:40:02.576  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-05 11:40:02.667  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-05 11:40:02.670  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-05 11:40:35.780  2886  2926 W System  : A resource failed to call CursorWindow.close. 
+12-05 11:40:35.781  2886  2926 W System  : A resource failed to call AbstractCursor.close. 
+12-05 11:40:35.781  2886  2926 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-05 11:40:35.781  2886  2926 W System  : A resource failed to call SQLiteConnection.close. 
+12-05 11:40:35.783  2886  2926 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-05 11:40:35.783  2886  2926 W System  : A resource failed to call close. 
+2026-12-05 11:40:51.239  I  SerialService: 'RAKI-144': server holds 1 RFID(s) [1]; taking the lowest free serial 2 (RAKI1440002)
+2026-12-05 11:40:51.794  I  Registration: Upload accepted for RAKI1440002: HTTP 200 {"updated":1,"tags":[{"id":11010,"epc":"RAKI1440002","itemCode":"RAKI-144","serialNo":2}]}
+2026-12-05 11:40:51.898  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-05 11:40:51.995  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-05 11:40:51.999  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-05 11:40:56.352  2886  2926 W System  : A resource failed to call CursorWindow.close. 
+12-05 11:40:56.352  2886  2926 W System  : A resource failed to call AbstractCursor.close. 
+2026-12-05 11:41:22.383  I  UhfSession: UHF reader powered down: app moved to the background
+2026-12-05 11:56:10.412  W  Net: wifi DISCONNECTED — link had been up for 2046s
+2026-12-05 11:56:15.360  I  Net: wifi connected
+2026-12-05 11:56:15.373  W  Net: wifi is up but has NO internet (rssi -54 dBm)
+2026-12-05 11:56:15.386  I  Net: wifi has internet (rssi -54 dBm)
+12-05 11:56:17.373  2886  2886 E SurfaceSyncer: Failed to find sync for id=0
+12-05 11:56:17.373  2886  2886 E SurfaceSyncer: Failed to find sync for id=1
+12-05 11:56:17.373  2886  2886 E SurfaceSyncer: Failed to find sync for id=2
+12-05 11:56:17.373  2886  2886 E SurfaceSyncer: Failed to find sync for id=3
+12-05 11:56:17.373  2886  2886 E SurfaceSyncer: Failed to find sync for id=4
+12-05 11:56:17.373  2886  2886 E SurfaceSyncer: Failed to find sync for id=5
+12-05 11:56:19.731  2886  2960 W Parcel  : Expecting binder but got null!
+2026-12-05 11:56:20.717  I  UhfSession: UHF reader powered up
+12-05 11:56:21.908  2886  2886 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+12-05 11:56:23.120  2886  2960 W Parcel  : Expecting binder but got null!
+12-05 11:56:52.102  2886  2960 W Parcel  : Expecting binder but got null!
+12-05 11:56:52.183  2886  2926 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-05 11:56:52.183  2886  2926 W System  : A resource failed to call SQLiteConnection.close. 
+12-05 11:56:52.184  2886  2926 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-05 11:56:52.184  2886  2926 W System  : A resource failed to call close. 
+12-05 11:56:57.914  2886  2926 W System  : A resource failed to call close. 
+12-05 11:56:57.914  2886  2926 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-05 11:56:57.914  2886  2926 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-05 11:56:57.914  2886  2926 W System  : A resource failed to call SQLiteConnection.close. 
+2026-12-05 11:57:00.653  I  ProductSync: unmapped for location 1 needed 7 page(s): 1247 row(s), server reported 1247
+2026-12-05 11:57:01.001  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-05 11:57:01.150  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+12-05 11:57:07.000  2886  2960 W Parcel  : Expecting binder but got null!
+12-05 11:57:19.133  2886  2960 W Parcel  : Expecting binder but got null!
+2026-12-05 11:57:21.940  I  SerialService: 'PTR-637-3': GET http://164.52.223.163:4636/api/device/products/mapped?search=PTR-637-3 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-05 11:57:22.130  I  SerialService: 'PTR-637-3': GET http://164.52.223.163:4636/api/device/products/mapped?search=PTR-637-3&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-05 11:57:22.300  I  SerialService: 'PTR-637-3': GET http://164.52.223.163:4636/api/device/products/mapped?search=PTR-637-3&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-05 11:57:22.483  I  SerialService: 'PTR-637-3': GET http://164.52.223.163:4636/api/device/products/mapped?search=PTR-637-3&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-05 11:57:22.508  I  SerialService: 'PTR-637-3': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-05 11:57:22.510  I  SerialService: 'PTR-637-3': server holds 0 RFID(s); taking the lowest free serial 1 (PTR63730001)
+2026-12-05 11:57:26.903  I  SerialService: 'PTR-637-3': GET http://164.52.223.163:4636/api/device/products/mapped?search=PTR-637-3 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-05 11:57:27.148  I  SerialService: 'PTR-637-3': GET http://164.52.223.163:4636/api/device/products/mapped?search=PTR-637-3&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-05 11:57:27.510  I  SerialService: 'PTR-637-3': GET http://164.52.223.163:4636/api/device/products/mapped?search=PTR-637-3&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-05 11:57:27.711  I  SerialService: 'PTR-637-3': GET http://164.52.223.163:4636/api/device/products/mapped?search=PTR-637-3&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-05 11:57:27.751  I  SerialService: 'PTR-637-3': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-05 11:57:27.753  I  SerialService: 'PTR-637-3': server holds 0 RFID(s); taking the lowest free serial 1 (PTR63730001)
+2026-12-05 11:57:31.162  W  Registration: Write failed: Write Failed after 3 attempts. Keep tag close and try again.
+2026-12-05 11:57:31.730  I  SerialService: 'PTR-637-3': GET http://164.52.223.163:4636/api/device/products/mapped?search=PTR-637-3 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-05 11:57:31.927  I  SerialService: 'PTR-637-3': GET http://164.52.223.163:4636/api/device/products/mapped?search=PTR-637-3&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-05 11:57:32.180  I  SerialService: 'PTR-637-3': GET http://164.52.223.163:4636/api/device/products/mapped?search=PTR-637-3&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-05 11:57:32.381  I  SerialService: 'PTR-637-3': GET http://164.52.223.163:4636/api/device/products/mapped?search=PTR-637-3&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-05 11:57:32.410  I  SerialService: 'PTR-637-3': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-05 11:57:32.411  I  SerialService: 'PTR-637-3': server holds 0 RFID(s); taking the lowest free serial 1 (PTR63730001)
+2026-12-05 11:57:35.644  W  Registration: Write failed: Write Failed after 3 attempts. Keep tag close and try again.
+2026-12-05 11:57:37.019  I  SerialService: 'PTR-637-3': GET http://164.52.223.163:4636/api/device/products/mapped?search=PTR-637-3 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-05 11:57:37.222  I  SerialService: 'PTR-637-3': GET http://164.52.223.163:4636/api/device/products/mapped?search=PTR-637-3&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-05 11:57:37.491  I  SerialService: 'PTR-637-3': GET http://164.52.223.163:4636/api/device/products/mapped?search=PTR-637-3&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-05 11:57:37.670  I  SerialService: 'PTR-637-3': GET http://164.52.223.163:4636/api/device/products/mapped?search=PTR-637-3&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-05 11:57:37.709  I  SerialService: 'PTR-637-3': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-05 11:57:37.711  I  SerialService: 'PTR-637-3': server holds 0 RFID(s); taking the lowest free serial 1 (PTR63730001)
+2026-12-05 11:57:40.667  W  Registration: Write failed: Write Failed after 3 attempts. Keep tag close and try again.
+2026-12-05 11:57:46.183  I  UhfSession: UHF reader powered down: no screen is using the reader
