@@ -1,0 +1,29 @@
+# pushed 2026-12-05 12:01:38.813 (scheduled)
+# app=2.3 (build 14) device=Newland NLS-MT93 display=MT93-GL_V2.10.010_113007 android=13 (sdk 33) server=http://164.52.223.163:4636 location=TITLI FASHIONS SURAT
+# bytes 458711..461099
+
+12-05 11:58:53.991  2886  2926 W System  : A resource failed to call close. 
+12-05 11:58:53.991  2886  2926 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-05 11:58:53.991  2886  2926 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-05 11:58:53.991  2886  2926 W System  : A resource failed to call SQLiteConnection.close. 
+12-05 11:58:53.993  2886  2926 W System  : A resource failed to call close. 
+12-05 11:58:53.994  2886  2926 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-05 11:58:53.994  2886  2926 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-05 11:58:53.994  2886  2926 W System  : A resource failed to call SQLiteConnection.close. 
+12-05 11:58:54.012  2886  2926 W System  : A resource failed to call AbstractCursor.close. 
+12-05 11:58:54.013  2886  2926 W System  : A resource failed to call AbstractCursor.close. 
+12-05 11:58:54.014  2886  2926 W System  : A resource failed to call AbstractCursor.close. 
+12-05 11:58:54.015  2886  2926 W System  : A resource failed to call AbstractCursor.close. 
+12-05 12:01:33.962  2886  2960 W Parcel  : Expecting binder but got null!
+2026-12-05 12:01:34.101  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-05 12:01:34.206  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+12-05 12:01:35.884  2886  2960 W Parcel  : Expecting binder but got null!
+2026-12-05 12:01:37.335  I  UhfSession: UHF reader powered up
