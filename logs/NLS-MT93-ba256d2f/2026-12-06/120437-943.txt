@@ -1,0 +1,112 @@
+# pushed 2026-12-06 12:04:37.943 (backgrounded)
+# app=2.3 (build 14) device=Newland NLS-MT93 display=MT93-GL_V8.10.002_115006 android=15 (sdk 35) server=http://164.52.223.163:4636 location=TITLI BHILWARA
+# bytes 189355..204745
+
+12-06 11:34:40.026  8688  8688 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@a905dc0
+2026-12-06 11:34:41.641  I  Net: Blank Audit: mapped-product sync started
+2026-12-06 11:34:41.641  I  Net: Blank Audit: opened, powering the UHF module up
+2026-12-06 11:34:41.642  I  Net: Blank Audit: local products still fresh, no sync needed
+12-06 11:34:42.755  8688  8688 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@776a972
+2026-12-06 11:34:44.151  W  UhfSession: Could not power up the UHF reader
+12-06 11:34:57.981  8688  8688 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@5ad0d34
+2026-12-06 11:35:02.274  I  UhfSession: UHF reader powered up
+12-06 11:35:08.024  8688  8688 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@5a0f84a
+2026-12-06 11:35:08.810  I  Net: Blank Audit: closed, releasing the UHF module
+12-06 11:35:08.816  8688  8688 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@6d46e16
+2026-12-06 11:35:13.697  I  UhfSession: UHF reader powered down: no screen is using the reader
+2026-12-06 11:59:46.293  W  UhfSession: Could not power up the UHF reader
+2026-12-06 11:59:57.194  E  ProductSync: mapped page 1 failed
+java.net.ConnectException: Failed to connect to /164.52.223.163:4636
+	at com.android.okhttp.internal.io.RealConnection.connectSocket(RealConnection.java:145)
+	at com.android.okhttp.internal.io.RealConnection.connect(RealConnection.java:114)
+	at com.android.okhttp.internal.http.StreamAllocation.findConnection(StreamAllocation.java:186)
+	at com.android.okhttp.internal.http.StreamAllocation.findHealthyConnection(StreamAllocation.java:128)
+	at com.android.okhttp.internal.http.StreamAllocation.newStream(StreamAllocation.java:97)
+	at com.android.okhttp.internal.http.HttpEngine.connect(HttpEngine.java:289)
+	at com.android.okhttp.internal.http.HttpEngine.sendRequest(HttpEngine.java:232)
+	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.execute(HttpURLConnectionImpl.java:465)
+	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.getResponse(HttpURLConnectionImpl.java:411)
+	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.getResponseCode(HttpURLConnectionImpl.java:542)
+	at com.poxo.tittlifashionapplication.data.ProductSync.fetchAll(ProductSync.kt:297)
+	at com.poxo.tittlifashionapplication.data.ProductSync.fetchAll$default(ProductSync.kt:251)
+	at com.poxo.tittlifashionapplication.data.ProductSync.ensureFresh(ProductSync.kt:193)
+	at com.poxo.tittlifashionapplication.data.ProductSync.ensureFresh$default(ProductSync.kt:160)
+	at com.poxo.tittlifashionapplication.ui.registration.RegistrationActivity.syncMappedProductsOnOpen$lambda$58(RegistrationActivity.kt:912)
+	at com.poxo.tittlifashionapplication.ui.registration.RegistrationActivity.$r8$lambda$TT7FZ8zkUTc6x8w3XxDxD-_q_7g(RegistrationActivity.kt:0)
+	at com.poxo.tittlifashionapplication.ui.registration.RegistrationActivity$$ExternalSyntheticLambda51.run(D8$$SyntheticClass:0)
+	at java.lang.Thread.run(Thread.java:1571)
+2026-12-06 12:00:00.635  I  ProductSync: unmapped unchanged at 1134 row(s) — skipped the full pull
+2026-12-06 12:00:11.353  I  UhfSession: UHF reader powered up
+12-06 12:00:19.860  8688  8696 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-06 12:00:19.860  8688  8696 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-06 12:00:19.860  8688  8696 W System  : A resource failed to call SQLiteConnection.close. 
+12-06 12:00:19.860  8688  8696 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-06 12:00:19.860  8688  8696 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-06 12:00:19.860  8688  8696 W System  : A resource failed to call SQLiteConnection.close. 
+12-06 12:00:19.860  8688  8696 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-06 12:00:19.860  8688  8696 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-06 12:00:19.860  8688  8696 W System  : A resource failed to call SQLiteConnection.close. 
+12-06 12:00:19.861  8688  8696 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-06 12:00:19.861  8688  8696 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-06 12:00:19.861  8688  8696 W System  : A resource failed to call SQLiteConnection.close. 
+12-06 12:00:19.863  8688  8696 W System  : A resource failed to call close. 
+12-06 12:00:19.863  8688  8696 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-06 12:00:19.863  8688  8696 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-06 12:00:19.863  8688  8696 W System  : A resource failed to call SQLiteConnection.close. 
+12-06 12:00:19.867  8688  8696 W System  : A resource failed to call close. 
+12-06 12:00:19.867  8688  8696 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-06 12:00:19.867  8688  8696 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-06 12:00:19.867  8688  8696 W System  : A resource failed to call SQLiteConnection.close. 
+12-06 12:00:19.867  8688  8696 W System  : A resource failed to call close. 
+12-06 12:00:19.867  8688  8696 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-06 12:00:19.867  8688  8696 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-06 12:00:19.867  8688  8696 W System  : A resource failed to call SQLiteConnection.close. 
+12-06 12:00:19.871  8688  8696 W System  : A resource failed to call close. 
+12-06 12:00:19.871  8688  8696 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-06 12:00:19.871  8688  8696 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-06 12:00:19.871  8688  8696 W System  : A resource failed to call SQLiteConnection.close. 
+12-06 12:00:59.434  8688  8688 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@14f014
+12-06 12:00:59.449  8688  8688 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+12-06 12:01:04.564  8688  8688 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@56a771c
+12-06 12:01:04.575  8688  8688 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+2026-12-06 12:01:07.970  I  SerialService: 'SBSK-CCC-154': GET http://164.52.223.163:4636/api/device/products/mapped?search=SBSK-CCC-154 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-06 12:01:08.067  I  SerialService: 'SBSK-CCC-154': GET http://164.52.223.163:4636/api/device/products/mapped?search=SBSK-CCC-154&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-06 12:01:08.171  I  SerialService: 'SBSK-CCC-154': GET http://164.52.223.163:4636/api/device/products/mapped?search=SBSK-CCC-154&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-06 12:01:08.270  I  SerialService: 'SBSK-CCC-154': GET http://164.52.223.163:4636/api/device/products/mapped?search=SBSK-CCC-154&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-06 12:01:08.285  I  SerialService: 'SBSK-CCC-154': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-06 12:01:08.286  I  SerialService: 'SBSK-CCC-154': server holds 0 RFID(s); taking the lowest free serial 1 (SBSKCCC1540001)
+2026-12-06 12:01:18.506  I  SerialService: 'SBSK-CCC-154': GET http://164.52.223.163:4636/api/device/products/mapped?search=SBSK-CCC-154 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-06 12:01:18.613  I  SerialService: 'SBSK-CCC-154': GET http://164.52.223.163:4636/api/device/products/mapped?search=SBSK-CCC-154&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-06 12:01:18.719  I  SerialService: 'SBSK-CCC-154': GET http://164.52.223.163:4636/api/device/products/mapped?search=SBSK-CCC-154&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-06 12:01:18.823  I  SerialService: 'SBSK-CCC-154': GET http://164.52.223.163:4636/api/device/products/mapped?search=SBSK-CCC-154&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-06 12:01:18.843  I  SerialService: 'SBSK-CCC-154': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-06 12:01:18.844  I  SerialService: 'SBSK-CCC-154': server holds 0 RFID(s); taking the lowest free serial 1 (SBSKCCC1540001)
+2026-12-06 12:01:19.733  I  Registration: Upload accepted for SBSKCCC1540001: HTTP 200 {"updated":1,"tags":[{"id":11186,"epc":"SBSKCCC1540001","itemCode":"SBSK-CCC-154","serialNo":1}]}
+2026-12-06 12:01:19.737  I  Registration: Uploaded 1 tag(s); 0 still pending
+12-06 12:01:27.580  8688  8700 E BufferQueueProducer: [SurfaceView[com.poxo.tittlifashionapplication/com.poxo.tittlifashionapplication.ui.registration.RegistrationActivity]#447(BLAST Consumer)447](id:21f0000001f1,api:4,p:1470,c:8688) dequeueBuffer: BufferQueue has been abandoned
+12-06 12:01:27.583  8688  8700 E BufferQueueProducer: [SurfaceView[com.poxo.tittlifashionapplication/com.poxo.tittlifashionapplication.ui.registration.RegistrationActivity]#447(BLAST Consumer)447](id:21f0000001f1,api:4,p:1470,c:8688) queueBuffer: BufferQueue has been abandoned
+12-06 12:01:27.604  8688  8688 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@e35bb9f
+12-06 12:01:27.617  8688  8700 E BufferQueueProducer: [SurfaceView[com.poxo.tittlifashionapplication/com.poxo.tittlifashionapplication.ui.registration.RegistrationActivity]#447(BLAST Consumer)447](id:21f0000001f1,api:4,p:1470,c:8688) queueBuffer: BufferQueue has been abandoned
+12-06 12:01:27.622  8688  8700 E BufferQueueProducer: [SurfaceView[com.poxo.tittlifashionapplication/com.poxo.tittlifashionapplication.ui.registration.RegistrationActivity]#447(BLAST Consumer)447](id:21f0000001f1,api:4,p:1470,c:8688) cancelBuffer: BufferQueue has been abandoned
+12-06 12:01:27.624  8688  8700 E BufferQueueProducer: [SurfaceView[com.poxo.tittlifashionapplication/com.poxo.tittlifashionapplication.ui.registration.RegistrationActivity]#447(BLAST Consumer)447](id:21f0000001f1,api:4,p:1470,c:8688) cancelBuffer: BufferQueue has been abandoned
+12-06 12:01:27.624  8688  8700 E BufferQueueProducer: [SurfaceView[com.poxo.tittlifashionapplication/com.poxo.tittlifashionapplication.ui.registration.RegistrationActivity]#447(BLAST Consumer)447](id:21f0000001f1,api:4,p:1470,c:8688) cancelBuffer: BufferQueue has been abandoned
+12-06 12:01:27.626  8688  8700 E BufferQueueProducer: [SurfaceView[com.poxo.tittlifashionapplication/com.poxo.tittlifashionapplication.ui.registration.RegistrationActivity]#447(BLAST Consumer)447](id:21f0000001f1,api:4,p:1470,c:8688) cancelBuffer: BufferQueue has been abandoned
+2026-12-06 12:01:28.991  I  ProductSync: unmapped for location 2 needed 6 page(s): 1133 row(s), server reported 1133
+12-06 12:01:31.650  8688  8696 W System  : A resource failed to call CursorWindow.close. 
+12-06 12:01:31.650  8688  8696 W System  : A resource failed to call AbstractCursor.close. 
+12-06 12:01:31.652  8688  8696 W System  : A resource failed to call CursorWindow.close. 
+12-06 12:01:31.652  8688  8696 W System  : A resource failed to call AbstractCursor.close. 
+12-06 12:01:31.653  8688  8696 W System  : A resource failed to call close. 
+2026-12-06 12:01:32.878  I  UhfSession: UHF reader powered down: no screen is using the reader
+12-06 12:01:56.669  8688  8688 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@88f4db0
+2026-12-06 12:01:58.445  I  Net: Blank Audit: mapped-product sync started
+2026-12-06 12:01:58.445  I  Net: Blank Audit: local products still fresh, no sync needed
+2026-12-06 12:01:58.445  I  Net: Blank Audit: opened, powering the UHF module up
+12-06 12:02:00.394  8688  8688 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@a4d0232
+2026-12-06 12:02:00.952  W  UhfSession: Could not power up the UHF reader
+12-06 12:02:14.956  8688  8688 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@aad763
+2026-12-06 12:02:22.072  I  UhfSession: UHF reader powered up
+12-06 12:02:34.754  8688  8688 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@87d7560
+2026-12-06 12:02:35.634  I  Net: Blank Audit: closed, releasing the UHF module
+12-06 12:02:35.640  8688  8688 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@7a9ead6
+2026-12-06 12:02:40.488  I  UhfSession: UHF reader powered down: no screen is using the reader
