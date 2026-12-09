@@ -1,0 +1,288 @@
+# pushed 2026-12-09 12:12:18.809 (scheduled)
+# app=2.3 (build 14) device=Newland NLS-MT93 display=MT93-GL_V8.10.002_115006 android=15 (sdk 35) server=http://164.52.223.163:4636 location=TITLI BHILWARA
+# bytes 106366..152102
+
+12-09 11:55:26.472  9671 12646 E BLASTBufferQueue: [SurfaceView[com.poxo.tittlifashionapplication/com.poxo.tittlifashionapplication.ui.registration.RegistrationActivity]#67](f:1,a:4) acquireNextBufferLocked: Can't acquire next buffer. Already acquired max frames 4 max:2 + 2
+12-09 11:55:26.506  9671  9685 E BLASTBufferQueue: [SurfaceView[com.poxo.tittlifashionapplication/com.poxo.tittlifashionapplication.ui.registration.RegistrationActivity]#67](f:2,a:4) acquireNextBufferLocked: Can't acquire next buffer. Already acquired max frames 4 max:2 + 2
+2026-12-09 11:55:27.850  I  UhfSession: UHF reader powered down: app moved to the background
+2026-12-09 11:56:02.028  W  UhfSession: Could not power up the UHF reader
+2026-12-09 11:56:05.790  I  SerialService: 'NTFL-11070-BLOUSE': server holds 1 RFID(s) [1]; taking the lowest free serial 2 (NTFL11070BLOUSE0002)
+2026-12-09 11:56:08.446  I  UhfSession: UHF reader powered up
+2026-12-09 11:56:09.115  I  Registration: Upload accepted for NTFL11070BLOUSE0002: HTTP 200 {"updated":1,"tags":[{"id":11270,"epc":"NTFL11070BLOUSE0002","itemCode":"NTFL-11070-BLOUSE","serialNo":2}]}
+2026-12-09 11:56:09.116  I  Registration: Uploaded 1 tag(s); 0 still pending
+12-09 11:56:18.253  9671  9683 W System  : A resource failed to call AbstractCursor.close. 
+2026-12-09 11:56:51.451  I  SerialService: 'NTFL-55': GET http://164.52.223.163:4636/api/device/products/mapped?search=NTFL-55 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 11:56:51.559  I  SerialService: 'NTFL-55': GET http://164.52.223.163:4636/api/device/products/mapped?search=NTFL-55&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 11:56:51.664  I  SerialService: 'NTFL-55': GET http://164.52.223.163:4636/api/device/products/mapped?search=NTFL-55&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 11:56:51.765  I  SerialService: 'NTFL-55': GET http://164.52.223.163:4636/api/device/products/mapped?search=NTFL-55&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 11:56:51.782  I  SerialService: 'NTFL-55': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-09 11:56:51.783  I  SerialService: 'NTFL-55': server holds 0 RFID(s); taking the lowest free serial 1 (NTFL550001)
+2026-12-09 11:56:55.563  I  SerialService: 'NTFL-55': GET http://164.52.223.163:4636/api/device/products/mapped?search=NTFL-55 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 11:56:55.662  I  SerialService: 'NTFL-55': GET http://164.52.223.163:4636/api/device/products/mapped?search=NTFL-55&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 11:56:55.759  I  SerialService: 'NTFL-55': GET http://164.52.223.163:4636/api/device/products/mapped?search=NTFL-55&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 11:56:55.855  I  SerialService: 'NTFL-55': GET http://164.52.223.163:4636/api/device/products/mapped?search=NTFL-55&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 11:56:55.885  I  SerialService: 'NTFL-55': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-09 11:56:55.885  I  SerialService: 'NTFL-55': server holds 0 RFID(s); taking the lowest free serial 1 (NTFL550001)
+2026-12-09 11:56:56.547  I  Registration: Upload accepted for NTFL550001: HTTP 200 {"updated":1,"tags":[{"id":11271,"epc":"NTFL550001","itemCode":"NTFL-55","serialNo":1}]}
+2026-12-09 11:56:56.549  I  Registration: Uploaded 1 tag(s); 0 still pending
+12-09 11:57:23.679  9671  9683 W System  : A resource failed to call close. 
+12-09 11:57:23.679  9671  9683 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-09 11:57:23.679  9671  9683 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-09 11:57:23.679  9671  9683 W System  : A resource failed to call SQLiteConnection.close. 
+12-09 11:57:23.682  9671  9683 W System  : A resource failed to call AbstractCursor.close. 
+12-09 11:57:23.684  9671  9683 W System  : A resource failed to call AbstractCursor.close. 
+2026-12-09 11:57:32.009  I  SerialService: 'NTFL-55': server holds 1 RFID(s) [1]; taking the lowest free serial 2 (NTFL550002)
+2026-12-09 11:57:32.677  I  Registration: Upload accepted for NTFL550002: HTTP 200 {"updated":1,"tags":[{"id":11272,"epc":"NTFL550002","itemCode":"NTFL-55","serialNo":2}]}
+2026-12-09 11:57:32.680  I  Registration: Uploaded 1 tag(s); 0 still pending
+12-09 11:57:57.022  9671  9683 W System  : A resource failed to call AbstractCursor.close. 
+2026-12-09 11:58:08.505  I  SerialService: 'NTFL-55': server holds 2 RFID(s) [1, 2]; taking the lowest free serial 3 (NTFL550003)
+2026-12-09 11:58:09.158  I  Registration: Upload accepted for NTFL550003: HTTP 200 {"updated":1,"tags":[{"id":11274,"epc":"NTFL550003","itemCode":"NTFL-55","serialNo":3}]}
+2026-12-09 11:58:09.161  I  Registration: Uploaded 1 tag(s); 0 still pending
+12-09 11:58:16.642  9671  9685 E BufferQueueProducer: [SurfaceView[com.poxo.tittlifashionapplication/com.poxo.tittlifashionapplication.ui.registration.RegistrationActivity]#75(BLAST Consumer)75](id:25c700000053,api:4,p:1471,c:9671) queueBuffer: BufferQueue has been abandoned
+12-09 11:58:16.656  9671  9671 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@a4e244e
+12-09 11:58:16.672  9671  9685 E BufferQueueProducer: [SurfaceView[com.poxo.tittlifashionapplication/com.poxo.tittlifashionapplication.ui.registration.RegistrationActivity]#75(BLAST Consumer)75](id:25c700000053,api:4,p:1471,c:9671) queueBuffer: BufferQueue has been abandoned
+12-09 11:58:16.674  9671  9685 E BufferQueueProducer: [SurfaceView[com.poxo.tittlifashionapplication/com.poxo.tittlifashionapplication.ui.registration.RegistrationActivity]#75(BLAST Consumer)75](id:25c700000053,api:4,p:1471,c:9671) cancelBuffer: BufferQueue has been abandoned
+12-09 11:58:16.674  9671 12641 E BufferQueueProducer: [SurfaceView[com.poxo.tittlifashionapplication/com.poxo.tittlifashionapplication.ui.registration.RegistrationActivity]#75(BLAST Consumer)75](id:25c700000053,api:4,p:1471,c:9671) cancelBuffer: BufferQueue has been abandoned
+12-09 11:58:16.687  9671 12641 E BufferQueueProducer: [SurfaceView[com.poxo.tittlifashionapplication/com.poxo.tittlifashionapplication.ui.registration.RegistrationActivity]#75(BLAST Consumer)75](id:25c700000053,api:4,p:1471,c:9671) cancelBuffer: BufferQueue has been abandoned
+12-09 11:58:16.689  9671 12641 E BufferQueueProducer: [SurfaceView[com.poxo.tittlifashionapplication/com.poxo.tittlifashionapplication.ui.registration.RegistrationActivity]#75(BLAST Consumer)75](id:25c700000053,api:4,p:1471,c:9671) cancelBuffer: BufferQueue has been abandoned
+12-09 11:58:16.690  9671 12641 E BufferQueueProducer: [SurfaceView[com.poxo.tittlifashionapplication/com.poxo.tittlifashionapplication.ui.registration.RegistrationActivity]#75(BLAST Consumer)75](id:25c700000053,api:4,p:1471,c:9671) cancelBuffer: BufferQueue has been abandoned
+2026-12-09 11:58:18.771  I  ProductSync: unmapped for location 2 needed 6 page(s): 1200 row(s), server reported 1200
+12-09 11:58:20.044  9671  9683 W System  : A resource failed to call CursorWindow.close. 
+12-09 11:58:20.044  9671  9683 W System  : A resource failed to call AbstractCursor.close. 
+2026-12-09 11:58:22.035  I  UhfSession: UHF reader powered down: no screen is using the reader
+2026-12-09 11:58:31.837  I  ProductSync: unmapped for location 2 needed 6 page(s): 1199 row(s), server reported 1199
+12-09 11:58:38.092  9671  9671 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@be54415
+2026-12-09 11:58:38.757  I  Net: Blank Audit: mapped-product sync started
+2026-12-09 11:58:38.758  I  Net: Blank Audit: local products still fresh, no sync needed
+2026-12-09 11:58:38.758  I  Net: Blank Audit: opened, powering the UHF module up
+12-09 11:58:39.749  9671  9671 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@3044587
+2026-12-09 11:58:41.267  W  UhfSession: Could not power up the UHF reader
+12-09 11:58:49.842  9671  9671 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@be2d514
+2026-12-09 11:58:56.205  I  UhfSession: UHF reader powered up
+12-09 11:59:38.489  9671  9671 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@90fd35c
+12-09 11:59:38.511  9671  9671 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+12-09 11:59:59.457  9671  9671 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@f4370e4
+2026-12-09 12:00:00.141  I  Net: Blank Audit: closed, releasing the UHF module
+12-09 12:00:00.146  9671  9671 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@bbd241b
+2026-12-09 12:00:04.723  I  UhfSession: UHF reader powered down: no screen is using the reader
+2026-12-09 12:01:10.212  W  UhfSession: Could not power up the UHF reader
+12-09 12:01:17.154  9671  9683 W System  : A resource failed to call close. 
+2026-12-09 12:01:17.154  I  UhfSession: UHF reader powered up
+12-09 12:01:17.154  9671  9683 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-09 12:01:17.154  9671  9683 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-09 12:01:17.154  9671  9683 W System  : A resource failed to call SQLiteConnection.close. 
+12-09 12:01:17.159  9671  9683 W System  : A resource failed to call close. 
+12-09 12:01:17.159  9671  9683 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-09 12:01:17.159  9671  9683 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-09 12:01:17.159  9671  9683 W System  : A resource failed to call SQLiteConnection.close. 
+12-09 12:01:17.159  9671  9683 W System  : A resource failed to call close. 
+12-09 12:01:17.159  9671  9683 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-09 12:01:17.159  9671  9683 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-09 12:01:17.159  9671  9683 W System  : A resource failed to call SQLiteConnection.close. 
+12-09 12:01:17.161  9671  9683 W System  : A resource failed to call close. 
+12-09 12:01:17.161  9671  9683 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-09 12:01:17.161  9671  9683 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-09 12:01:17.161  9671  9683 W System  : A resource failed to call SQLiteConnection.close. 
+12-09 12:01:17.162  9671  9683 W System  : A resource failed to call close. 
+12-09 12:01:17.162  9671  9683 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-09 12:01:17.162  9671  9683 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-09 12:01:17.162  9671  9683 W System  : A resource failed to call SQLiteConnection.close. 
+12-09 12:01:17.166  9671  9683 W System  : A resource failed to call close. 
+12-09 12:01:17.166  9671  9683 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-09 12:01:17.166  9671  9683 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-09 12:01:17.166  9671  9683 W System  : A resource failed to call SQLiteConnection.close. 
+12-09 12:01:31.172  9671  9671 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@c557671
+12-09 12:01:31.181  9671  9671 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+12-09 12:01:36.585  9671  9671 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@9224ee8
+12-09 12:01:36.597  9671  9671 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+2026-12-09 12:01:40.222  I  SerialService: 'NTFL-405': GET http://164.52.223.163:4636/api/device/products/mapped?search=NTFL-405 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 12:01:40.373  I  SerialService: 'NTFL-405': GET http://164.52.223.163:4636/api/device/products/mapped?search=NTFL-405&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 12:01:40.469  I  SerialService: 'NTFL-405': GET http://164.52.223.163:4636/api/device/products/mapped?search=NTFL-405&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 12:01:40.567  I  SerialService: 'NTFL-405': GET http://164.52.223.163:4636/api/device/products/mapped?search=NTFL-405&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 12:01:40.588  I  SerialService: 'NTFL-405': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-09 12:01:40.589  I  SerialService: 'NTFL-405': server holds 0 RFID(s); taking the lowest free serial 1 (NTFL4050001)
+2026-12-09 12:01:47.886  I  SerialService: 'NTFL-405': GET http://164.52.223.163:4636/api/device/products/mapped?search=NTFL-405 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 12:01:47.983  I  SerialService: 'NTFL-405': GET http://164.52.223.163:4636/api/device/products/mapped?search=NTFL-405&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 12:01:48.081  I  SerialService: 'NTFL-405': GET http://164.52.223.163:4636/api/device/products/mapped?search=NTFL-405&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 12:01:48.183  I  SerialService: 'NTFL-405': GET http://164.52.223.163:4636/api/device/products/mapped?search=NTFL-405&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 12:01:48.208  I  SerialService: 'NTFL-405': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-09 12:01:48.209  I  SerialService: 'NTFL-405': server holds 0 RFID(s); taking the lowest free serial 1 (NTFL4050001)
+2026-12-09 12:01:48.869  I  Registration: Upload accepted for NTFL4050001: HTTP 200 {"updated":1,"tags":[{"id":11285,"epc":"NTFL4050001","itemCode":"NTFL-405","serialNo":1}]}
+2026-12-09 12:01:48.873  I  Registration: Uploaded 1 tag(s); 0 still pending
+2026-12-09 12:02:04.842  I  SerialService: 'NTFL-405': server holds 1 RFID(s) [1]; taking the lowest free serial 2 (NTFL4050002)
+2026-12-09 12:02:05.490  I  Registration: Upload accepted for NTFL4050002: HTTP 200 {"updated":1,"tags":[{"id":11286,"epc":"NTFL4050002","itemCode":"NTFL-405","serialNo":2}]}
+2026-12-09 12:02:05.491  I  Registration: Uploaded 1 tag(s); 0 still pending
+12-09 12:02:12.675  9671  9683 W System  : A resource failed to call close. 
+12-09 12:02:12.675  9671  9683 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-09 12:02:12.675  9671  9683 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-09 12:02:12.675  9671  9683 W System  : A resource failed to call SQLiteConnection.close. 
+12-09 12:02:12.677  9671  9683 W System  : A resource failed to call AbstractCursor.close. 
+12-09 12:02:12.679  9671  9683 W System  : A resource failed to call AbstractCursor.close. 
+12-09 12:02:12.683  9671  9683 W System  : A resource failed to call AbstractCursor.close. 
+2026-12-09 12:02:24.568  I  SerialService: 'NTFL-405': server holds 2 RFID(s) [1, 2]; taking the lowest free serial 3 (NTFL4050003)
+2026-12-09 12:02:25.200  I  Registration: Upload accepted for NTFL4050003: HTTP 200 {"updated":1,"tags":[{"id":11288,"epc":"NTFL4050003","itemCode":"NTFL-405","serialNo":3}]}
+2026-12-09 12:02:25.201  I  Registration: Uploaded 1 tag(s); 0 still pending
+12-09 12:02:45.927  9671  9683 W System  : A resource failed to call AbstractCursor.close. 
+12-09 12:03:00.518  9671  9671 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@88cce3b
+12-09 12:03:00.525  9671  9671 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+12-09 12:03:02.736  9671  9671 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@ae7784
+12-09 12:03:02.746  9671  9671 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+2026-12-09 12:03:06.092  I  SerialService: 'NTFL-11076-BLOUSE': GET http://164.52.223.163:4636/api/device/products/mapped?search=NTFL-11076-BLOUSE -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 12:03:06.192  I  SerialService: 'NTFL-11076-BLOUSE': GET http://164.52.223.163:4636/api/device/products/mapped?search=NTFL-11076-BLOUSE&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 12:03:06.292  I  SerialService: 'NTFL-11076-BLOUSE': GET http://164.52.223.163:4636/api/device/products/mapped?search=NTFL-11076-BLOUSE&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 12:03:06.390  I  SerialService: 'NTFL-11076-BLOUSE': GET http://164.52.223.163:4636/api/device/products/mapped?search=NTFL-11076-BLOUSE&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 12:03:06.416  I  SerialService: 'NTFL-11076-BLOUSE': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-09 12:03:06.417  I  SerialService: 'NTFL-11076-BLOUSE': server holds 0 RFID(s); taking the lowest free serial 1 (NTFL11076BLOUSE0001)
+2026-12-09 12:03:09.724  I  SerialService: 'NTFL-11076-BLOUSE': GET http://164.52.223.163:4636/api/device/products/mapped?search=NTFL-11076-BLOUSE -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 12:03:09.823  I  SerialService: 'NTFL-11076-BLOUSE': GET http://164.52.223.163:4636/api/device/products/mapped?search=NTFL-11076-BLOUSE&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 12:03:09.920  I  SerialService: 'NTFL-11076-BLOUSE': GET http://164.52.223.163:4636/api/device/products/mapped?search=NTFL-11076-BLOUSE&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 12:03:10.026  I  SerialService: 'NTFL-11076-BLOUSE': GET http://164.52.223.163:4636/api/device/products/mapped?search=NTFL-11076-BLOUSE&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 12:03:10.048  I  SerialService: 'NTFL-11076-BLOUSE': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-09 12:03:10.049  I  SerialService: 'NTFL-11076-BLOUSE': server holds 0 RFID(s); taking the lowest free serial 1 (NTFL11076BLOUSE0001)
+2026-12-09 12:03:10.686  I  Registration: Upload accepted for NTFL11076BLOUSE0001: HTTP 200 {"updated":1,"tags":[{"id":11292,"epc":"NTFL11076BLOUSE0001","itemCode":"NTFL-11076-BLOUSE","serialNo":1}]}
+2026-12-09 12:03:10.690  I  Registration: Uploaded 1 tag(s); 0 still pending
+2026-12-09 12:03:35.205  I  SerialService: 'NTFL-11076-BLOUSE': server holds 1 RFID(s) [1]; taking the lowest free serial 2 (NTFL11076BLOUSE0002)
+2026-12-09 12:03:35.852  I  Registration: Upload accepted for NTFL11076BLOUSE0002: HTTP 200 {"updated":1,"tags":[{"id":11294,"epc":"NTFL11076BLOUSE0002","itemCode":"NTFL-11076-BLOUSE","serialNo":2}]}
+2026-12-09 12:03:35.853  I  Registration: Uploaded 1 tag(s); 0 still pending
+12-09 12:03:38.162  9671  9683 W System  : A resource failed to call close. 
+12-09 12:03:38.162  9671  9683 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-09 12:03:38.162  9671  9683 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-09 12:03:38.162  9671  9683 W System  : A resource failed to call SQLiteConnection.close. 
+12-09 12:03:38.165  9671  9683 W System  : A resource failed to call AbstractCursor.close. 
+12-09 12:03:38.166  9671  9683 W System  : A resource failed to call AbstractCursor.close. 
+12-09 12:03:38.181  9671  9683 W System  : A resource failed to call AbstractCursor.close. 
+12-09 12:04:55.592  9671  9671 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@364f2e7
+12-09 12:04:55.598  9671  9671 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+12-09 12:05:01.778  9671  9671 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@569a8d3
+12-09 12:05:01.789  9671  9671 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+2026-12-09 12:05:05.047  I  SerialService: 'NTFL-396': GET http://164.52.223.163:4636/api/device/products/mapped?search=NTFL-396 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 12:05:05.142  I  SerialService: 'NTFL-396': GET http://164.52.223.163:4636/api/device/products/mapped?search=NTFL-396&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 12:05:05.243  I  SerialService: 'NTFL-396': GET http://164.52.223.163:4636/api/device/products/mapped?search=NTFL-396&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 12:05:05.343  I  SerialService: 'NTFL-396': GET http://164.52.223.163:4636/api/device/products/mapped?search=NTFL-396&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 12:05:05.370  I  SerialService: 'NTFL-396': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-09 12:05:05.371  I  SerialService: 'NTFL-396': server holds 0 RFID(s); taking the lowest free serial 1 (NTFL3960001)
+2026-12-09 12:05:14.989  I  SerialService: 'NTFL-396': GET http://164.52.223.163:4636/api/device/products/mapped?search=NTFL-396 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 12:05:15.085  I  SerialService: 'NTFL-396': GET http://164.52.223.163:4636/api/device/products/mapped?search=NTFL-396&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 12:05:15.182  I  SerialService: 'NTFL-396': GET http://164.52.223.163:4636/api/device/products/mapped?search=NTFL-396&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 12:05:15.290  I  SerialService: 'NTFL-396': GET http://164.52.223.163:4636/api/device/products/mapped?search=NTFL-396&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 12:05:15.308  I  SerialService: 'NTFL-396': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-09 12:05:15.309  I  SerialService: 'NTFL-396': server holds 0 RFID(s); taking the lowest free serial 1 (NTFL3960001)
+2026-12-09 12:05:15.964  I  Registration: Upload accepted for NTFL3960001: HTTP 200 {"updated":1,"tags":[{"id":11295,"epc":"NTFL3960001","itemCode":"NTFL-396","serialNo":1}]}
+2026-12-09 12:05:15.965  I  Registration: Uploaded 1 tag(s); 0 still pending
+2026-12-09 12:05:36.319  I  SerialService: 'NTFL-396': server holds 1 RFID(s) [1]; taking the lowest free serial 2 (NTFL3960002)
+2026-12-09 12:05:36.960  I  Registration: Upload accepted for NTFL3960002: HTTP 200 {"updated":1,"tags":[{"id":11297,"epc":"NTFL3960002","itemCode":"NTFL-396","serialNo":2}]}
+2026-12-09 12:05:36.964  I  Registration: Uploaded 1 tag(s); 0 still pending
+12-09 12:05:37.101  9671  9683 W System  : A resource failed to call close. 
+12-09 12:05:37.101  9671  9683 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-09 12:05:37.101  9671  9683 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-09 12:05:37.101  9671  9683 W System  : A resource failed to call SQLiteConnection.close. 
+12-09 12:05:37.106  9671  9683 W System  : A resource failed to call AbstractCursor.close. 
+12-09 12:05:37.109  9671  9683 W System  : A resource failed to call AbstractCursor.close. 
+12-09 12:05:37.114  9671  9683 W System  : A resource failed to call AbstractCursor.close. 
+2026-12-09 12:06:25.849  I  SerialService: 'NTFL-396': server holds 2 RFID(s) [1, 2]; taking the lowest free serial 3 (NTFL3960003)
+2026-12-09 12:06:26.773  I  Registration: Upload accepted for NTFL3960003: HTTP 200 {"updated":1,"tags":[{"id":11301,"epc":"NTFL3960003","itemCode":"NTFL-396","serialNo":3}]}
+2026-12-09 12:06:26.776  I  Registration: Uploaded 1 tag(s); 0 still pending
+12-09 12:06:42.003  9671  9687 E BufferQueueProducer: [SurfaceView[com.poxo.tittlifashionapplication/com.poxo.tittlifashionapplication.ui.registration.RegistrationActivity]#86(BLAST Consumer)86](id:25c700000060,api:4,p:1471,c:9671) queueBuffer: BufferQueue has been abandoned
+12-09 12:06:42.003  9671  9671 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@3c268bb
+12-09 12:06:42.018  9671  9687 E BufferQueueProducer: [SurfaceView[com.poxo.tittlifashionapplication/com.poxo.tittlifashionapplication.ui.registration.RegistrationActivity]#86(BLAST Consumer)86](id:25c700000060,api:4,p:1471,c:9671) queueBuffer: BufferQueue has been abandoned
+12-09 12:06:42.032  9671  9687 E BufferQueueProducer: [SurfaceView[com.poxo.tittlifashionapplication/com.poxo.tittlifashionapplication.ui.registration.RegistrationActivity]#86(BLAST Consumer)86](id:25c700000060,api:4,p:1471,c:9671) cancelBuffer: BufferQueue has been abandoned
+12-09 12:06:42.033  9671 12644 E BufferQueueProducer: [SurfaceView[com.poxo.tittlifashionapplication/com.poxo.tittlifashionapplication.ui.registration.RegistrationActivity]#86(BLAST Consumer)86](id:25c700000060,api:4,p:1471,c:9671) cancelBuffer: BufferQueue has been abandoned
+12-09 12:06:42.034  9671 12644 E BufferQueueProducer: [SurfaceView[com.poxo.tittlifashionapplication/com.poxo.tittlifashionapplication.ui.registration.RegistrationActivity]#86(BLAST Consumer)86](id:25c700000060,api:4,p:1471,c:9671) cancelBuffer: BufferQueue has been abandoned
+12-09 12:06:42.035  9671 12644 E BufferQueueProducer: [SurfaceView[com.poxo.tittlifashionapplication/com.poxo.tittlifashionapplication.ui.registration.RegistrationActivity]#86(BLAST Consumer)86](id:25c700000060,api:4,p:1471,c:9671) cancelBuffer: BufferQueue has been abandoned
+2026-12-09 12:06:47.051  I  UhfSession: UHF reader powered down: no screen is using the reader
+2026-12-09 12:06:47.965  I  ProductSync: unmapped for location 2 needed 6 page(s): 1172 row(s), server reported 1172
+12-09 12:06:48.974  9671  9683 W System  : A resource failed to call CursorWindow.close. 
+12-09 12:06:48.974  9671  9683 W System  : A resource failed to call AbstractCursor.close. 
+12-09 12:07:00.471  9671  9671 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@453dbfd
+2026-12-09 12:07:03.765  W  UhfSession: Could not power up the UHF reader
+2026-12-09 12:07:20.873  I  UhfSession: UHF reader powered up
+12-09 12:07:34.853  9671  9683 W System  : A resource failed to call close. 
+12-09 12:07:34.854  9671  9683 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-09 12:07:34.854  9671  9683 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-09 12:07:34.854  9671  9683 W System  : A resource failed to call SQLiteConnection.close. 
+12-09 12:07:34.857  9671  9683 W System  : A resource failed to call close. 
+12-09 12:07:34.857  9671  9683 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-09 12:07:34.857  9671  9683 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-09 12:07:34.857  9671  9683 W System  : A resource failed to call SQLiteConnection.close. 
+12-09 12:07:34.857  9671  9683 W System  : A resource failed to call close. 
+12-09 12:07:34.857  9671  9683 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-09 12:07:34.857  9671  9683 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-09 12:07:34.857  9671  9683 W System  : A resource failed to call SQLiteConnection.close. 
+12-09 12:07:45.537  9671  9671 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@9985a26
+12-09 12:07:58.846  9671  9671 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@d7fa76b
+12-09 12:07:58.855  9671  9671 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+2026-12-09 12:08:01.782  I  SerialService: 'NTFL-11079-BLOUSE': GET http://164.52.223.163:4636/api/device/products/mapped?search=NTFL-11079-BLOUSE -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 12:08:01.883  I  SerialService: 'NTFL-11079-BLOUSE': GET http://164.52.223.163:4636/api/device/products/mapped?search=NTFL-11079-BLOUSE&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 12:08:01.979  I  SerialService: 'NTFL-11079-BLOUSE': GET http://164.52.223.163:4636/api/device/products/mapped?search=NTFL-11079-BLOUSE&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 12:08:02.076  I  SerialService: 'NTFL-11079-BLOUSE': GET http://164.52.223.163:4636/api/device/products/mapped?search=NTFL-11079-BLOUSE&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 12:08:02.096  I  SerialService: 'NTFL-11079-BLOUSE': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-09 12:08:02.097  I  SerialService: 'NTFL-11079-BLOUSE': server holds 0 RFID(s); taking the lowest free serial 1 (NTFL11079BLOUSE0001)
+2026-12-09 12:08:08.750  I  SerialService: 'NTFL-11079-BLOUSE': GET http://164.52.223.163:4636/api/device/products/mapped?search=NTFL-11079-BLOUSE -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 12:08:08.851  I  SerialService: 'NTFL-11079-BLOUSE': GET http://164.52.223.163:4636/api/device/products/mapped?search=NTFL-11079-BLOUSE&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 12:08:08.946  I  SerialService: 'NTFL-11079-BLOUSE': GET http://164.52.223.163:4636/api/device/products/mapped?search=NTFL-11079-BLOUSE&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 12:08:09.048  I  SerialService: 'NTFL-11079-BLOUSE': GET http://164.52.223.163:4636/api/device/products/mapped?search=NTFL-11079-BLOUSE&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 12:08:09.074  I  SerialService: 'NTFL-11079-BLOUSE': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-09 12:08:09.075  I  SerialService: 'NTFL-11079-BLOUSE': server holds 0 RFID(s); taking the lowest free serial 1 (NTFL11079BLOUSE0001)
+2026-12-09 12:08:09.715  I  Registration: Upload accepted for NTFL11079BLOUSE0001: HTTP 200 {"updated":1,"tags":[{"id":11307,"epc":"NTFL11079BLOUSE0001","itemCode":"NTFL-11079-BLOUSE","serialNo":1}]}
+2026-12-09 12:08:09.716  I  Registration: Uploaded 1 tag(s); 0 still pending
+12-09 12:08:33.769  9671  9683 W System  : A resource failed to call close. 
+12-09 12:08:33.769  9671  9683 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-09 12:08:33.769  9671  9683 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-09 12:08:33.769  9671  9683 W System  : A resource failed to call SQLiteConnection.close. 
+12-09 12:08:33.771  9671  9683 W System  : A resource failed to call AbstractCursor.close. 
+12-09 12:08:33.773  9671  9683 W System  : A resource failed to call AbstractCursor.close. 
+2026-12-09 12:08:45.062  I  SerialService: 'NTFL-56': GET http://164.52.223.163:4636/api/device/products/mapped?search=NTFL-56 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 12:08:45.157  I  SerialService: 'NTFL-56': GET http://164.52.223.163:4636/api/device/products/mapped?search=NTFL-56&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 12:08:45.255  I  SerialService: 'NTFL-56': GET http://164.52.223.163:4636/api/device/products/mapped?search=NTFL-56&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 12:08:45.355  I  SerialService: 'NTFL-56': GET http://164.52.223.163:4636/api/device/products/mapped?search=NTFL-56&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 12:08:45.374  I  SerialService: 'NTFL-56': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-09 12:08:45.375  I  SerialService: 'NTFL-56': server holds 0 RFID(s); taking the lowest free serial 1 (NTFL560001)
+2026-12-09 12:08:52.383  I  SerialService: 'NTFL-56': GET http://164.52.223.163:4636/api/device/products/mapped?search=NTFL-56 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 12:08:52.773  I  SerialService: 'NTFL-56': GET http://164.52.223.163:4636/api/device/products/mapped?search=NTFL-56&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 12:08:52.879  I  SerialService: 'NTFL-56': GET http://164.52.223.163:4636/api/device/products/mapped?search=NTFL-56&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 12:08:53.006  I  SerialService: 'NTFL-56': GET http://164.52.223.163:4636/api/device/products/mapped?search=NTFL-56&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 12:08:53.030  I  SerialService: 'NTFL-56': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-09 12:08:53.030  I  SerialService: 'NTFL-56': server holds 0 RFID(s); taking the lowest free serial 1 (NTFL560001)
+2026-12-09 12:08:53.665  I  Registration: Upload accepted for NTFL560001: HTTP 200 {"updated":1,"tags":[{"id":11311,"epc":"NTFL560001","itemCode":"NTFL-56","serialNo":1}]}
+2026-12-09 12:08:53.667  I  Registration: Uploaded 1 tag(s); 0 still pending
+12-09 12:09:06.982  9671  9683 W System  : A resource failed to call AbstractCursor.close. 
+12-09 12:09:06.986  9671  9683 W System  : A resource failed to call AbstractCursor.close. 
+2026-12-09 12:10:00.208  I  SerialService: 'NTFL-56': server holds 1 RFID(s) [1]; taking the lowest free serial 2 (NTFL560002)
+2026-12-09 12:10:00.855  I  Registration: Upload accepted for NTFL560002: HTTP 200 {"updated":1,"tags":[{"id":11312,"epc":"NTFL560002","itemCode":"NTFL-56","serialNo":2}]}
+2026-12-09 12:10:00.858  I  Registration: Uploaded 1 tag(s); 0 still pending
+12-09 12:10:13.789  9671  9683 W System  : A resource failed to call AbstractCursor.close. 
+2026-12-09 12:10:22.864  I  SerialService: 'NTFL-56': server holds 2 RFID(s) [1, 2]; taking the lowest free serial 3 (NTFL560003)
+2026-12-09 12:10:23.501  I  Registration: Upload accepted for NTFL560003: HTTP 200 {"updated":1,"tags":[{"id":11313,"epc":"NTFL560003","itemCode":"NTFL-56","serialNo":3}]}
+2026-12-09 12:10:23.504  I  Registration: Uploaded 1 tag(s); 0 still pending
+12-09 12:10:47.074  9671  9683 W System  : A resource failed to call AbstractCursor.close. 
+12-09 12:11:06.093  9671  9671 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@32a3db2
+12-09 12:11:06.101  9671  9671 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+12-09 12:11:11.074  9671  9671 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@f31993a
+12-09 12:11:11.079  9671  9671 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+2026-12-09 12:11:14.027  I  SerialService: 'NTFL-402': GET http://164.52.223.163:4636/api/device/products/mapped?search=NTFL-402 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 12:11:14.128  I  SerialService: 'NTFL-402': GET http://164.52.223.163:4636/api/device/products/mapped?search=NTFL-402&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 12:11:14.226  I  SerialService: 'NTFL-402': GET http://164.52.223.163:4636/api/device/products/mapped?search=NTFL-402&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 12:11:14.331  I  SerialService: 'NTFL-402': GET http://164.52.223.163:4636/api/device/products/mapped?search=NTFL-402&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 12:11:14.353  I  SerialService: 'NTFL-402': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-09 12:11:14.354  I  SerialService: 'NTFL-402': server holds 0 RFID(s); taking the lowest free serial 1 (NTFL4020001)
+2026-12-09 12:11:21.804  I  SerialService: 'NTFL-402': GET http://164.52.223.163:4636/api/device/products/mapped?search=NTFL-402 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 12:11:21.905  I  SerialService: 'NTFL-402': GET http://164.52.223.163:4636/api/device/products/mapped?search=NTFL-402&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 12:11:22.005  I  SerialService: 'NTFL-402': GET http://164.52.223.163:4636/api/device/products/mapped?search=NTFL-402&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 12:11:22.106  I  SerialService: 'NTFL-402': GET http://164.52.223.163:4636/api/device/products/mapped?search=NTFL-402&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 12:11:22.134  I  SerialService: 'NTFL-402': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-09 12:11:22.135  I  SerialService: 'NTFL-402': server holds 0 RFID(s); taking the lowest free serial 1 (NTFL4020001)
+2026-12-09 12:11:22.765  I  Registration: Upload accepted for NTFL4020001: HTTP 200 {"updated":1,"tags":[{"id":11317,"epc":"NTFL4020001","itemCode":"NTFL-402","serialNo":1}]}
+2026-12-09 12:11:22.766  I  Registration: Uploaded 1 tag(s); 0 still pending
+2026-12-09 12:11:41.961  I  SerialService: 'NTFL-402': server holds 1 RFID(s) [1]; taking the lowest free serial 2 (NTFL4020002)
+2026-12-09 12:11:42.591  I  Registration: Upload accepted for NTFL4020002: HTTP 200 {"updated":1,"tags":[{"id":11318,"epc":"NTFL4020002","itemCode":"NTFL-402","serialNo":2}]}
+2026-12-09 12:11:42.592  I  Registration: Uploaded 1 tag(s); 0 still pending
+12-09 12:11:46.165  9671  9683 W System  : A resource failed to call close. 
+12-09 12:11:46.165  9671  9683 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-09 12:11:46.165  9671  9683 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-09 12:11:46.165  9671  9683 W System  : A resource failed to call SQLiteConnection.close. 
+12-09 12:11:46.167  9671  9683 W System  : A resource failed to call AbstractCursor.close. 
+12-09 12:11:46.168  9671  9683 W System  : A resource failed to call AbstractCursor.close. 
+12-09 12:11:46.174  9671  9683 W System  : A resource failed to call AbstractCursor.close. 
+2026-12-09 12:12:01.994  I  SerialService: 'NTFL-402': server holds 2 RFID(s) [1, 2]; taking the lowest free serial 3 (NTFL4020003)
+2026-12-09 12:12:02.649  I  Registration: Upload accepted for NTFL4020003: HTTP 200 {"updated":1,"tags":[{"id":11320,"epc":"NTFL4020003","itemCode":"NTFL-402","serialNo":3}]}
+2026-12-09 12:12:02.652  I  Registration: Uploaded 1 tag(s); 0 still pending
