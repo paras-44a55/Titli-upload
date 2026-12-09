@@ -1,0 +1,615 @@
+# pushed 2026-12-09 20:30:59.457 (backgrounded)
+# app=2.3 (build 14) device=Newland NLS-MT93 display=MT93-GL_V2.10.010_113007 android=13 (sdk 33) server=http://164.52.223.163:4636 location=TITLI FASHIONS SURAT
+# bytes 26694..90758
+
+2026-12-09 20:19:10.825  I  SerialService: 'GEON-588': server holds 2 RFID(s) [1, 2]; taking the lowest free serial 3 (GEON5880003)
+2026-12-09 20:19:11.529  I  Registration: Upload accepted for GEON5880003: HTTP 200 {"updated":1,"tags":[{"id":11630,"epc":"GEON5880003","itemCode":"GEON-588","serialNo":3}]}
+2026-12-09 20:19:11.617  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-09 20:19:11.826  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-09 20:19:11.829  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-09 20:19:28.202 13290 13302 W System  : A resource failed to call CursorWindow.close. 
+12-09 20:19:28.202 13290 13302 W System  : A resource failed to call AbstractCursor.close. 
+2026-12-09 20:19:59.797  I  SerialService: 'GEON-588': server holds 3 RFID(s) [1, 2, 3]; taking the lowest free serial 4 (GEON5880004)
+2026-12-09 20:20:00.424  I  Registration: Upload accepted for GEON5880004: HTTP 200 {"updated":1,"tags":[{"id":11631,"epc":"GEON5880004","itemCode":"GEON-588","serialNo":4}]}
+2026-12-09 20:20:00.512  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-09 20:20:00.602  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-09 20:20:00.604  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-09 20:20:14.213 13290 13302 W System  : A resource failed to call CursorWindow.close. 
+12-09 20:20:14.213 13290 13302 W System  : A resource failed to call AbstractCursor.close. 
+2026-12-09 20:20:30.352  I  SerialService: 'GEON-352': GET http://164.52.223.163:4636/api/device/products/mapped?search=GEON-352 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 20:20:30.527  I  SerialService: 'GEON-352': GET http://164.52.223.163:4636/api/device/products/mapped?search=GEON-352&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 20:20:30.695  I  SerialService: 'GEON-352': GET http://164.52.223.163:4636/api/device/products/mapped?search=GEON-352&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 20:20:30.852  I  SerialService: 'GEON-352': GET http://164.52.223.163:4636/api/device/products/mapped?search=GEON-352&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 20:20:30.873  I  SerialService: 'GEON-352': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-09 20:20:30.875  I  SerialService: 'GEON-352': server holds 0 RFID(s); taking the lowest free serial 1 (GEON3520001)
+12-09 20:21:03.669 13290 13302 W System  : A resource failed to call CursorWindow.close. 
+12-09 20:21:03.669 13290 13302 W System  : A resource failed to call AbstractCursor.close. 
+12-09 20:21:03.669 13290 13302 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-09 20:21:03.669 13290 13302 W System  : A resource failed to call SQLiteConnection.close. 
+12-09 20:21:03.670 13290 13302 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-09 20:21:03.670 13290 13302 W System  : A resource failed to call close. 
+2026-12-09 20:21:09.364  I  SerialService: 'GEON-352': GET http://164.52.223.163:4636/api/device/products/mapped?search=GEON-352 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 20:21:09.538  I  SerialService: 'GEON-352': GET http://164.52.223.163:4636/api/device/products/mapped?search=GEON-352&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 20:21:09.747  I  SerialService: 'GEON-352': GET http://164.52.223.163:4636/api/device/products/mapped?search=GEON-352&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 20:21:09.919  I  SerialService: 'GEON-352': GET http://164.52.223.163:4636/api/device/products/mapped?search=GEON-352&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 20:21:09.953  I  SerialService: 'GEON-352': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-09 20:21:09.954  I  SerialService: 'GEON-352': server holds 0 RFID(s); taking the lowest free serial 1 (GEON3520001)
+2026-12-09 20:21:10.580  I  Registration: Upload accepted for GEON3520001: HTTP 200 {"updated":1,"tags":[{"id":11632,"epc":"GEON3520001","itemCode":"GEON-352","serialNo":1}]}
+2026-12-09 20:21:10.679  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-09 20:21:10.766  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-09 20:21:10.768  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-09 20:21:19.964 13290 13302 W System  : A resource failed to call CursorWindow.close. 
+12-09 20:21:19.964 13290 13302 W System  : A resource failed to call AbstractCursor.close. 
+2026-12-09 20:21:33.570  I  SerialService: 'GEON-352': server holds 1 RFID(s) [1]; taking the lowest free serial 2 (GEON3520002)
+2026-12-09 20:21:34.130  I  Registration: Upload accepted for GEON3520002: HTTP 200 {"updated":1,"tags":[{"id":11633,"epc":"GEON3520002","itemCode":"GEON-352","serialNo":2}]}
+2026-12-09 20:21:34.210  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-09 20:21:34.384  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-09 20:21:34.387  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-09 20:21:35.489 13290 13302 W System  : A resource failed to call CursorWindow.close. 
+12-09 20:21:35.489 13290 13302 W System  : A resource failed to call AbstractCursor.close. 
+2026-12-09 20:21:46.808  I  SerialService: 'GEON-352': server holds 2 RFID(s) [1, 2]; taking the lowest free serial 3 (GEON3520003)
+2026-12-09 20:21:47.690  I  Registration: Upload accepted for GEON3520003: HTTP 200 {"updated":1,"tags":[{"id":11634,"epc":"GEON3520003","itemCode":"GEON-352","serialNo":3}]}
+2026-12-09 20:21:47.816  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-09 20:21:47.909  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-09 20:21:47.912  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-09 20:21:53.272 13290 13302 W System  : A resource failed to call CursorWindow.close. 
+12-09 20:21:53.272 13290 13302 W System  : A resource failed to call AbstractCursor.close. 
+2026-12-09 20:22:12.496  W  Net: wifi DISCONNECTED — link had been up for 9458s
+2026-12-09 20:22:19.916  I  Net: wifi connected
+2026-12-09 20:22:19.916  W  Net: wifi is up but has NO internet (rssi -65 dBm)
+2026-12-09 20:22:19.944  I  Net: wifi has internet (rssi -65 dBm)
+2026-12-09 20:22:54.526  I  UhfSession: UHF reader powered down: app moved to the background
+12-09 20:22:54.915 13290 13290 E SurfaceSyncer: Failed to find sync for id=0
+12-09 20:22:54.915 13290 13290 E SurfaceSyncer: Failed to find sync for id=1
+2026-12-09 20:22:57.238  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-09 20:22:57.398  W  UhfSession: Could not power up the UHF reader
+2026-12-09 20:22:57.438  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-09 20:23:00.931  I  UhfSession: UHF reader powered up
+2026-12-09 20:23:11.959  I  SerialService: 'GEON-539': GET http://164.52.223.163:4636/api/device/products/mapped?search=GEON-539 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 20:23:12.265  I  SerialService: 'GEON-539': GET http://164.52.223.163:4636/api/device/products/mapped?search=GEON-539&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 20:23:12.426  I  SerialService: 'GEON-539': GET http://164.52.223.163:4636/api/device/products/mapped?search=GEON-539&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 20:23:12.587  I  SerialService: 'GEON-539': GET http://164.52.223.163:4636/api/device/products/mapped?search=GEON-539&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 20:23:12.613  I  SerialService: 'GEON-539': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-09 20:23:12.614  I  SerialService: 'GEON-539': server holds 0 RFID(s); taking the lowest free serial 1 (GEON5390001)
+2026-12-09 20:23:13.860  I  SerialService: 'GEON-539': GET http://164.52.223.163:4636/api/device/products/mapped?search=GEON-539 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 20:23:14.010  I  SerialService: 'GEON-539': GET http://164.52.223.163:4636/api/device/products/mapped?search=GEON-539&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 20:23:14.187  I  SerialService: 'GEON-539': GET http://164.52.223.163:4636/api/device/products/mapped?search=GEON-539&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 20:23:14.381  I  SerialService: 'GEON-539': GET http://164.52.223.163:4636/api/device/products/mapped?search=GEON-539&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 20:23:14.408  I  SerialService: 'GEON-539': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-09 20:23:14.409  I  SerialService: 'GEON-539': server holds 0 RFID(s); taking the lowest free serial 1 (GEON5390001)
+12-09 20:23:15.043 13290 13302 W System  : A resource failed to call CursorWindow.close. 
+12-09 20:23:15.044 13290 13302 W System  : A resource failed to call AbstractCursor.close. 
+12-09 20:23:15.045 13290 13302 W System  : A resource failed to call CursorWindow.close. 
+12-09 20:23:15.046 13290 13302 W System  : A resource failed to call AbstractCursor.close. 
+12-09 20:23:15.047 13290 13302 W System  : A resource failed to call close. 
+2026-12-09 20:23:15.220  I  Registration: Upload accepted for GEON5390001: HTTP 200 {"updated":1,"tags":[{"id":11635,"epc":"GEON5390001","itemCode":"GEON-539","serialNo":1}]}
+2026-12-09 20:23:15.469  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-09 20:23:15.566  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-09 20:23:15.568  I  Registration: Uploaded 1 tag(s); 2 still pending
+2026-12-09 20:23:25.386  I  SerialService: 'GEON-539': server holds 1 RFID(s) [1]; taking the lowest free serial 2 (GEON5390002)
+2026-12-09 20:23:26.094  I  Registration: Upload accepted for GEON5390002: HTTP 200 {"updated":1,"tags":[{"id":11636,"epc":"GEON5390002","itemCode":"GEON-539","serialNo":2}]}
+2026-12-09 20:23:26.195  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-09 20:23:26.312  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-09 20:23:26.315  I  Registration: Uploaded 1 tag(s); 2 still pending
+2026-12-09 20:23:34.342  I  SerialService: 'GEON-539': server holds 2 RFID(s) [1, 2]; taking the lowest free serial 3 (GEON5390003)
+2026-12-09 20:23:34.941  I  Registration: Upload accepted for GEON5390003: HTTP 200 {"updated":1,"tags":[{"id":11637,"epc":"GEON5390003","itemCode":"GEON-539","serialNo":3}]}
+2026-12-09 20:23:35.062  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-09 20:23:35.279  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-09 20:23:35.281  I  Registration: Uploaded 1 tag(s); 2 still pending
+2026-12-09 20:23:44.485  I  SerialService: 'GEON-539': server holds 3 RFID(s) [1, 2, 3]; taking the lowest free serial 4 (GEON5390004)
+2026-12-09 20:23:45.329  I  Registration: Upload accepted for GEON5390004: HTTP 200 {"updated":1,"tags":[{"id":11638,"epc":"GEON5390004","itemCode":"GEON-539","serialNo":4}]}
+2026-12-09 20:23:45.669  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-09 20:23:46.125  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-09 20:23:46.128  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-09 20:23:48.578 13290 13302 W System  : A resource failed to call CursorWindow.close. 
+12-09 20:23:48.578 13290 13302 W System  : A resource failed to call AbstractCursor.close. 
+12-09 20:23:48.586 13290 13302 W System  : A resource failed to call CursorWindow.close. 
+12-09 20:23:48.586 13290 13302 W System  : A resource failed to call AbstractCursor.close. 
+12-09 20:23:48.592 13290 13302 W System  : A resource failed to call CursorWindow.close. 
+12-09 20:23:48.593 13290 13302 W System  : A resource failed to call AbstractCursor.close. 
+12-09 20:23:48.595 13290 13302 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-09 20:23:48.595 13290 13302 W System  : A resource failed to call SQLiteConnection.close. 
+12-09 20:23:48.596 13290 13302 W System  : A resource failed to call SQLiteConnectionPool.close. 
+2026-12-09 20:24:09.208  I  SerialService: 'GEON-637': GET http://164.52.223.163:4636/api/device/products/mapped?search=GEON-637 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 20:24:09.363  I  SerialService: 'GEON-637': GET http://164.52.223.163:4636/api/device/products/mapped?search=GEON-637&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 20:24:09.524  I  SerialService: 'GEON-637': GET http://164.52.223.163:4636/api/device/products/mapped?search=GEON-637&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 20:24:09.673  I  SerialService: 'GEON-637': GET http://164.52.223.163:4636/api/device/products/mapped?search=GEON-637&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 20:24:09.700  I  SerialService: 'GEON-637': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-09 20:24:09.701  I  SerialService: 'GEON-637': server holds 0 RFID(s); taking the lowest free serial 1 (GEON6370001)
+2026-12-09 20:24:11.503  I  SerialService: 'GEON-637': GET http://164.52.223.163:4636/api/device/products/mapped?search=GEON-637 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 20:24:11.669  I  SerialService: 'GEON-637': GET http://164.52.223.163:4636/api/device/products/mapped?search=GEON-637&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 20:24:11.817  I  SerialService: 'GEON-637': GET http://164.52.223.163:4636/api/device/products/mapped?search=GEON-637&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 20:24:12.020  I  SerialService: 'GEON-637': GET http://164.52.223.163:4636/api/device/products/mapped?search=GEON-637&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 20:24:12.054  I  SerialService: 'GEON-637': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-09 20:24:12.055  I  SerialService: 'GEON-637': server holds 0 RFID(s); taking the lowest free serial 1 (GEON6370001)
+12-09 20:24:12.098 13290 13302 W System  : A resource failed to call CursorWindow.close. 
+12-09 20:24:12.098 13290 13302 W System  : A resource failed to call AbstractCursor.close. 
+12-09 20:24:12.098 13290 13302 W System  : A resource failed to call CursorWindow.close. 
+12-09 20:24:12.099 13290 13302 W System  : A resource failed to call AbstractCursor.close. 
+2026-12-09 20:24:12.785  I  Registration: Upload accepted for GEON6370001: HTTP 200 {"updated":1,"tags":[{"id":11639,"epc":"GEON6370001","itemCode":"GEON-637","serialNo":1}]}
+2026-12-09 20:24:12.881  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-09 20:24:12.985  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-09 20:24:12.987  I  Registration: Uploaded 1 tag(s); 2 still pending
+2026-12-09 20:24:17.312  I  SerialService: 'GEON-637': server holds 1 RFID(s) [1]; taking the lowest free serial 2 (GEON6370002)
+2026-12-09 20:24:18.018  I  Registration: Upload accepted for GEON6370002: HTTP 200 {"updated":1,"tags":[{"id":11640,"epc":"GEON6370002","itemCode":"GEON-637","serialNo":2}]}
+2026-12-09 20:24:18.121  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-09 20:24:18.219  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-09 20:24:18.223  I  Registration: Uploaded 1 tag(s); 2 still pending
+2026-12-09 20:24:21.695  I  SerialService: 'GEON-637': server holds 2 RFID(s) [1, 2]; taking the lowest free serial 3 (GEON6370003)
+12-09 20:24:23.254 13290 13302 W System  : A resource failed to call CursorWindow.close. 
+12-09 20:24:23.254 13290 13302 W System  : A resource failed to call AbstractCursor.close. 
+12-09 20:24:23.255 13290 13302 W System  : A resource failed to call CursorWindow.close. 
+12-09 20:24:23.255 13290 13302 W System  : A resource failed to call AbstractCursor.close. 
+2026-12-09 20:24:23.420  I  Registration: Upload accepted for GEON6370003: HTTP 200 {"updated":1,"tags":[{"id":11641,"epc":"GEON6370003","itemCode":"GEON-637","serialNo":3}]}
+2026-12-09 20:24:23.556  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-09 20:24:23.679  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-09 20:24:23.681  I  Registration: Uploaded 1 tag(s); 2 still pending
+2026-12-09 20:24:29.134  I  SerialService: 'GEON-637': server holds 3 RFID(s) [1, 2, 3]; taking the lowest free serial 4 (GEON6370004)
+2026-12-09 20:24:29.791  I  Registration: Upload accepted for GEON6370004: HTTP 200 {"updated":1,"tags":[{"id":11642,"epc":"GEON6370004","itemCode":"GEON-637","serialNo":4}]}
+2026-12-09 20:24:29.895  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-09 20:24:30.060  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-09 20:24:30.063  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-09 20:24:38.960 13290 13302 W System  : A resource failed to call CursorWindow.close. 
+12-09 20:24:38.960 13290 13302 W System  : A resource failed to call AbstractCursor.close. 
+2026-12-09 20:24:44.364  I  SerialService: 'GEON-638': GET http://164.52.223.163:4636/api/device/products/mapped?search=GEON-638 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 20:24:44.521  I  SerialService: 'GEON-638': GET http://164.52.223.163:4636/api/device/products/mapped?search=GEON-638&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 20:24:44.800  I  SerialService: 'GEON-638': GET http://164.52.223.163:4636/api/device/products/mapped?search=GEON-638&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 20:24:44.992  I  SerialService: 'GEON-638': GET http://164.52.223.163:4636/api/device/products/mapped?search=GEON-638&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 20:24:45.021  I  SerialService: 'GEON-638': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-09 20:24:45.023  I  SerialService: 'GEON-638': server holds 0 RFID(s); taking the lowest free serial 1 (GEON6380001)
+2026-12-09 20:24:46.704  I  SerialService: 'GEON-638': GET http://164.52.223.163:4636/api/device/products/mapped?search=GEON-638 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 20:24:47.000  I  SerialService: 'GEON-638': GET http://164.52.223.163:4636/api/device/products/mapped?search=GEON-638&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 20:24:47.290  I  SerialService: 'GEON-638': GET http://164.52.223.163:4636/api/device/products/mapped?search=GEON-638&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 20:24:47.436  I  SerialService: 'GEON-638': GET http://164.52.223.163:4636/api/device/products/mapped?search=GEON-638&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 20:24:47.465  I  SerialService: 'GEON-638': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-09 20:24:47.466  I  SerialService: 'GEON-638': server holds 0 RFID(s); taking the lowest free serial 1 (GEON6380001)
+2026-12-09 20:24:48.018  I  Registration: Upload accepted for GEON6380001: HTTP 200 {"updated":1,"tags":[{"id":11643,"epc":"GEON6380001","itemCode":"GEON-638","serialNo":1}]}
+2026-12-09 20:24:48.133  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-09 20:24:48.228  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-09 20:24:48.231  I  Registration: Uploaded 1 tag(s); 2 still pending
+2026-12-09 20:24:54.303  I  SerialService: 'GEON-638': server holds 1 RFID(s) [1]; taking the lowest free serial 2 (GEON6380002)
+2026-12-09 20:24:54.795  I  Registration: Upload accepted for GEON6380002: HTTP 200 {"updated":1,"tags":[{"id":11644,"epc":"GEON6380002","itemCode":"GEON-638","serialNo":2}]}
+2026-12-09 20:24:54.921  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-09 20:24:55.012  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-09 20:24:55.015  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-09 20:24:55.070 13290 13302 W System  : A resource failed to call CursorWindow.close. 
+12-09 20:24:55.070 13290 13302 W System  : A resource failed to call AbstractCursor.close. 
+12-09 20:24:55.072 13290 13302 W System  : A resource failed to call CursorWindow.close. 
+12-09 20:24:55.072 13290 13302 W System  : A resource failed to call AbstractCursor.close. 
+12-09 20:24:55.073 13290 13302 W System  : A resource failed to call CursorWindow.close. 
+12-09 20:24:55.073 13290 13302 W System  : A resource failed to call AbstractCursor.close. 
+2026-12-09 20:25:11.899  I  SerialService: 'GEON-638': server holds 2 RFID(s) [1, 2]; taking the lowest free serial 3 (GEON6380003)
+2026-12-09 20:25:12.524  I  Registration: Upload accepted for GEON6380003: HTTP 200 {"updated":1,"tags":[{"id":11645,"epc":"GEON6380003","itemCode":"GEON-638","serialNo":3}]}
+2026-12-09 20:25:12.707  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-09 20:25:12.808  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-09 20:25:12.811  I  Registration: Uploaded 1 tag(s); 2 still pending
+2026-12-09 20:25:28.704  I  SerialService: 'GEON-638': server holds 3 RFID(s) [1, 2, 3]; taking the lowest free serial 4 (GEON6380004)
+12-09 20:25:28.753 13290 13302 W System  : A resource failed to call CursorWindow.close. 
+12-09 20:25:28.753 13290 13302 W System  : A resource failed to call AbstractCursor.close. 
+12-09 20:25:28.759 13290 13302 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-09 20:25:28.759 13290 13302 W System  : A resource failed to call SQLiteConnection.close. 
+12-09 20:25:28.760 13290 13302 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-09 20:25:28.760 13290 13302 W System  : A resource failed to call close. 
+2026-12-09 20:25:29.501  I  Registration: Upload accepted for GEON6380004: HTTP 200 {"updated":1,"tags":[{"id":11646,"epc":"GEON6380004","itemCode":"GEON-638","serialNo":4}]}
+2026-12-09 20:25:29.603  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-09 20:25:29.704  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-09 20:25:29.705  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-09 20:25:59.107 13290 13320 W Parcel  : Expecting binder but got null!
+12-09 20:26:08.996 13290 13302 W System  : A resource failed to call CursorWindow.close. 
+12-09 20:26:08.996 13290 13302 W System  : A resource failed to call AbstractCursor.close. 
+12-09 20:26:16.960 13290 13320 W Parcel  : Expecting binder but got null!
+2026-12-09 20:26:23.833  I  SerialService: 'GEON-665-A': GET http://164.52.223.163:4636/api/device/products/mapped?search=GEON-665-A -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 20:26:24.020  I  SerialService: 'GEON-665-A': GET http://164.52.223.163:4636/api/device/products/mapped?search=GEON-665-A&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 20:26:24.211  I  SerialService: 'GEON-665-A': GET http://164.52.223.163:4636/api/device/products/mapped?search=GEON-665-A&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 20:26:24.360  I  SerialService: 'GEON-665-A': GET http://164.52.223.163:4636/api/device/products/mapped?search=GEON-665-A&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 20:26:24.388  I  SerialService: 'GEON-665-A': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-09 20:26:24.390  I  SerialService: 'GEON-665-A': server holds 0 RFID(s); taking the lowest free serial 1 (GEON665A0001)
+12-09 20:26:26.183 13290 13302 W System  : A resource failed to call CursorWindow.close. 
+12-09 20:26:26.184 13290 13302 W System  : A resource failed to call AbstractCursor.close. 
+2026-12-09 20:26:26.371  I  SerialService: 'GEON-665-A': GET http://164.52.223.163:4636/api/device/products/mapped?search=GEON-665-A -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 20:26:26.537  I  SerialService: 'GEON-665-A': GET http://164.52.223.163:4636/api/device/products/mapped?search=GEON-665-A&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 20:26:26.703  I  SerialService: 'GEON-665-A': GET http://164.52.223.163:4636/api/device/products/mapped?search=GEON-665-A&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 20:26:26.887  I  SerialService: 'GEON-665-A': GET http://164.52.223.163:4636/api/device/products/mapped?search=GEON-665-A&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 20:26:26.914  I  SerialService: 'GEON-665-A': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-09 20:26:26.915  I  SerialService: 'GEON-665-A': server holds 0 RFID(s); taking the lowest free serial 1 (GEON665A0001)
+2026-12-09 20:26:27.421  I  Registration: Upload accepted for GEON665A0001: HTTP 200 {"updated":1,"tags":[{"id":11647,"epc":"GEON665A0001","itemCode":"GEON-665-A","serialNo":1}]}
+2026-12-09 20:26:27.553  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-09 20:26:27.773  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-09 20:26:27.776  I  Registration: Uploaded 1 tag(s); 2 still pending
+2026-12-09 20:26:36.057  I  SerialService: 'GEON-665-A': server holds 1 RFID(s) [1]; taking the lowest free serial 2 (GEON665A0002)
+2026-12-09 20:26:36.767  I  Registration: Upload accepted for GEON665A0002: HTTP 200 {"updated":1,"tags":[{"id":11648,"epc":"GEON665A0002","itemCode":"GEON-665-A","serialNo":2}]}
+2026-12-09 20:26:36.859  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-09 20:26:36.949  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-09 20:26:36.952  I  Registration: Uploaded 1 tag(s); 2 still pending
+2026-12-09 20:26:47.718  I  SerialService: 'GEON-665-A': server holds 2 RFID(s) [1, 2]; taking the lowest free serial 3 (GEON665A0003)
+2026-12-09 20:26:48.385  I  Registration: Upload accepted for GEON665A0003: HTTP 200 {"updated":1,"tags":[{"id":11649,"epc":"GEON665A0003","itemCode":"GEON-665-A","serialNo":3}]}
+2026-12-09 20:26:48.481  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-09 20:26:48.580  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-09 20:26:48.583  I  Registration: Uploaded 1 tag(s); 2 still pending
+2026-12-09 20:26:56.453  I  SerialService: 'GEON-665-A': server holds 3 RFID(s) [1, 2, 3]; taking the lowest free serial 4 (GEON665A0004)
+2026-12-09 20:26:57.113  I  Registration: Upload accepted for GEON665A0004: HTTP 200 {"updated":1,"tags":[{"id":11650,"epc":"GEON665A0004","itemCode":"GEON-665-A","serialNo":4}]}
+2026-12-09 20:26:57.208  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-09 20:26:57.326  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-09 20:26:57.328  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-09 20:26:59.138 13290 13302 W System  : A resource failed to call CursorWindow.close. 
+12-09 20:26:59.138 13290 13302 W System  : A resource failed to call AbstractCursor.close. 
+12-09 20:26:59.140 13290 13302 W System  : A resource failed to call CursorWindow.close. 
+12-09 20:26:59.140 13290 13302 W System  : A resource failed to call AbstractCursor.close. 
+12-09 20:26:59.144 13290 13302 W System  : A resource failed to call CursorWindow.close. 
+12-09 20:26:59.144 13290 13302 W System  : A resource failed to call AbstractCursor.close. 
+12-09 20:26:59.147 13290 13302 W System  : A resource failed to call CursorWindow.close. 
+12-09 20:26:59.147 13290 13302 W System  : A resource failed to call AbstractCursor.close. 
+12-09 20:26:59.147 13290 13302 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-09 20:26:59.147 13290 13302 W System  : A resource failed to call SQLiteConnection.close. 
+12-09 20:26:59.149 13290 13302 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-09 20:26:59.149 13290 13302 W System  : A resource failed to call close. 
+12-09 20:27:24.377 13290 13320 W Parcel  : Expecting binder but got null!
+12-09 20:27:28.462 13290 13320 W Parcel  : Expecting binder but got null!
+12-09 20:27:48.672 13290 13320 W Parcel  : Expecting binder but got null!
+12-09 20:28:13.849 13290 13320 W Parcel  : Expecting binder but got null!
+12-09 20:28:20.693 13290 13320 W Parcel  : Expecting binder but got null!
+12-09 20:28:23.448 13290 13302 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-09 20:28:23.448 13290 13302 W System  : A resource failed to call SQLiteConnection.close. 
+12-09 20:28:23.449 13290 13302 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-09 20:28:23.449 13290 13302 W System  : A resource failed to call close. 
+12-09 20:28:23.452 13290 13302 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-09 20:28:23.452 13290 13302 W System  : A resource failed to call SQLiteConnection.close. 
+12-09 20:28:23.452 13290 13302 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-09 20:28:23.452 13290 13302 W System  : A resource failed to call close. 
+2026-12-09 20:28:34.891  I  ProductSync: unmapped for location 1 needed 7 page(s): 1260 row(s), server reported 1260
+2026-12-09 20:28:35.112  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-09 20:28:35.207  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+12-09 20:28:40.843 13290 13302 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-09 20:28:40.843 13290 13302 W System  : A resource failed to call SQLiteConnection.close. 
+12-09 20:28:40.843 13290 13302 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-09 20:28:40.843 13290 13302 W System  : A resource failed to call close. 
+12-09 20:28:40.846 13290 13302 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-09 20:28:40.846 13290 13302 W System  : A resource failed to call SQLiteConnection.close. 
+12-09 20:28:40.847 13290 13302 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-09 20:28:40.847 13290 13302 W System  : A resource failed to call close. 
+2026-12-09 20:28:47.403  I  SerialService: 'GEON-810': GET http://164.52.223.163:4636/api/device/products/mapped?search=GEON-810 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 20:28:47.552  I  SerialService: 'GEON-810': GET http://164.52.223.163:4636/api/device/products/mapped?search=GEON-810&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 20:28:47.703  I  SerialService: 'GEON-810': GET http://164.52.223.163:4636/api/device/products/mapped?search=GEON-810&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 20:28:47.902  I  SerialService: 'GEON-810': GET http://164.52.223.163:4636/api/device/products/mapped?search=GEON-810&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 20:28:47.922  I  SerialService: 'GEON-810': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-09 20:28:47.923  I  SerialService: 'GEON-810': server holds 0 RFID(s); taking the lowest free serial 1 (GEON8100001)
+2026-12-09 20:28:50.631  I  SerialService: 'GEON-810': GET http://164.52.223.163:4636/api/device/products/mapped?search=GEON-810 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 20:28:50.783  I  SerialService: 'GEON-810': GET http://164.52.223.163:4636/api/device/products/mapped?search=GEON-810&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 20:28:50.952  I  SerialService: 'GEON-810': GET http://164.52.223.163:4636/api/device/products/mapped?search=GEON-810&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 20:28:51.107  I  SerialService: 'GEON-810': GET http://164.52.223.163:4636/api/device/products/mapped?search=GEON-810&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 20:28:51.130  I  SerialService: 'GEON-810': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-09 20:28:51.131  I  SerialService: 'GEON-810': server holds 0 RFID(s); taking the lowest free serial 1 (GEON8100001)
+2026-12-09 20:28:51.728  I  Registration: Upload accepted for GEON8100001: HTTP 200 {"updated":1,"tags":[{"id":11651,"epc":"GEON8100001","itemCode":"GEON-810","serialNo":1}]}
+2026-12-09 20:28:51.829  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-09 20:28:51.946  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-09 20:28:51.949  I  Registration: Uploaded 1 tag(s); 2 still pending
+2026-12-09 20:29:03.543  I  SerialService: 'GEON-810': server holds 1 RFID(s) [1]; taking the lowest free serial 2 (GEON8100002)
+2026-12-09 20:29:04.151  I  Registration: Upload accepted for GEON8100002: HTTP 200 {"updated":1,"tags":[{"id":11652,"epc":"GEON8100002","itemCode":"GEON-810","serialNo":2}]}
+2026-12-09 20:29:04.252  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-09 20:29:04.352  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-09 20:29:04.354  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-09 20:29:09.222 13290 13302 W System  : A resource failed to call CursorWindow.close. 
+12-09 20:29:09.222 13290 13302 W System  : A resource failed to call AbstractCursor.close. 
+12-09 20:29:09.226 13290 13302 W System  : A resource failed to call CursorWindow.close. 
+12-09 20:29:09.226 13290 13302 W System  : A resource failed to call AbstractCursor.close. 
+12-09 20:29:09.228 13290 13302 W System  : A resource failed to call CursorWindow.close. 
+12-09 20:29:09.228 13290 13302 W System  : A resource failed to call AbstractCursor.close. 
+2026-12-09 20:29:15.478  I  SerialService: 'GEON-810': server holds 2 RFID(s) [1, 2]; taking the lowest free serial 3 (GEON8100003)
+2026-12-09 20:29:16.069  I  Registration: Upload accepted for GEON8100003: HTTP 200 {"updated":1,"tags":[{"id":11653,"epc":"GEON8100003","itemCode":"GEON-810","serialNo":3}]}
+2026-12-09 20:29:16.279  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-09 20:29:16.474  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-09 20:29:16.478  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-09 20:29:38.140 13290 13320 W Parcel  : Expecting binder but got null!
+2026-12-09 20:29:38.147  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-09 20:29:38.322  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+12-09 20:29:44.674 13290 13302 W System  : A resource failed to call CursorWindow.close. 
+12-09 20:29:44.674 13290 13302 W System  : A resource failed to call AbstractCursor.close. 
+12-09 20:29:44.676 13290 13302 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-09 20:29:44.676 13290 13302 W System  : A resource failed to call SQLiteConnection.close. 
+12-09 20:29:44.677 13290 13302 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-09 20:29:44.677 13290 13302 W System  : A resource failed to call close. 
+12-09 20:29:50.833 13290 13302 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-09 20:29:50.833 13290 13302 W System  : A resource failed to call SQLiteConnection.close. 
+12-09 20:29:50.835 13290 13302 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-09 20:29:50.835 13290 13302 W System  : A resource failed to call close. 
+2026-12-09 20:29:56.802  I  SerialService: 'GEON-604': GET http://164.52.223.163:4636/api/device/products/mapped?search=GEON-604 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 20:29:56.957  I  SerialService: 'GEON-604': GET http://164.52.223.163:4636/api/device/products/mapped?search=GEON-604&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 20:29:57.217  I  SerialService: 'GEON-604': GET http://164.52.223.163:4636/api/device/products/mapped?search=GEON-604&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 20:29:57.387  I  SerialService: 'GEON-604': GET http://164.52.223.163:4636/api/device/products/mapped?search=GEON-604&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 20:29:57.412  I  SerialService: 'GEON-604': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-09 20:29:57.414  I  SerialService: 'GEON-604': server holds 0 RFID(s); taking the lowest free serial 1 (GEON6040001)
+2026-12-09 20:29:58.531  I  SerialService: 'GEON-604': GET http://164.52.223.163:4636/api/device/products/mapped?search=GEON-604 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 20:29:58.742  I  SerialService: 'GEON-604': GET http://164.52.223.163:4636/api/device/products/mapped?search=GEON-604&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 20:29:58.914  I  SerialService: 'GEON-604': GET http://164.52.223.163:4636/api/device/products/mapped?search=GEON-604&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 20:29:59.073  I  SerialService: 'GEON-604': GET http://164.52.223.163:4636/api/device/products/mapped?search=GEON-604&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 20:29:59.096  I  SerialService: 'GEON-604': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-09 20:29:59.098  I  SerialService: 'GEON-604': server holds 0 RFID(s); taking the lowest free serial 1 (GEON6040001)
+2026-12-09 20:29:59.729  I  Registration: Upload accepted for GEON6040001: HTTP 200 {"updated":1,"tags":[{"id":11654,"epc":"GEON6040001","itemCode":"GEON-604","serialNo":1}]}
+2026-12-09 20:29:59.869  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-09 20:30:00.061  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-09 20:30:00.064  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-09 20:30:05.539 13290 13302 W System  : A resource failed to call CursorWindow.close. 
+12-09 20:30:05.539 13290 13302 W System  : A resource failed to call AbstractCursor.close. 
+12-09 20:30:05.540 13290 13302 W System  : A resource failed to call CursorWindow.close. 
+12-09 20:30:05.540 13290 13302 W System  : A resource failed to call AbstractCursor.close. 
+2026-12-09 20:30:33.220  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-09 20:30:33.327  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-09 20:30:36.956  I  SerialService: 'GEON-751': GET http://164.52.223.163:4636/api/device/products/mapped?search=GEON-751 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 20:30:37.131  I  SerialService: 'GEON-751': GET http://164.52.223.163:4636/api/device/products/mapped?search=GEON-751&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 20:30:37.299  I  SerialService: 'GEON-751': GET http://164.52.223.163:4636/api/device/products/mapped?search=GEON-751&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 20:30:37.460  I  SerialService: 'GEON-751': GET http://164.52.223.163:4636/api/device/products/mapped?search=GEON-751&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 20:30:37.490  I  SerialService: 'GEON-751': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-09 20:30:37.491  I  SerialService: 'GEON-751': server holds 0 RFID(s); taking the lowest free serial 1 (GEON7510001)
+12-09 20:30:38.855 13290 13302 W System  : A resource failed to call CursorWindow.close. 
+12-09 20:30:38.856 13290 13302 W System  : A resource failed to call AbstractCursor.close. 
+12-09 20:30:38.862 13290 13302 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-09 20:30:38.862 13290 13302 W System  : A resource failed to call SQLiteConnection.close. 
+12-09 20:30:38.863 13290 13302 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-09 20:30:38.863 13290 13302 W System  : A resource failed to call close. 
+2026-12-09 20:30:40.165  I  SerialService: 'GEON-751': GET http://164.52.223.163:4636/api/device/products/mapped?search=GEON-751 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 20:30:40.335  I  SerialService: 'GEON-751': GET http://164.52.223.163:4636/api/device/products/mapped?search=GEON-751&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 20:30:40.537  I  SerialService: 'GEON-751': GET http://164.52.223.163:4636/api/device/products/mapped?search=GEON-751&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 20:30:40.703  I  SerialService: 'GEON-751': GET http://164.52.223.163:4636/api/device/products/mapped?search=GEON-751&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 20:30:40.736  I  SerialService: 'GEON-751': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-09 20:30:40.738  I  SerialService: 'GEON-751': server holds 0 RFID(s); taking the lowest free serial 1 (GEON7510001)
+2026-12-09 20:30:41.313  I  Registration: Upload accepted for GEON7510001: HTTP 200 {"updated":1,"tags":[{"id":11655,"epc":"GEON7510001","itemCode":"GEON-751","serialNo":1}]}
+2026-12-09 20:30:41.401  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-09 20:30:41.553  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-09 20:30:41.555  I  Registration: Uploaded 1 tag(s); 2 still pending
+2026-12-09 20:30:52.215  I  SerialService: 'GEON-751': server holds 1 RFID(s) [1]; taking the lowest free serial 2 (GEON7510002)
+12-09 20:30:52.684 13290 13302 W System  : A resource failed to call CursorWindow.close. 
+12-09 20:30:52.684 13290 13302 W System  : A resource failed to call AbstractCursor.close. 
+12-09 20:30:52.686 13290 13302 W System  : A resource failed to call CursorWindow.close. 
+12-09 20:30:52.686 13290 13302 W System  : A resource failed to call AbstractCursor.close. 
+2026-12-09 20:30:52.875  I  Registration: Upload accepted for GEON7510002: HTTP 200 {"updated":1,"tags":[{"id":11656,"epc":"GEON7510002","itemCode":"GEON-751","serialNo":2}]}
+2026-12-09 20:30:52.979  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-09 20:30:53.070  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-09 20:30:53.071  I  Registration: Uploaded 1 tag(s); 2 still pending
