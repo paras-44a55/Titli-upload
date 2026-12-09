@@ -1,0 +1,72 @@
+# pushed 2026-12-09 20:08:42.261 (backgrounded)
+# app=2.3 (build 14) device=Newland NLS-MT93 display=MT93-GL_V2.10.010_113007 android=13 (sdk 33) server=http://164.52.223.163:4636 location=TITLI FASHIONS SURAT
+# bytes 510016..515834
+
+2026-12-09 20:00:05.130  I  UhfSession: UHF reader powered down: app moved to the background
+12-09 20:05:20.188 13290 13290 E SurfaceSyncer: Failed to find sync for id=0
+12-09 20:05:20.188 13290 13290 E SurfaceSyncer: Failed to find sync for id=1
+12-09 20:05:20.188 13290 13290 E SurfaceSyncer: Failed to find sync for id=2
+2026-12-09 20:05:23.540  I  UhfSession: UHF reader powered up
+2026-12-09 20:05:32.299  I  SerialService: 'GEON-854': server holds 1 RFID(s) [1]; taking the lowest free serial 2 (GEON8540002)
+2026-12-09 20:05:33.338  I  Registration: Upload accepted for GEON8540002: HTTP 200 {"updated":1,"tags":[{"id":11616,"epc":"GEON8540002","itemCode":"GEON-854","serialNo":2}]}
+2026-12-09 20:05:33.437  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-09 20:05:33.561  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-09 20:05:33.564  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-09 20:05:36.582 13290 13302 W System  : A resource failed to call CursorWindow.close. 
+12-09 20:05:36.582 13290 13302 W System  : A resource failed to call AbstractCursor.close. 
+2026-12-09 20:05:47.525  I  SerialService: 'GEON-854': server holds 2 RFID(s) [1, 2]; taking the lowest free serial 3 (GEON8540003)
+2026-12-09 20:05:48.027  I  Registration: Upload accepted for GEON8540003: HTTP 200 {"updated":1,"tags":[{"id":11617,"epc":"GEON8540003","itemCode":"GEON-854","serialNo":3}]}
+2026-12-09 20:05:48.136  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-09 20:05:48.284  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-09 20:05:48.287  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-09 20:05:55.940 13290 13302 W System  : A resource failed to call CursorWindow.close. 
+12-09 20:05:55.940 13290 13302 W System  : A resource failed to call AbstractCursor.close. 
+2026-12-09 20:06:06.806  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-09 20:06:06.922  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+12-09 20:06:16.366 13290 13320 W Parcel  : Expecting binder but got null!
+2026-12-09 20:06:29.429  I  ProductSync: unmapped for location 1 needed 7 page(s): 1293 row(s), server reported 1293
+2026-12-09 20:06:29.714  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-09 20:06:29.861  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+12-09 20:06:36.758 13290 13302 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-09 20:06:36.758 13290 13302 W System  : A resource failed to call SQLiteConnection.close. 
+12-09 20:06:36.759 13290 13302 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-09 20:06:36.759 13290 13302 W System  : A resource failed to call close. 
+12-09 20:06:36.760 13290 13302 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-09 20:06:36.760 13290 13302 W System  : A resource failed to call SQLiteConnection.close. 
+12-09 20:06:36.763 13290 13302 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-09 20:06:36.763 13290 13302 W System  : A resource failed to call close. 
+2026-12-09 20:06:42.097  I  SerialService: 'GEON-782': server holds 3 RFID(s) [1, 2, 3]; taking the lowest free serial 4 (GEON7820004)
+12-09 20:06:52.174 13290 13320 W Parcel  : Expecting binder but got null!
+2026-12-09 20:07:48.269  I  UhfSession: UHF reader powered down: no screen is using the reader
