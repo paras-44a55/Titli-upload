@@ -1,0 +1,119 @@
+# pushed 2026-12-09 16:47:53.920 (scheduled)
+# app=2.3 (build 14) device=Newland NLS-MT93 display=MT93-GL_V2.10.010_113007 android=13 (sdk 33) server=http://164.52.223.163:4636 location=TITLI NEEMUCH
+# bytes 136480..152235
+
+2026-12-09 12:20:19.684  I  UhfSession: UHF reader powered down: app moved to the background
+12-09 12:22:24.997  4540  4540 E SurfaceSyncer: Failed to find sync for id=0
+12-09 12:22:24.997  4540  4540 E SurfaceSyncer: Failed to find sync for id=1
+12-09 12:22:24.998  4540  4540 E SurfaceSyncer: Failed to find sync for id=2
+12-09 12:22:26.002  4540  4571 W Parcel  : Expecting binder but got null!
+2026-12-09 12:22:27.485  I  UhfSession: UHF reader powered up
+12-09 12:23:08.924  4540  4571 W Parcel  : Expecting binder but got null!
+2026-12-09 12:23:15.242  I  SerialService: 'SHUFI-2056': GET http://164.52.223.163:4636/api/device/products/mapped?search=SHUFI-2056 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 12:23:15.380  I  SerialService: 'SHUFI-2056': GET http://164.52.223.163:4636/api/device/products/mapped?search=SHUFI-2056&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 12:23:15.519  I  SerialService: 'SHUFI-2056': GET http://164.52.223.163:4636/api/device/products/mapped?search=SHUFI-2056&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 12:23:15.662  I  SerialService: 'SHUFI-2056': GET http://164.52.223.163:4636/api/device/products/mapped?search=SHUFI-2056&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 12:23:15.683  I  SerialService: 'SHUFI-2056': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-09 12:23:15.684  I  SerialService: 'SHUFI-2056': server holds 0 RFID(s); taking the lowest free serial 1 (SHUFI20560001)
+2026-12-09 12:23:24.202  I  SerialService: 'SHUFI-2056': GET http://164.52.223.163:4636/api/device/products/mapped?search=SHUFI-2056 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 12:23:24.343  I  SerialService: 'SHUFI-2056': GET http://164.52.223.163:4636/api/device/products/mapped?search=SHUFI-2056&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 12:23:24.481  I  SerialService: 'SHUFI-2056': GET http://164.52.223.163:4636/api/device/products/mapped?search=SHUFI-2056&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 12:23:24.617  I  SerialService: 'SHUFI-2056': GET http://164.52.223.163:4636/api/device/products/mapped?search=SHUFI-2056&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 12:23:24.647  I  SerialService: 'SHUFI-2056': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-09 12:23:24.648  I  SerialService: 'SHUFI-2056': server holds 0 RFID(s); taking the lowest free serial 1 (SHUFI20560001)
+2026-12-09 12:23:25.449  I  Registration: Upload accepted for SHUFI20560001: HTTP 200 {"updated":1,"tags":[{"id":11354,"epc":"SHUFI20560001","itemCode":"SHUFI-2056","serialNo":1}]}
+2026-12-09 12:23:25.451  I  Registration: Uploaded 1 tag(s); 0 still pending
+12-09 12:23:41.443  4540  4571 W Parcel  : Expecting binder but got null!
+2026-12-09 12:23:44.645  I  UhfSession: UHF reader powered down: app moved to the background
+12-09 12:23:47.786  4540  4552 W System  : A resource failed to call close. 
+12-09 12:23:47.786  4540  4552 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-09 12:23:47.786  4540  4552 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-09 12:23:47.787  4540  4552 W System  : A resource failed to call SQLiteConnection.close. 
+12-09 12:23:47.789  4540  4552 W System  : A resource failed to call AbstractCursor.close. 
+12-09 12:23:47.793  4540  4552 W System  : A resource failed to call AbstractCursor.close. 
+12-09 16:46:09.265  4540  4571 W Parcel  : Expecting binder but got null!
+12-09 16:46:09.454  4540 10986 W System.err: java.net.ConnectException: Failed to connect to /164.52.223.163:4636
+12-09 16:46:09.465  4540 10986 W System.err: 	at com.android.okhttp.internal.io.RealConnection.connectSocket(RealConnection.java:147)
+12-09 16:46:09.465  4540 10986 W System.err: 	at com.android.okhttp.internal.io.RealConnection.connect(RealConnection.java:116)
+12-09 16:46:09.465  4540 10986 W System.err: 	at com.android.okhttp.internal.http.StreamAllocation.findConnection(StreamAllocation.java:186)
+12-09 16:46:09.465  4540 10986 W System.err: 	at com.android.okhttp.internal.http.StreamAllocation.findHealthyConnection(StreamAllocation.java:128)
+12-09 16:46:09.465  4540 10986 W System.err: 	at com.android.okhttp.internal.http.StreamAllocation.newStream(StreamAllocation.java:97)
+12-09 16:46:09.465  4540 10986 W System.err: 	at com.android.okhttp.internal.http.HttpEngine.connect(HttpEngine.java:289)
+12-09 16:46:09.465  4540 10986 W System.err: 	at com.android.okhttp.internal.http.HttpEngine.sendRequest(HttpEngine.java:232)
+12-09 16:46:09.465  4540 10986 W System.err: 	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.execute(HttpURLConnectionImpl.java:465)
+12-09 16:46:09.465  4540 10986 W System.err: 	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.getResponse(HttpURLConnectionImpl.java:411)
+12-09 16:46:09.465  4540 10986 W System.err: 	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.getResponseCode(HttpURLConnectionImpl.java:542)
+12-09 16:46:09.465  4540 10986 W System.err: 	at com.poxo.tittlifashionapplication.ui.login.LoginActivity.checkBaseUrlAndLoadDevices$lambda$28(LoginActivity.kt:395)
+12-09 16:46:09.465  4540 10986 W System.err: 	at com.poxo.tittlifashionapplication.ui.login.LoginActivity.$r8$lambda$nxYQi5EMqmj3SGEKoN4CwSW-lYY(Unknown Source:0)
+12-09 16:46:09.465  4540 10986 W System.err: 	at com.poxo.tittlifashionapplication.ui.login.LoginActivity$$ExternalSyntheticLambda18.run(D8$$SyntheticClass:0)
+12-09 16:46:09.465  4540 10986 W System.err: 	at java.lang.Thread.run(Thread.java:1012)
+2026-12-09 16:46:09.742  W  Net: wifi DISCONNECTED — link had been up for 17324s
+12-09 16:46:14.048  4540  4571 W Parcel  : Expecting binder but got null!
+2026-12-09 16:46:14.972  I  Net: wifi connected
+2026-12-09 16:46:14.973  W  Net: wifi is up but has NO internet (rssi -38 dBm)
+2026-12-09 16:46:15.005  I  Net: wifi has internet (rssi -38 dBm)
+12-09 16:46:16.213  4540  4571 W Parcel  : Expecting binder but got null!
+12-09 16:46:16.669  4540  4550 W hionapplication: Reducing the number of considered missed Gc histogram windows from 564 to 100
+12-09 16:46:16.671  4540  4552 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-09 16:46:16.671  4540  4552 W System  : A resource failed to call SQLiteConnection.close. 
+12-09 16:46:16.673  4540  4552 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-09 16:46:16.673  4540  4552 W System  : A resource failed to call close. 
+12-09 16:46:16.799  4540  4571 W Parcel  : Expecting binder but got null!
+12-09 16:46:18.223  4540  4571 W Parcel  : Expecting binder but got null!
+12-09 16:46:19.070  4540  4552 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-09 16:46:19.070  4540  4552 W System  : A resource failed to call SQLiteConnection.close. 
+12-09 16:46:19.070  4540  4552 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-09 16:46:19.070  4540  4552 W System  : A resource failed to call close. 
+12-09 16:46:19.074  4540  4552 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-09 16:46:19.074  4540  4552 W System  : A resource failed to call SQLiteConnection.close. 
+12-09 16:46:19.082  4540  4552 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-09 16:46:19.082  4540  4552 W System  : A resource failed to call close. 
+2026-12-09 16:46:20.670  I  UhfSession: UHF reader powered up
+2026-12-09 16:46:22.614  I  ProductSync: unmapped for location 4 needed 8 page(s): 1477 row(s), server reported 1477
+12-09 16:46:23.779  4540  4571 W Parcel  : Expecting binder but got null!
+12-09 16:46:55.860  4540  4552 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-09 16:46:55.860  4540  4552 W System  : A resource failed to call SQLiteConnection.close. 
+12-09 16:46:55.860  4540  4552 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-09 16:46:55.860  4540  4552 W System  : A resource failed to call close. 
+12-09 16:46:55.861  4540  4552 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-09 16:46:55.861  4540  4552 W System  : A resource failed to call SQLiteConnection.close. 
+12-09 16:46:55.861  4540  4552 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-09 16:46:55.861  4540  4552 W System  : A resource failed to call close. 
+12-09 16:47:00.353  4540  4571 W Parcel  : Expecting binder but got null!
+12-09 16:47:10.477  4540  4540 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+2026-12-09 16:47:10.630  I  SerialService: 'YASH-RG-214': GET http://164.52.223.163:4636/api/device/products/mapped?search=YASH-RG-214 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 16:47:10.778  I  SerialService: 'YASH-RG-214': GET http://164.52.223.163:4636/api/device/products/mapped?search=YASH-RG-214&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 16:47:10.927  I  SerialService: 'YASH-RG-214': GET http://164.52.223.163:4636/api/device/products/mapped?search=YASH-RG-214&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 16:47:11.075  I  SerialService: 'YASH-RG-214': GET http://164.52.223.163:4636/api/device/products/mapped?search=YASH-RG-214&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 16:47:11.105  I  SerialService: 'YASH-RG-214': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-09 16:47:11.107  I  SerialService: 'YASH-RG-214': server holds 0 RFID(s); taking the lowest free serial 1 (YASHRG2140001)
+2026-12-09 16:47:16.496  I  SerialService: 'YASH-RG-214': GET http://164.52.223.163:4636/api/device/products/mapped?search=YASH-RG-214 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 16:47:16.645  I  SerialService: 'YASH-RG-214': GET http://164.52.223.163:4636/api/device/products/mapped?search=YASH-RG-214&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+12-09 16:47:16.677  4540  4552 W System  : A resource failed to call CursorWindow.close. 
+12-09 16:47:16.677  4540  4552 W System  : A resource failed to call AbstractCursor.close. 
+2026-12-09 16:47:16.806  I  SerialService: 'YASH-RG-214': GET http://164.52.223.163:4636/api/device/products/mapped?search=YASH-RG-214&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 16:47:16.952  I  SerialService: 'YASH-RG-214': GET http://164.52.223.163:4636/api/device/products/mapped?search=YASH-RG-214&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 16:47:16.977  I  SerialService: 'YASH-RG-214': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-09 16:47:16.979  I  SerialService: 'YASH-RG-214': server holds 0 RFID(s); taking the lowest free serial 1 (YASHRG2140001)
+2026-12-09 16:47:17.836  I  Registration: Upload accepted for YASHRG2140001: HTTP 200 {"updated":1,"tags":[{"id":11429,"epc":"YASHRG2140001","itemCode":"YASH-RG-214","serialNo":1}]}
+2026-12-09 16:47:17.839  I  Registration: Uploaded 1 tag(s); 0 still pending
+2026-12-09 16:47:26.065  I  SerialService: 'YASH-RG-214': server holds 1 RFID(s) [1]; taking the lowest free serial 2 (YASHRG2140002)
+2026-12-09 16:47:26.881  I  Registration: Upload accepted for YASHRG2140002: HTTP 200 {"updated":1,"tags":[{"id":11431,"epc":"YASHRG2140002","itemCode":"YASH-RG-214","serialNo":2}]}
+2026-12-09 16:47:26.887  I  Registration: Uploaded 1 tag(s); 0 still pending
+12-09 16:47:26.899  4540  4552 W System  : A resource failed to call CursorWindow.close. 
+12-09 16:47:26.900  4540  4552 W System  : A resource failed to call AbstractCursor.close. 
+12-09 16:47:26.902  4540  4552 W System  : A resource failed to call CursorWindow.close. 
+12-09 16:47:26.902  4540  4552 W System  : A resource failed to call AbstractCursor.close. 
+2026-12-09 16:47:34.392  I  SerialService: 'YASH-RG-214': server holds 2 RFID(s) [1, 2]; taking the lowest free serial 3 (YASHRG2140003)
+2026-12-09 16:47:35.216  I  Registration: Upload accepted for YASHRG2140003: HTTP 200 {"updated":1,"tags":[{"id":11432,"epc":"YASHRG2140003","itemCode":"YASH-RG-214","serialNo":3}]}
+2026-12-09 16:47:35.222  I  Registration: Uploaded 1 tag(s); 0 still pending
+2026-12-09 16:47:40.150  I  SerialService: 'YASH-RG-214': server holds 3 RFID(s) [1, 2, 3]; taking the lowest free serial 4 (YASHRG2140004)
+12-09 16:47:40.955  4540  4552 W System  : A resource failed to call CursorWindow.close. 
+12-09 16:47:40.955  4540  4552 W System  : A resource failed to call AbstractCursor.close. 
+12-09 16:47:40.957  4540  4552 W System  : A resource failed to call CursorWindow.close. 
+12-09 16:47:40.957  4540  4552 W System  : A resource failed to call AbstractCursor.close. 
+2026-12-09 16:47:40.973  I  Registration: Upload accepted for YASHRG2140004: HTTP 200 {"updated":1,"tags":[{"id":11433,"epc":"YASHRG2140004","itemCode":"YASH-RG-214","serialNo":4}]}
+2026-12-09 16:47:40.976  I  Registration: Uploaded 1 tag(s); 0 still pending
+2026-12-09 16:47:46.908  I  SerialService: 'YASH-RG-214': server holds 4 RFID(s) [1, 2, 3, 4]; taking the lowest free serial 5 (YASHRG2140005)
+2026-12-09 16:47:47.751  I  Registration: Upload accepted for YASHRG2140005: HTTP 200 {"updated":1,"tags":[{"id":11434,"epc":"YASHRG2140005","itemCode":"YASH-RG-214","serialNo":5}]}
+2026-12-09 16:47:47.757  I  Registration: Uploaded 1 tag(s); 0 still pending
