@@ -1,0 +1,86 @@
+# pushed 2026-12-09 15:15:26.712 (scheduled)
+# app=2.3 (build 14) device=Newland NLS-MT93 display=MT93-GL_V2.10.010_113007 android=13 (sdk 33) server=http://164.52.223.163:4636 location=TITLI FASHIONS SURAT
+# bytes 392753..403376
+
+12-09 14:44:01.760  6612  6640 W Parcel  : Expecting binder but got null!
+12-09 14:44:02.287  6612  6612 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+12-09 14:45:18.501  6612  6640 W Parcel  : Expecting binder but got null!
+12-09 14:45:18.976  6612  6612 W libc    : Access denied finding property "vendor.scroll.fpsgo.release"
+12-09 14:45:42.449  6612  6640 W Parcel  : Expecting binder but got null!
+12-09 14:45:45.166  6612  6612 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+12-09 14:45:45.628  6612  6640 W Parcel  : Expecting binder but got null!
+12-09 14:45:53.076  6612  6612 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+12-09 14:45:55.413  6612  6640 W Parcel  : Expecting binder but got null!
+12-09 14:46:07.597  6612  6640 W Parcel  : Expecting binder but got null!
+2026-12-09 14:46:21.733  I  SerialService: 'KDSP-1236-10': GET http://164.52.223.163:4636/api/device/products/mapped?search=KDSP-1236-10 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 14:46:21.942  I  SerialService: 'KDSP-1236-10': GET http://164.52.223.163:4636/api/device/products/mapped?search=KDSP-1236-10&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 14:46:22.122  I  SerialService: 'KDSP-1236-10': GET http://164.52.223.163:4636/api/device/products/mapped?search=KDSP-1236-10&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 14:46:22.303  I  SerialService: 'KDSP-1236-10': GET http://164.52.223.163:4636/api/device/products/mapped?search=KDSP-1236-10&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 14:46:22.327  I  SerialService: 'KDSP-1236-10': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-09 14:46:22.329  I  SerialService: 'KDSP-1236-10': server holds 0 RFID(s); taking the lowest free serial 1 (KDSP1236100001)
+2026-12-09 14:46:25.514  I  SerialService: 'KDSP-1236-10': GET http://164.52.223.163:4636/api/device/products/mapped?search=KDSP-1236-10 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 14:46:25.691  I  SerialService: 'KDSP-1236-10': GET http://164.52.223.163:4636/api/device/products/mapped?search=KDSP-1236-10&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 14:46:25.891  I  SerialService: 'KDSP-1236-10': GET http://164.52.223.163:4636/api/device/products/mapped?search=KDSP-1236-10&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 14:46:26.057  I  SerialService: 'KDSP-1236-10': GET http://164.52.223.163:4636/api/device/products/mapped?search=KDSP-1236-10&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 14:46:26.083  I  SerialService: 'KDSP-1236-10': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-09 14:46:26.085  I  SerialService: 'KDSP-1236-10': server holds 0 RFID(s); taking the lowest free serial 1 (KDSP1236100001)
+2026-12-09 14:46:28.644  I  UhfSession: UHF reader powered up
+2026-12-09 14:46:29.586  I  Registration: Upload accepted for KDSP1236100001: HTTP 200 {"updated":1,"tags":[{"id":11360,"epc":"KDSP1236100001","itemCode":"KDSP-1236-10","serialNo":1}]}
+2026-12-09 14:46:29.699  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-09 14:46:29.802  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-09 14:46:29.807  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-09 14:46:59.133  6612  6624 W System  : A resource failed to call CursorWindow.close. 
+12-09 14:46:59.133  6612  6624 W System  : A resource failed to call AbstractCursor.close. 
+12-09 14:46:59.134  6612  6624 W System  : A resource failed to call CursorWindow.close. 
+12-09 14:46:59.134  6612  6624 W System  : A resource failed to call AbstractCursor.close. 
+12-09 14:46:59.134  6612  6624 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-09 14:46:59.134  6612  6624 W System  : A resource failed to call SQLiteConnection.close. 
+12-09 14:46:59.135  6612  6624 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-09 14:46:59.135  6612  6624 W System  : A resource failed to call close. 
+12-09 14:47:07.642  6612  6640 W Parcel  : Expecting binder but got null!
+12-09 14:47:12.992  6612  6612 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+12-09 14:47:13.542  6612  6640 W Parcel  : Expecting binder but got null!
+12-09 14:47:14.579  6612  6612 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+12-09 14:47:15.185  6612  6640 W Parcel  : Expecting binder but got null!
+12-09 14:47:20.944  6612  6640 W Parcel  : Expecting binder but got null!
+2026-12-09 14:47:30.587  I  SerialService: 'KDSP-1236-13': GET http://164.52.223.163:4636/api/device/products/mapped?search=KDSP-1236-13 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 14:47:30.841  I  SerialService: 'KDSP-1236-13': GET http://164.52.223.163:4636/api/device/products/mapped?search=KDSP-1236-13&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 14:47:31.022  I  SerialService: 'KDSP-1236-13': GET http://164.52.223.163:4636/api/device/products/mapped?search=KDSP-1236-13&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 14:47:31.223  I  SerialService: 'KDSP-1236-13': GET http://164.52.223.163:4636/api/device/products/mapped?search=KDSP-1236-13&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 14:47:31.250  I  SerialService: 'KDSP-1236-13': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-09 14:47:31.252  I  SerialService: 'KDSP-1236-13': server holds 0 RFID(s); taking the lowest free serial 1 (KDSP1236130001)
+2026-12-09 14:47:39.867  I  SerialService: 'KDSP-1236-13': GET http://164.52.223.163:4636/api/device/products/mapped?search=KDSP-1236-13 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 14:47:40.063  I  SerialService: 'KDSP-1236-13': GET http://164.52.223.163:4636/api/device/products/mapped?search=KDSP-1236-13&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 14:47:40.245  I  SerialService: 'KDSP-1236-13': GET http://164.52.223.163:4636/api/device/products/mapped?search=KDSP-1236-13&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 14:47:40.422  I  SerialService: 'KDSP-1236-13': GET http://164.52.223.163:4636/api/device/products/mapped?search=KDSP-1236-13&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 14:47:40.455  I  SerialService: 'KDSP-1236-13': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-09 14:47:40.457  I  SerialService: 'KDSP-1236-13': server holds 0 RFID(s); taking the lowest free serial 1 (KDSP1236130001)
+2026-12-09 14:47:41.200  I  Registration: Upload accepted for KDSP1236130001: HTTP 200 {"updated":1,"tags":[{"id":11361,"epc":"KDSP1236130001","itemCode":"KDSP-1236-13","serialNo":1}]}
+2026-12-09 14:47:41.328  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-09 14:47:41.542  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-09 14:47:41.546  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-09 14:47:55.117  6612  6624 W System  : A resource failed to call CursorWindow.close. 
+12-09 14:47:55.117  6612  6624 W System  : A resource failed to call AbstractCursor.close. 
+12-09 14:47:55.121  6612  6624 W System  : A resource failed to call CursorWindow.close. 
+12-09 14:47:55.121  6612  6624 W System  : A resource failed to call AbstractCursor.close. 
+12-09 14:48:28.597  6612  6624 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-09 14:48:28.597  6612  6624 W System  : A resource failed to call SQLiteConnection.close. 
+12-09 14:48:28.598  6612  6624 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-09 14:48:28.598  6612  6624 W System  : A resource failed to call close. 
+2026-12-09 14:48:36.593  I  UhfSession: UHF reader powered down: app moved to the background
