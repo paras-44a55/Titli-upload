@@ -1,0 +1,913 @@
+# pushed 2026-12-09 18:45:29.639 (scheduled)
+# app=2.3 (build 14) device=Newland NLS-MT93 display=MT93-GL_V2.10.010_113007 android=13 (sdk 33) server=http://164.52.223.163:4636 location=TITLI FASHIONS SURAT
+# bytes 353497..448810
+
+2026-12-09 18:29:40.604  I  UhfSession: UHF reader powered down: app moved to the background
+12-09 18:30:45.178 13290 13290 E SurfaceSyncer: Failed to find sync for id=0
+12-09 18:30:45.178 13290 13290 E SurfaceSyncer: Failed to find sync for id=1
+12-09 18:30:45.178 13290 13290 E SurfaceSyncer: Failed to find sync for id=2
+12-09 18:30:45.178 13290 13290 E SurfaceSyncer: Failed to find sync for id=3
+12-09 18:30:45.178 13290 13290 E SurfaceSyncer: Failed to find sync for id=4
+12-09 18:30:45.178 13290 13290 E SurfaceSyncer: Failed to find sync for id=5
+12-09 18:30:45.178 13290 13290 E SurfaceSyncer: Failed to find sync for id=6
+12-09 18:30:45.178 13290 13290 E SurfaceSyncer: Failed to find sync for id=7
+2026-12-09 18:30:47.661  W  UhfSession: Could not power up the UHF reader
+2026-12-09 18:30:49.180  I  SerialService: 'ODRA-5993': server holds 3 RFID(s) [1, 2, 3]; taking the lowest free serial 4 (ODRA59930004)
+2026-12-09 18:30:52.603  I  UhfSession: UHF reader powered up
+2026-12-09 18:30:54.989  I  Registration: Upload accepted for ODRA59930004: HTTP 200 {"updated":1,"tags":[{"id":11554,"epc":"ODRA59930004","itemCode":"ODRA-5993","serialNo":4}]}
+2026-12-09 18:30:55.081  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-09 18:30:55.174  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-09 18:30:55.178  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-09 18:31:03.719 13290 13302 W System  : A resource failed to call CursorWindow.close. 
+12-09 18:31:03.719 13290 13302 W System  : A resource failed to call AbstractCursor.close. 
+2026-12-09 18:31:05.230  I  SerialService: 'ODRA-5993': server holds 4 RFID(s) [1, 2, 3, 4]; taking the lowest free serial 5 (ODRA59930005)
+2026-12-09 18:31:05.853  I  Registration: Upload accepted for ODRA59930005: HTTP 200 {"updated":1,"tags":[{"id":11555,"epc":"ODRA59930005","itemCode":"ODRA-5993","serialNo":5}]}
+2026-12-09 18:31:06.081  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-09 18:31:06.339  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-09 18:31:06.341  I  Registration: Uploaded 1 tag(s); 2 still pending
+2026-12-09 18:31:11.996  I  SerialService: 'ODRA-5993': server holds 5 RFID(s) [1, 2, 3, 4, 5]; taking the lowest free serial 6 (ODRA59930006)
+2026-12-09 18:31:12.616  I  Registration: Upload accepted for ODRA59930006: HTTP 200 {"updated":1,"tags":[{"id":11556,"epc":"ODRA59930006","itemCode":"ODRA-5993","serialNo":6}]}
+2026-12-09 18:31:12.721  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-09 18:31:12.829  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-09 18:31:12.832  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-09 18:31:16.277 13290 13302 W System  : A resource failed to call CursorWindow.close. 
+12-09 18:31:16.277 13290 13302 W System  : A resource failed to call AbstractCursor.close. 
+12-09 18:31:16.280 13290 13302 W System  : A resource failed to call CursorWindow.close. 
+12-09 18:31:16.280 13290 13302 W System  : A resource failed to call AbstractCursor.close. 
+2026-12-09 18:31:21.650  I  SerialService: 'ODRA-5993': server holds 6 RFID(s) [1, 2, 3, 4, 5, 6]; taking the lowest free serial 7 (ODRA59930007)
+2026-12-09 18:31:22.447  I  Registration: Upload accepted for ODRA59930007: HTTP 200 {"updated":1,"tags":[{"id":11557,"epc":"ODRA59930007","itemCode":"ODRA-5993","serialNo":7}]}
+2026-12-09 18:31:22.654  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-09 18:31:22.758  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-09 18:31:22.761  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-09 18:31:29.773 13290 13302 W System  : A resource failed to call CursorWindow.close. 
+12-09 18:31:29.774 13290 13302 W System  : A resource failed to call AbstractCursor.close. 
+2026-12-09 18:31:32.251  I  SerialService: 'ODRA-5993': server holds 7 RFID(s) [1, 2, 3, 4, 5, 6, 7]; taking the lowest free serial 8 (ODRA59930008)
+2026-12-09 18:31:33.002  I  Registration: Upload accepted for ODRA59930008: HTTP 200 {"updated":1,"tags":[{"id":11558,"epc":"ODRA59930008","itemCode":"ODRA-5993","serialNo":8}]}
+2026-12-09 18:31:33.098  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-09 18:31:33.196  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-09 18:31:33.199  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-09 18:31:45.347 13290 13302 W System  : A resource failed to call CursorWindow.close. 
+12-09 18:31:45.347 13290 13302 W System  : A resource failed to call AbstractCursor.close. 
+2026-12-09 18:32:07.413  I  SerialService: 'ODRA-300': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-300 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:32:07.632  I  SerialService: 'ODRA-300': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-300&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:32:07.905  I  SerialService: 'ODRA-300': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-300&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:32:08.079  I  SerialService: 'ODRA-300': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-300&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:32:08.100  I  SerialService: 'ODRA-300': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-09 18:32:08.101  I  SerialService: 'ODRA-300': server holds 0 RFID(s); taking the lowest free serial 1 (ODRA3000001)
+2026-12-09 18:32:11.105  I  SerialService: 'ODRA-300': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-300 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:32:11.280  I  SerialService: 'ODRA-300': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-300&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:32:11.462  I  SerialService: 'ODRA-300': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-300&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:32:11.662  I  SerialService: 'ODRA-300': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-300&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:32:11.689  I  SerialService: 'ODRA-300': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-09 18:32:11.690  I  SerialService: 'ODRA-300': server holds 0 RFID(s); taking the lowest free serial 1 (ODRA3000001)
+2026-12-09 18:32:12.682  I  Registration: Upload accepted for ODRA3000001: HTTP 200 {"updated":1,"tags":[{"id":11559,"epc":"ODRA3000001","itemCode":"ODRA-300","serialNo":1}]}
+2026-12-09 18:32:12.826  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-09 18:32:12.952  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-09 18:32:12.956  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-09 18:32:18.585 13290 13302 W System  : A resource failed to call CursorWindow.close. 
+12-09 18:32:18.585 13290 13302 W System  : A resource failed to call AbstractCursor.close. 
+12-09 18:32:18.586 13290 13302 W System  : A resource failed to call CursorWindow.close. 
+12-09 18:32:18.586 13290 13302 W System  : A resource failed to call AbstractCursor.close. 
+2026-12-09 18:32:22.187  I  SerialService: 'ODRA-300': server holds 1 RFID(s) [1]; taking the lowest free serial 2 (ODRA3000002)
+2026-12-09 18:32:22.804  I  Registration: Upload accepted for ODRA3000002: HTTP 200 {"updated":1,"tags":[{"id":11560,"epc":"ODRA3000002","itemCode":"ODRA-300","serialNo":2}]}
+2026-12-09 18:32:22.895  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-09 18:32:22.986  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-09 18:32:22.988  I  Registration: Uploaded 1 tag(s); 2 still pending
+2026-12-09 18:32:29.907  I  SerialService: 'ODRA-300': server holds 2 RFID(s) [1, 2]; taking the lowest free serial 3 (ODRA3000003)
+2026-12-09 18:32:30.553  I  Registration: Upload accepted for ODRA3000003: HTTP 200 {"updated":1,"tags":[{"id":11561,"epc":"ODRA3000003","itemCode":"ODRA-300","serialNo":3}]}
+2026-12-09 18:32:30.643  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-09 18:32:30.744  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-09 18:32:30.747  I  Registration: Uploaded 1 tag(s); 2 still pending
+2026-12-09 18:32:38.692  I  SerialService: 'ODRA-300': server holds 3 RFID(s) [1, 2, 3]; taking the lowest free serial 4 (ODRA3000004)
+2026-12-09 18:32:39.556  I  Registration: Upload accepted for ODRA3000004: HTTP 200 {"updated":1,"tags":[{"id":11562,"epc":"ODRA3000004","itemCode":"ODRA-300","serialNo":4}]}
+2026-12-09 18:32:39.645  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-09 18:32:39.757  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-09 18:32:39.760  I  Registration: Uploaded 1 tag(s); 2 still pending
+2026-12-09 18:32:52.760  I  SerialService: 'ODRA-228': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-228 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:32:52.985  I  SerialService: 'ODRA-228': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-228&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:32:53.208  I  SerialService: 'ODRA-228': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-228&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:32:53.403  I  SerialService: 'ODRA-228': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-228&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:32:53.431  I  SerialService: 'ODRA-228': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-09 18:32:53.432  I  SerialService: 'ODRA-228': server holds 0 RFID(s); taking the lowest free serial 1 (ODRA2280001)
+2026-12-09 18:32:56.342  I  SerialService: 'ODRA-228': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-228 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:32:56.509  I  SerialService: 'ODRA-228': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-228&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:32:56.736  I  SerialService: 'ODRA-228': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-228&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:32:56.922  I  SerialService: 'ODRA-228': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-228&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:32:56.949  I  SerialService: 'ODRA-228': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-09 18:32:56.951  I  SerialService: 'ODRA-228': server holds 0 RFID(s); taking the lowest free serial 1 (ODRA2280001)
+2026-12-09 18:32:57.616  I  Registration: Upload accepted for ODRA2280001: HTTP 200 {"updated":1,"tags":[{"id":11563,"epc":"ODRA2280001","itemCode":"ODRA-228","serialNo":1}]}
+2026-12-09 18:32:57.706  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-09 18:32:57.821  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-09 18:32:57.823  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-09 18:33:01.381 13290 13302 W System  : A resource failed to call CursorWindow.close. 
+12-09 18:33:01.381 13290 13302 W System  : A resource failed to call AbstractCursor.close. 
+12-09 18:33:01.382 13290 13302 W System  : A resource failed to call CursorWindow.close. 
+12-09 18:33:01.382 13290 13302 W System  : A resource failed to call AbstractCursor.close. 
+12-09 18:33:01.384 13290 13302 W System  : A resource failed to call CursorWindow.close. 
+12-09 18:33:01.384 13290 13302 W System  : A resource failed to call AbstractCursor.close. 
+12-09 18:33:01.384 13290 13302 W System  : A resource failed to call CursorWindow.close. 
+12-09 18:33:01.384 13290 13302 W System  : A resource failed to call AbstractCursor.close. 
+12-09 18:33:01.386 13290 13302 W System  : A resource failed to call CursorWindow.close. 
+12-09 18:33:01.386 13290 13302 W System  : A resource failed to call AbstractCursor.close. 
+12-09 18:33:01.387 13290 13302 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-09 18:33:01.387 13290 13302 W System  : A resource failed to call SQLiteConnection.close. 
+12-09 18:33:01.387 13290 13302 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-09 18:33:01.387 13290 13302 W System  : A resource failed to call close. 
+2026-12-09 18:33:22.938  I  SerialService: 'ODRA-228': server holds 1 RFID(s) [1]; taking the lowest free serial 2 (ODRA2280002)
+2026-12-09 18:33:23.926  I  Registration: Upload accepted for ODRA2280002: HTTP 200 {"updated":1,"tags":[{"id":11564,"epc":"ODRA2280002","itemCode":"ODRA-228","serialNo":2}]}
+2026-12-09 18:33:24.065  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-09 18:33:24.166  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-09 18:33:24.169  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-09 18:33:24.639 13290 13302 W System  : A resource failed to call CursorWindow.close. 
+12-09 18:33:24.640 13290 13302 W System  : A resource failed to call AbstractCursor.close. 
+2026-12-09 18:33:31.470  I  SerialService: 'ODRA-228': server holds 2 RFID(s) [1, 2]; taking the lowest free serial 3 (ODRA2280003)
+2026-12-09 18:33:32.300  I  Registration: Upload accepted for ODRA2280003: HTTP 200 {"updated":1,"tags":[{"id":11565,"epc":"ODRA2280003","itemCode":"ODRA-228","serialNo":3}]}
+2026-12-09 18:33:32.466  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-09 18:33:32.688  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-09 18:33:32.692  I  Registration: Uploaded 1 tag(s); 2 still pending
+2026-12-09 18:33:42.927  I  SerialService: 'ODRA-228': server holds 3 RFID(s) [1, 2, 3]; taking the lowest free serial 4 (ODRA2280004)
+12-09 18:33:43.404 13290 13302 W System  : A resource failed to call CursorWindow.close. 
+12-09 18:33:43.405 13290 13302 W System  : A resource failed to call AbstractCursor.close. 
+12-09 18:33:43.406 13290 13302 W System  : A resource failed to call CursorWindow.close. 
+12-09 18:33:43.406 13290 13302 W System  : A resource failed to call AbstractCursor.close. 
+2026-12-09 18:33:43.469  I  Registration: Upload accepted for ODRA2280004: HTTP 200 {"updated":1,"tags":[{"id":11566,"epc":"ODRA2280004","itemCode":"ODRA-228","serialNo":4}]}
+2026-12-09 18:33:43.666  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-09 18:33:43.757  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-09 18:33:43.760  I  Registration: Uploaded 1 tag(s); 2 still pending
+2026-12-09 18:33:53.760  I  SerialService: 'ODRA-228': server holds 4 RFID(s) [1, 2, 3, 4]; taking the lowest free serial 5 (ODRA2280005)
+2026-12-09 18:33:54.675  I  Registration: Upload accepted for ODRA2280005: HTTP 200 {"updated":1,"tags":[{"id":11567,"epc":"ODRA2280005","itemCode":"ODRA-228","serialNo":5}]}
+2026-12-09 18:33:54.781  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-09 18:33:54.882  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-09 18:33:54.885  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-09 18:33:59.996 13290 13302 W System  : A resource failed to call CursorWindow.close. 
+12-09 18:33:59.996 13290 13302 W System  : A resource failed to call AbstractCursor.close. 
+2026-12-09 18:34:05.956  I  SerialService: 'ODRA-228': server holds 5 RFID(s) [1, 2, 3, 4, 5]; taking the lowest free serial 6 (ODRA2280006)
+2026-12-09 18:34:06.551  I  Registration: Upload accepted for ODRA2280006: HTTP 200 {"updated":1,"tags":[{"id":11568,"epc":"ODRA2280006","itemCode":"ODRA-228","serialNo":6}]}
+2026-12-09 18:34:06.700  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-09 18:34:06.908  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-09 18:34:06.911  I  Registration: Uploaded 1 tag(s); 2 still pending
+2026-12-09 18:34:13.895  I  SerialService: 'ODRA-228': server holds 6 RFID(s) [1, 2, 3, 4, 5, 6]; taking the lowest free serial 7 (ODRA2280007)
+12-09 18:34:14.376 13290 13302 W System  : A resource failed to call CursorWindow.close. 
+12-09 18:34:14.376 13290 13302 W System  : A resource failed to call AbstractCursor.close. 
+12-09 18:34:14.377 13290 13302 W System  : A resource failed to call CursorWindow.close. 
+12-09 18:34:14.377 13290 13302 W System  : A resource failed to call AbstractCursor.close. 
+2026-12-09 18:34:14.583  I  Registration: Upload accepted for ODRA2280007: HTTP 200 {"updated":1,"tags":[{"id":11569,"epc":"ODRA2280007","itemCode":"ODRA-228","serialNo":7}]}
+2026-12-09 18:34:14.684  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-09 18:34:14.878  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-09 18:34:14.881  I  Registration: Uploaded 1 tag(s); 2 still pending
+2026-12-09 18:34:20.366  I  SerialService: 'ODRA-228': server holds 7 RFID(s) [1, 2, 3, 4, 5, 6, 7]; taking the lowest free serial 8 (ODRA2280008)
+2026-12-09 18:34:21.237  I  Registration: Upload accepted for ODRA2280008: HTTP 200 {"updated":1,"tags":[{"id":11570,"epc":"ODRA2280008","itemCode":"ODRA-228","serialNo":8}]}
+2026-12-09 18:34:21.337  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-09 18:34:21.439  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-09 18:34:21.441  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-09 18:34:27.213 13290 13302 W System  : A resource failed to call CursorWindow.close. 
+12-09 18:34:27.214 13290 13302 W System  : A resource failed to call AbstractCursor.close. 
+2026-12-09 18:34:54.019  I  SerialService: 'ODRA-2035': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-2035 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:34:54.255  I  SerialService: 'ODRA-2035': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-2035&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:34:54.426  I  SerialService: 'ODRA-2035': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-2035&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:34:54.648  I  SerialService: 'ODRA-2035': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-2035&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:34:54.677  I  SerialService: 'ODRA-2035': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-09 18:34:54.678  I  SerialService: 'ODRA-2035': server holds 0 RFID(s); taking the lowest free serial 1 (ODRA20350001)
+2026-12-09 18:34:56.680  I  SerialService: 'ODRA-2035': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-2035 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:34:56.849  I  SerialService: 'ODRA-2035': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-2035&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:34:57.029  I  SerialService: 'ODRA-2035': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-2035&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:34:57.209  I  SerialService: 'ODRA-2035': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-2035&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:34:57.244  I  SerialService: 'ODRA-2035': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-09 18:34:57.245  I  SerialService: 'ODRA-2035': server holds 0 RFID(s); taking the lowest free serial 1 (ODRA20350001)
+2026-12-09 18:34:59.121  I  Registration: Upload accepted for ODRA20350001: HTTP 200 {"updated":1,"tags":[{"id":11571,"epc":"ODRA20350001","itemCode":"ODRA-2035","serialNo":1}]}
+2026-12-09 18:34:59.224  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-09 18:34:59.351  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-09 18:34:59.353  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-09 18:35:13.079 13290 13320 W Parcel  : Expecting binder but got null!
+12-09 18:35:16.499 13290 13302 W System  : A resource failed to call CursorWindow.close. 
+12-09 18:35:16.500 13290 13302 W System  : A resource failed to call AbstractCursor.close. 
+12-09 18:35:16.500 13290 13302 W System  : A resource failed to call CursorWindow.close. 
+12-09 18:35:16.501 13290 13302 W System  : A resource failed to call AbstractCursor.close. 
+2026-12-09 18:35:16.987  I  SerialService: 'ODRA-380': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-380 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:35:17.163  I  SerialService: 'ODRA-380': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-380&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:35:17.342  I  SerialService: 'ODRA-380': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-380&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:35:17.562  I  SerialService: 'ODRA-380': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-380&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:35:17.592  I  SerialService: 'ODRA-380': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-09 18:35:17.594  I  SerialService: 'ODRA-380': server holds 0 RFID(s); taking the lowest free serial 1 (ODRA3800001)
+2026-12-09 18:35:21.835  I  ProductSync: unmapped for location 1 needed 7 page(s): 1339 row(s), server reported 1339
+2026-12-09 18:35:22.129  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-09 18:35:22.385  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+12-09 18:35:38.280 13290 13320 W Parcel  : Expecting binder but got null!
+2026-12-09 18:35:38.426  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-09 18:35:38.651  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-09 18:35:40.980  I  SerialService: 'ODRA-380': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-380 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+12-09 18:35:41.036 13290 13302 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-09 18:35:41.036 13290 13302 W System  : A resource failed to call SQLiteConnection.close. 
+12-09 18:35:41.036 13290 13302 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-09 18:35:41.036 13290 13302 W System  : A resource failed to call close. 
+12-09 18:35:41.037 13290 13302 W System  : A resource failed to call CursorWindow.close. 
+12-09 18:35:41.037 13290 13302 W System  : A resource failed to call AbstractCursor.close. 
+12-09 18:35:41.037 13290 13302 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-09 18:35:41.037 13290 13302 W System  : A resource failed to call SQLiteConnection.close. 
+12-09 18:35:41.038 13290 13302 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-09 18:35:41.038 13290 13302 W System  : A resource failed to call close. 
+2026-12-09 18:35:41.157  I  SerialService: 'ODRA-380': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-380&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:35:41.348  I  SerialService: 'ODRA-380': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-380&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:35:41.548  I  SerialService: 'ODRA-380': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-380&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:35:41.577  I  SerialService: 'ODRA-380': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-09 18:35:41.579  I  SerialService: 'ODRA-380': server holds 0 RFID(s); taking the lowest free serial 1 (ODRA3800001)
+2026-12-09 18:35:43.488  I  SerialService: 'ODRA-380': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-380 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:35:43.685  I  SerialService: 'ODRA-380': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-380&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:35:43.842  I  SerialService: 'ODRA-380': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-380&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:35:44.019  I  SerialService: 'ODRA-380': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-380&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:35:44.044  I  SerialService: 'ODRA-380': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-09 18:35:44.045  I  SerialService: 'ODRA-380': server holds 0 RFID(s); taking the lowest free serial 1 (ODRA3800001)
+2026-12-09 18:35:44.575  I  Registration: Upload accepted for ODRA3800001: HTTP 200 {"updated":1,"tags":[{"id":11572,"epc":"ODRA3800001","itemCode":"ODRA-380","serialNo":1}]}
+2026-12-09 18:35:44.667  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-09 18:35:45.080  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-09 18:35:45.083  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-09 18:35:59.529 13290 13302 W System  : A resource failed to call CursorWindow.close. 
+12-09 18:35:59.529 13290 13302 W System  : A resource failed to call AbstractCursor.close. 
+12-09 18:35:59.529 13290 13302 W System  : A resource failed to call CursorWindow.close. 
+12-09 18:35:59.529 13290 13302 W System  : A resource failed to call AbstractCursor.close. 
+12-09 18:36:23.828 13290 13302 W System  : A resource failed to call close. 
+12-09 18:36:23.828 13290 13302 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-09 18:36:23.828 13290 13302 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-09 18:36:23.828 13290 13302 W System  : A resource failed to call SQLiteConnection.close. 
+12-09 18:36:23.834 13290 13302 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-09 18:36:23.834 13290 13302 W System  : A resource failed to call SQLiteConnection.close. 
+12-09 18:36:23.834 13290 13302 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-09 18:36:23.834 13290 13302 W System  : A resource failed to call close. 
+2026-12-09 18:37:51.223  I  SerialService: 'ODRA-380': server holds 1 RFID(s) [1]; taking the lowest free serial 2 (ODRA3800002)
+12-09 18:37:51.624 13290 13302 W System  : A resource failed to call CursorWindow.close. 
+12-09 18:37:51.624 13290 13302 W System  : A resource failed to call AbstractCursor.close. 
+2026-12-09 18:37:51.739  I  Registration: Upload accepted for ODRA3800002: HTTP 200 {"updated":1,"tags":[{"id":11573,"epc":"ODRA3800002","itemCode":"ODRA-380","serialNo":2}]}
+2026-12-09 18:37:51.840  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-09 18:37:51.975  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-09 18:37:51.978  I  Registration: Uploaded 1 tag(s); 2 still pending
+2026-12-09 18:38:05.374  I  SerialService: 'ODRA-380': server holds 2 RFID(s) [1, 2]; taking the lowest free serial 3 (ODRA3800003)
+2026-12-09 18:38:06.216  I  Registration: Upload accepted for ODRA3800003: HTTP 200 {"updated":1,"tags":[{"id":11574,"epc":"ODRA3800003","itemCode":"ODRA-380","serialNo":3}]}
+2026-12-09 18:38:06.314  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-09 18:38:06.489  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-09 18:38:06.492  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-09 18:38:07.206 13290 13302 W System  : A resource failed to call CursorWindow.close. 
+12-09 18:38:07.206 13290 13302 W System  : A resource failed to call AbstractCursor.close. 
+2026-12-09 18:38:19.245  I  SerialService: 'ODRA-380': server holds 3 RFID(s) [1, 2, 3]; taking the lowest free serial 4 (ODRA3800004)
+2026-12-09 18:38:20.012  I  Registration: Upload accepted for ODRA3800004: HTTP 200 {"updated":1,"tags":[{"id":11575,"epc":"ODRA3800004","itemCode":"ODRA-380","serialNo":4}]}
+2026-12-09 18:38:20.142  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-09 18:38:20.243  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-09 18:38:20.246  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-09 18:38:24.207 13290 13302 W System  : A resource failed to call CursorWindow.close. 
+12-09 18:38:24.207 13290 13302 W System  : A resource failed to call AbstractCursor.close. 
+2026-12-09 18:38:58.264  I  SerialService: 'ODRA-380': server holds 4 RFID(s) [1, 2, 3, 4]; taking the lowest free serial 5 (ODRA3800005)
+2026-12-09 18:39:00.263  I  Registration: Upload accepted for ODRA3800005: HTTP 200 {"updated":1,"tags":[{"id":11576,"epc":"ODRA3800005","itemCode":"ODRA-380","serialNo":5}]}
+2026-12-09 18:39:00.358  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-09 18:39:00.446  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-09 18:39:00.449  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-09 18:39:05.551 13290 13302 W System  : A resource failed to call CursorWindow.close. 
+12-09 18:39:05.551 13290 13302 W System  : A resource failed to call AbstractCursor.close. 
+2026-12-09 18:39:09.733  I  SerialService: 'ODRA-380': server holds 5 RFID(s) [1, 2, 3, 4, 5]; taking the lowest free serial 6 (ODRA3800006)
+2026-12-09 18:39:10.487  I  Registration: Upload accepted for ODRA3800006: HTTP 200 {"updated":1,"tags":[{"id":11577,"epc":"ODRA3800006","itemCode":"ODRA-380","serialNo":6}]}
+2026-12-09 18:39:10.576  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-09 18:39:10.728  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-09 18:39:10.731  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-09 18:39:25.594 13290 13302 W System  : A resource failed to call CursorWindow.close. 
+12-09 18:39:25.595 13290 13302 W System  : A resource failed to call AbstractCursor.close. 
+2026-12-09 18:39:31.201  I  SerialService: 'ODRA-180': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-180 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:39:31.387  I  SerialService: 'ODRA-180': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-180&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:39:31.567  I  SerialService: 'ODRA-180': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-180&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:39:31.740  I  SerialService: 'ODRA-180': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-180&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:39:31.762  I  SerialService: 'ODRA-180': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-09 18:39:31.763  I  SerialService: 'ODRA-180': server holds 0 RFID(s); taking the lowest free serial 1 (ODRA1800001)
+2026-12-09 18:39:32.972  I  SerialService: 'ODRA-180': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-180 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:39:33.141  I  SerialService: 'ODRA-180': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-180&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:39:33.388  I  SerialService: 'ODRA-180': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-180&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:39:33.586  I  SerialService: 'ODRA-180': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-180&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:39:33.620  I  SerialService: 'ODRA-180': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-09 18:39:33.622  I  SerialService: 'ODRA-180': server holds 0 RFID(s); taking the lowest free serial 1 (ODRA1800001)
+2026-12-09 18:39:34.407  I  Registration: Upload accepted for ODRA1800001: HTTP 200 {"updated":1,"tags":[{"id":11578,"epc":"ODRA1800001","itemCode":"ODRA-180","serialNo":1}]}
+2026-12-09 18:39:34.494  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-09 18:39:34.579  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-09 18:39:34.582  I  Registration: Uploaded 1 tag(s); 2 still pending
+2026-12-09 18:39:47.027  I  SerialService: 'ODRA-180': server holds 1 RFID(s) [1]; taking the lowest free serial 2 (ODRA1800002)
+2026-12-09 18:39:47.620  I  Registration: Upload accepted for ODRA1800002: HTTP 200 {"updated":1,"tags":[{"id":11579,"epc":"ODRA1800002","itemCode":"ODRA-180","serialNo":2}]}
+2026-12-09 18:39:47.766  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-09 18:39:47.918  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-09 18:39:47.921  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-09 18:40:06.789 13290 13302 W System  : A resource failed to call CursorWindow.close. 
+12-09 18:40:06.789 13290 13302 W System  : A resource failed to call AbstractCursor.close. 
+12-09 18:40:06.795 13290 13302 W System  : A resource failed to call CursorWindow.close. 
+12-09 18:40:06.795 13290 13302 W System  : A resource failed to call AbstractCursor.close. 
+12-09 18:40:06.796 13290 13302 W System  : A resource failed to call CursorWindow.close. 
+12-09 18:40:06.796 13290 13302 W System  : A resource failed to call AbstractCursor.close. 
+12-09 18:40:06.796 13290 13302 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-09 18:40:06.796 13290 13302 W System  : A resource failed to call SQLiteConnection.close. 
+12-09 18:40:06.797 13290 13302 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-09 18:40:06.797 13290 13302 W System  : A resource failed to call close. 
+2026-12-09 18:40:09.475  I  SerialService: 'ODRA-180': server holds 2 RFID(s) [1, 2]; taking the lowest free serial 3 (ODRA1800003)
+2026-12-09 18:40:10.129  I  Registration: Upload accepted for ODRA1800003: HTTP 200 {"updated":1,"tags":[{"id":11580,"epc":"ODRA1800003","itemCode":"ODRA-180","serialNo":3}]}
+2026-12-09 18:40:10.293  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-09 18:40:10.571  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-09 18:40:10.574  I  Registration: Uploaded 1 tag(s); 2 still pending
+2026-12-09 18:40:18.143  I  SerialService: 'ODRA-180': server holds 3 RFID(s) [1, 2, 3]; taking the lowest free serial 4 (ODRA1800004)
+2026-12-09 18:40:19.023  I  Registration: Upload accepted for ODRA1800004: HTTP 200 {"updated":1,"tags":[{"id":11581,"epc":"ODRA1800004","itemCode":"ODRA-180","serialNo":4}]}
+2026-12-09 18:40:19.104  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-09 18:40:19.208  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-09 18:40:19.211  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-09 18:40:22.162 13290 13302 W System  : A resource failed to call CursorWindow.close. 
+12-09 18:40:22.162 13290 13302 W System  : A resource failed to call AbstractCursor.close. 
+12-09 18:40:22.164 13290 13302 W System  : A resource failed to call CursorWindow.close. 
+12-09 18:40:22.165 13290 13302 W System  : A resource failed to call AbstractCursor.close. 
+2026-12-09 18:40:28.171  I  SerialService: 'ODRA-2597': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-2597 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:40:28.370  I  SerialService: 'ODRA-2597': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-2597&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:40:28.531  I  SerialService: 'ODRA-2597': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-2597&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:40:28.708  I  SerialService: 'ODRA-2597': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-2597&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:40:28.736  I  SerialService: 'ODRA-2597': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-09 18:40:28.737  I  SerialService: 'ODRA-2597': server holds 0 RFID(s); taking the lowest free serial 1 (ODRA25970001)
+2026-12-09 18:40:33.835  I  SerialService: 'ODRA-2597': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-2597 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:40:34.109  I  SerialService: 'ODRA-2597': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-2597&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:40:34.291  I  SerialService: 'ODRA-2597': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-2597&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:40:34.526  I  SerialService: 'ODRA-2597': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-2597&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:40:34.560  I  SerialService: 'ODRA-2597': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-09 18:40:34.562  I  SerialService: 'ODRA-2597': server holds 0 RFID(s); taking the lowest free serial 1 (ODRA25970001)
+2026-12-09 18:40:35.312  I  Registration: Upload accepted for ODRA25970001: HTTP 200 {"updated":1,"tags":[{"id":11582,"epc":"ODRA25970001","itemCode":"ODRA-2597","serialNo":1}]}
+2026-12-09 18:40:35.400  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-09 18:40:35.503  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-09 18:40:35.507  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-09 18:40:39.360 13290 13302 W System  : A resource failed to call CursorWindow.close. 
+12-09 18:40:39.361 13290 13302 W System  : A resource failed to call AbstractCursor.close. 
+12-09 18:40:39.363 13290 13302 W System  : A resource failed to call CursorWindow.close. 
+12-09 18:40:39.363 13290 13302 W System  : A resource failed to call AbstractCursor.close. 
+2026-12-09 18:40:45.142  I  SerialService: 'ODRA-2597': server holds 1 RFID(s) [1]; taking the lowest free serial 2 (ODRA25970002)
+2026-12-09 18:40:45.691  I  Registration: Upload accepted for ODRA25970002: HTTP 200 {"updated":1,"tags":[{"id":11583,"epc":"ODRA25970002","itemCode":"ODRA-2597","serialNo":2}]}
+2026-12-09 18:40:45.871  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-09 18:40:46.064  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-09 18:40:46.067  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-09 18:41:00.865 13290 13302 W System  : A resource failed to call CursorWindow.close. 
+12-09 18:41:00.865 13290 13302 W System  : A resource failed to call AbstractCursor.close. 
+2026-12-09 18:41:03.807  I  SerialService: 'ODRA-2630': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-2630 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:41:04.038  I  SerialService: 'ODRA-2630': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-2630&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:41:04.197  I  SerialService: 'ODRA-2630': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-2630&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:41:04.367  I  SerialService: 'ODRA-2630': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-2630&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:41:04.391  I  SerialService: 'ODRA-2630': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-09 18:41:04.393  I  SerialService: 'ODRA-2630': server holds 0 RFID(s); taking the lowest free serial 1 (ODRA26300001)
+2026-12-09 18:41:05.709  I  SerialService: 'ODRA-2630': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-2630 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:41:05.880  I  SerialService: 'ODRA-2630': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-2630&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:41:06.055  I  SerialService: 'ODRA-2630': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-2630&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:41:06.234  I  SerialService: 'ODRA-2630': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-2630&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:41:06.262  I  SerialService: 'ODRA-2630': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-09 18:41:06.263  I  SerialService: 'ODRA-2630': server holds 0 RFID(s); taking the lowest free serial 1 (ODRA26300001)
+2026-12-09 18:41:07.158  I  Registration: Upload accepted for ODRA26300001: HTTP 200 {"updated":1,"tags":[{"id":11584,"epc":"ODRA26300001","itemCode":"ODRA-2630","serialNo":1}]}
+2026-12-09 18:41:07.263  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-09 18:41:07.416  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-09 18:41:07.417  I  Registration: Uploaded 1 tag(s); 2 still pending
+2026-12-09 18:41:14.577  I  SerialService: 'ODRA-2630': server holds 1 RFID(s) [1]; taking the lowest free serial 2 (ODRA26300002)
+2026-12-09 18:41:15.249  I  Registration: Upload accepted for ODRA26300002: HTTP 200 {"updated":1,"tags":[{"id":11585,"epc":"ODRA26300002","itemCode":"ODRA-2630","serialNo":2}]}
+2026-12-09 18:41:15.350  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-09 18:41:15.470  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-09 18:41:15.473  I  Registration: Uploaded 1 tag(s); 2 still pending
+2026-12-09 18:41:21.706  I  SerialService: 'ODRA-2630': server holds 2 RFID(s) [1, 2]; taking the lowest free serial 3 (ODRA26300003)
+2026-12-09 18:41:22.314  I  Registration: Upload accepted for ODRA26300003: HTTP 200 {"updated":1,"tags":[{"id":11586,"epc":"ODRA26300003","itemCode":"ODRA-2630","serialNo":3}]}
+2026-12-09 18:41:22.536  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-09 18:41:22.657  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-09 18:41:22.659  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-09 18:41:41.765 13290 13302 W System  : A resource failed to call CursorWindow.close. 
+12-09 18:41:41.766 13290 13302 W System  : A resource failed to call AbstractCursor.close. 
+12-09 18:41:41.767 13290 13302 W System  : A resource failed to call CursorWindow.close. 
+12-09 18:41:41.767 13290 13302 W System  : A resource failed to call AbstractCursor.close. 
+12-09 18:41:41.768 13290 13302 W System  : A resource failed to call CursorWindow.close. 
+12-09 18:41:41.768 13290 13302 W System  : A resource failed to call AbstractCursor.close. 
+12-09 18:41:41.768 13290 13302 W System  : A resource failed to call CursorWindow.close. 
+12-09 18:41:41.768 13290 13302 W System  : A resource failed to call AbstractCursor.close. 
+12-09 18:41:41.768 13290 13302 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-09 18:41:41.768 13290 13302 W System  : A resource failed to call SQLiteConnection.close. 
+12-09 18:41:41.769 13290 13302 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-09 18:41:41.769 13290 13302 W System  : A resource failed to call close. 
+2026-12-09 18:41:53.139  I  SerialService: 'ODRA-276': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-276 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:41:53.317  I  SerialService: 'ODRA-276': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-276&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:41:53.623  I  SerialService: 'ODRA-276': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-276&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:41:53.933  I  SerialService: 'ODRA-276': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-276&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:41:53.953  I  SerialService: 'ODRA-276': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-09 18:41:53.955  I  SerialService: 'ODRA-276': server holds 0 RFID(s); taking the lowest free serial 1 (ODRA2760001)
+2026-12-09 18:41:57.745  I  SerialService: 'ODRA-276': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-276 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:41:57.944  I  SerialService: 'ODRA-276': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-276&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:41:58.169  I  SerialService: 'ODRA-276': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-276&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:41:58.344  I  SerialService: 'ODRA-276': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-276&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:41:58.375  I  SerialService: 'ODRA-276': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-09 18:41:58.376  I  SerialService: 'ODRA-276': server holds 0 RFID(s); taking the lowest free serial 1 (ODRA2760001)
+2026-12-09 18:41:58.969  I  Registration: Upload accepted for ODRA2760001: HTTP 200 {"updated":1,"tags":[{"id":11587,"epc":"ODRA2760001","itemCode":"ODRA-276","serialNo":1}]}
+2026-12-09 18:41:59.069  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-09 18:41:59.166  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-09 18:41:59.169  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-09 18:42:01.472 13290 13302 W System  : A resource failed to call CursorWindow.close. 
+12-09 18:42:01.472 13290 13302 W System  : A resource failed to call AbstractCursor.close. 
+12-09 18:42:01.472 13290 13302 W System  : A resource failed to call CursorWindow.close. 
+12-09 18:42:01.472 13290 13302 W System  : A resource failed to call AbstractCursor.close. 
+2026-12-09 18:42:17.475  I  SerialService: 'ODRA-276': server holds 1 RFID(s) [1]; taking the lowest free serial 2 (ODRA2760002)
+2026-12-09 18:42:18.014  I  Registration: Upload accepted for ODRA2760002: HTTP 200 {"updated":1,"tags":[{"id":11588,"epc":"ODRA2760002","itemCode":"ODRA-276","serialNo":2}]}
+2026-12-09 18:42:18.162  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-09 18:42:18.256  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-09 18:42:18.260  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-09 18:42:22.049 13290 13302 W System  : A resource failed to call CursorWindow.close. 
+12-09 18:42:22.049 13290 13302 W System  : A resource failed to call AbstractCursor.close. 
+2026-12-09 18:42:36.036  I  SerialService: 'ODRA-5150': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-5150 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:42:36.900  I  SerialService: 'ODRA-5150': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-5150&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:42:37.393  I  SerialService: 'ODRA-5150': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-5150&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:42:37.577  I  SerialService: 'ODRA-5150': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-5150&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:42:37.608  I  SerialService: 'ODRA-5150': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-09 18:42:37.609  I  SerialService: 'ODRA-5150': server holds 0 RFID(s); taking the lowest free serial 1 (ODRA51500001)
+2026-12-09 18:42:39.840  I  SerialService: 'ODRA-5150': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-5150 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:42:40.004  I  SerialService: 'ODRA-5150': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-5150&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:42:40.226  I  SerialService: 'ODRA-5150': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-5150&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:42:40.434  I  SerialService: 'ODRA-5150': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-5150&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:42:40.472  I  SerialService: 'ODRA-5150': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-09 18:42:40.473  I  SerialService: 'ODRA-5150': server holds 0 RFID(s); taking the lowest free serial 1 (ODRA51500001)
+2026-12-09 18:42:41.141  I  Registration: Upload accepted for ODRA51500001: HTTP 200 {"updated":1,"tags":[{"id":11589,"epc":"ODRA51500001","itemCode":"ODRA-5150","serialNo":1}]}
+2026-12-09 18:42:41.249  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-09 18:42:41.359  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-09 18:42:41.362  I  Registration: Uploaded 1 tag(s); 2 still pending
+2026-12-09 18:42:54.315  I  SerialService: 'ODRA-5150': server holds 1 RFID(s) [1]; taking the lowest free serial 2 (ODRA51500002)
+12-09 18:42:54.788 13290 13302 W System  : A resource failed to call CursorWindow.close. 
+12-09 18:42:54.788 13290 13302 W System  : A resource failed to call AbstractCursor.close. 
+12-09 18:42:54.789 13290 13302 W System  : A resource failed to call CursorWindow.close. 
+12-09 18:42:54.789 13290 13302 W System  : A resource failed to call AbstractCursor.close. 
+12-09 18:42:54.789 13290 13302 W System  : A resource failed to call CursorWindow.close. 
+12-09 18:42:54.789 13290 13302 W System  : A resource failed to call AbstractCursor.close. 
+2026-12-09 18:42:54.914  I  Registration: Upload accepted for ODRA51500002: HTTP 200 {"updated":1,"tags":[{"id":11590,"epc":"ODRA51500002","itemCode":"ODRA-5150","serialNo":2}]}
+2026-12-09 18:42:55.100  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-09 18:42:55.198  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-09 18:42:55.201  I  Registration: Uploaded 1 tag(s); 2 still pending
+2026-12-09 18:43:03.709  I  SerialService: 'ODRA-377': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-377 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:43:03.899  I  SerialService: 'ODRA-377': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-377&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:43:04.065  I  SerialService: 'ODRA-377': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-377&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:43:04.225  I  SerialService: 'ODRA-377': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-377&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:43:04.251  I  SerialService: 'ODRA-377': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-09 18:43:04.252  I  SerialService: 'ODRA-377': server holds 0 RFID(s); taking the lowest free serial 1 (ODRA3770001)
+2026-12-09 18:43:06.283  I  SerialService: 'ODRA-377': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-377 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:43:06.583  I  SerialService: 'ODRA-377': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-377&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:43:06.759  I  SerialService: 'ODRA-377': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-377&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:43:06.925  I  SerialService: 'ODRA-377': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-377&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:43:06.957  I  SerialService: 'ODRA-377': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-09 18:43:06.958  I  SerialService: 'ODRA-377': server holds 0 RFID(s); taking the lowest free serial 1 (ODRA3770001)
+2026-12-09 18:43:08.171  I  Registration: Upload accepted for ODRA3770001: HTTP 200 {"updated":1,"tags":[{"id":11591,"epc":"ODRA3770001","itemCode":"ODRA-377","serialNo":1}]}
+2026-12-09 18:43:08.273  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-09 18:43:08.370  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-09 18:43:08.373  I  Registration: Uploaded 1 tag(s); 2 still pending
+2026-12-09 18:43:17.618  I  SerialService: 'ODRA-377': server holds 1 RFID(s) [1]; taking the lowest free serial 2 (ODRA3770002)
+2026-12-09 18:43:18.406  I  Registration: Upload accepted for ODRA3770002: HTTP 200 {"updated":1,"tags":[{"id":11592,"epc":"ODRA3770002","itemCode":"ODRA-377","serialNo":2}]}
+2026-12-09 18:43:18.534  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-09 18:43:18.634  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-09 18:43:18.637  I  Registration: Uploaded 1 tag(s); 2 still pending
+2026-12-09 18:43:27.731  I  SerialService: 'ODRA-377': server holds 2 RFID(s) [1, 2]; taking the lowest free serial 3 (ODRA3770003)
+2026-12-09 18:43:28.574  I  Registration: Upload accepted for ODRA3770003: HTTP 200 {"updated":1,"tags":[{"id":11593,"epc":"ODRA3770003","itemCode":"ODRA-377","serialNo":3}]}
+2026-12-09 18:43:28.728  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-09 18:43:28.883  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-09 18:43:28.886  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-09 18:43:31.647 13290 13302 W System  : A resource failed to call CursorWindow.close. 
+12-09 18:43:31.647 13290 13302 W System  : A resource failed to call AbstractCursor.close. 
+12-09 18:43:31.652 13290 13302 W System  : A resource failed to call CursorWindow.close. 
+12-09 18:43:31.652 13290 13302 W System  : A resource failed to call AbstractCursor.close. 
+12-09 18:43:31.656 13290 13302 W System  : A resource failed to call CursorWindow.close. 
+12-09 18:43:31.656 13290 13302 W System  : A resource failed to call AbstractCursor.close. 
+12-09 18:43:31.656 13290 13302 W System  : A resource failed to call CursorWindow.close. 
+12-09 18:43:31.656 13290 13302 W System  : A resource failed to call AbstractCursor.close. 
+12-09 18:43:31.657 13290 13302 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-09 18:43:31.657 13290 13302 W System  : A resource failed to call SQLiteConnection.close. 
+12-09 18:43:31.658 13290 13302 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-09 18:43:31.658 13290 13302 W System  : A resource failed to call close. 
+2026-12-09 18:44:21.243  I  SerialService: 'ODRA-658': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-658 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:44:21.413  I  SerialService: 'ODRA-658': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-658&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:44:21.815  I  SerialService: 'ODRA-658': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-658&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:44:22.005  I  SerialService: 'ODRA-658': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-658&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:44:22.038  I  SerialService: 'ODRA-658': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-09 18:44:22.039  I  SerialService: 'ODRA-658': server holds 0 RFID(s); taking the lowest free serial 1 (ODRA6580001)
+2026-12-09 18:44:22.981  I  SerialService: 'ODRA-658': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-658 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:44:23.137  I  SerialService: 'ODRA-658': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-658&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:44:23.350  I  SerialService: 'ODRA-658': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-658&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:44:23.533  I  SerialService: 'ODRA-658': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-658&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:44:23.569  I  SerialService: 'ODRA-658': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-09 18:44:23.571  I  SerialService: 'ODRA-658': server holds 0 RFID(s); taking the lowest free serial 1 (ODRA6580001)
+2026-12-09 18:44:24.203  I  Registration: Upload accepted for ODRA6580001: HTTP 200 {"updated":1,"tags":[{"id":11594,"epc":"ODRA6580001","itemCode":"ODRA-658","serialNo":1}]}
+2026-12-09 18:44:24.289  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-09 18:44:24.383  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-09 18:44:24.386  I  Registration: Uploaded 1 tag(s); 2 still pending
+2026-12-09 18:44:33.350  I  SerialService: 'ODRA-658': server holds 1 RFID(s) [1]; taking the lowest free serial 2 (ODRA6580002)
+2026-12-09 18:44:33.915  I  Registration: Upload accepted for ODRA6580002: HTTP 200 {"updated":1,"tags":[{"id":11595,"epc":"ODRA6580002","itemCode":"ODRA-658","serialNo":2}]}
+2026-12-09 18:44:34.187  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-09 18:44:34.370  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-09 18:44:34.374  I  Registration: Uploaded 1 tag(s); 2 still pending
+2026-12-09 18:44:40.632  I  SerialService: 'ODRA-658': server holds 2 RFID(s) [1, 2]; taking the lowest free serial 3 (ODRA6580003)
+2026-12-09 18:44:45.034  I  Registration: Upload accepted for ODRA6580003: HTTP 200 {"updated":1,"tags":[{"id":11596,"epc":"ODRA6580003","itemCode":"ODRA-658","serialNo":3}]}
+2026-12-09 18:44:45.131  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-09 18:44:45.345  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-09 18:44:45.348  I  Registration: Uploaded 1 tag(s); 2 still pending
+2026-12-09 18:44:57.750  I  SerialService: 'ODRA-655': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-655 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:44:57.919  I  SerialService: 'ODRA-655': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-655&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:44:58.081  I  SerialService: 'ODRA-655': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-655&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:44:58.301  I  SerialService: 'ODRA-655': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-655&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:44:58.329  I  SerialService: 'ODRA-655': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-09 18:44:58.330  I  SerialService: 'ODRA-655': server holds 0 RFID(s); taking the lowest free serial 1 (ODRA6550001)
+2026-12-09 18:45:03.634  I  SerialService: 'ODRA-655': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-655 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:45:03.794  I  SerialService: 'ODRA-655': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-655&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:45:04.049  I  SerialService: 'ODRA-655': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-655&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:45:04.251  I  SerialService: 'ODRA-655': GET http://164.52.223.163:4636/api/device/products/mapped?search=ODRA-655&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-09 18:45:04.280  I  SerialService: 'ODRA-655': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-09 18:45:04.282  I  SerialService: 'ODRA-655': server holds 0 RFID(s); taking the lowest free serial 1 (ODRA6550001)
+2026-12-09 18:45:05.091  I  Registration: Upload accepted for ODRA6550001: HTTP 200 {"updated":1,"tags":[{"id":11597,"epc":"ODRA6550001","itemCode":"ODRA-655","serialNo":1}]}
+2026-12-09 18:45:05.208  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+12-09 18:45:05.242 13290 13302 W System  : A resource failed to call CursorWindow.close. 
+12-09 18:45:05.242 13290 13302 W System  : A resource failed to call AbstractCursor.close. 
+12-09 18:45:05.245 13290 13302 W System  : A resource failed to call CursorWindow.close. 
+12-09 18:45:05.245 13290 13302 W System  : A resource failed to call AbstractCursor.close. 
+12-09 18:45:05.250 13290 13302 W System  : A resource failed to call CursorWindow.close. 
+12-09 18:45:05.250 13290 13302 W System  : A resource failed to call AbstractCursor.close. 
+12-09 18:45:05.252 13290 13302 W System  : A resource failed to call CursorWindow.close. 
+12-09 18:45:05.252 13290 13302 W System  : A resource failed to call AbstractCursor.close. 
+12-09 18:45:05.255 13290 13302 W System  : A resource failed to call CursorWindow.close. 
+12-09 18:45:05.255 13290 13302 W System  : A resource failed to call AbstractCursor.close. 
+12-09 18:45:05.255 13290 13302 W System  : A resource failed to call CursorWindow.close. 
+12-09 18:45:05.255 13290 13302 W System  : A resource failed to call AbstractCursor.close. 
+12-09 18:45:05.255 13290 13302 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-09 18:45:05.255 13290 13302 W System  : A resource failed to call SQLiteConnection.close. 
+12-09 18:45:05.256 13290 13302 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-09 18:45:05.256 13290 13302 W System  : A resource failed to call close. 
+2026-12-09 18:45:05.360  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-09 18:45:05.363  I  Registration: Uploaded 1 tag(s); 2 still pending
+2026-12-09 18:45:12.576  I  SerialService: 'ODRA-655': server holds 1 RFID(s) [1]; taking the lowest free serial 2 (ODRA6550002)
+2026-12-09 18:45:13.357  I  Registration: Upload accepted for ODRA6550002: HTTP 200 {"updated":1,"tags":[{"id":11598,"epc":"ODRA6550002","itemCode":"ODRA-655","serialNo":2}]}
+2026-12-09 18:45:13.509  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-09 18:45:13.600  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-09 18:45:13.603  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-09 18:45:27.262 13290 13302 W System  : A resource failed to call CursorWindow.close. 
+12-09 18:45:27.262 13290 13302 W System  : A resource failed to call AbstractCursor.close. 
