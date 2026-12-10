@@ -1,0 +1,170 @@
+# pushed 2026-12-10 18:34:31.686 (backgrounded)
+# app=2.3 (build 14) device=Newland NLS-MT93 display=MT93-GL_V2.10.010_113007 android=13 (sdk 33) server=http://164.52.223.163:4636 location=TITLI FASHIONS SURAT
+# bytes 12066..33482
+
+2026-12-10 18:27:29.785  I  SerialService: 'IC-11093': server holds 2 RFID(s) [1, 2]; taking the lowest free serial 3 (IC110930003)
+2026-12-10 18:27:30.526  I  Registration: Upload accepted for IC110930003: HTTP 200 {"updated":1,"tags":[{"id":11769,"epc":"IC110930003","itemCode":"IC-11093","serialNo":3}]}
+2026-12-10 18:27:30.696  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-10 18:27:30.899  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-10 18:27:30.901  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-10 18:27:42.273 31551 31563 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-10 18:27:42.273 31551 31563 W System  : A resource failed to call SQLiteConnection.close. 
+12-10 18:27:42.274 31551 31563 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-10 18:27:42.275 31551 31563 W System  : A resource failed to call close. 
+2026-12-10 18:28:40.696  I  UhfSession: UHF reader powered down: app moved to the background
+12-10 18:29:22.747 31551 31551 E SurfaceSyncer: Failed to find sync for id=0
+12-10 18:29:22.747 31551 31551 E SurfaceSyncer: Failed to find sync for id=1
+12-10 18:29:22.747 31551 31551 E SurfaceSyncer: Failed to find sync for id=2
+12-10 18:29:22.747 31551 31551 E SurfaceSyncer: Failed to find sync for id=3
+2026-12-10 18:29:25.238  I  UhfSession: UHF reader powered up
+12-10 18:29:27.564 31551 31581 W Parcel  : Expecting binder but got null!
+12-10 18:29:32.808 31551 31581 W Parcel  : Expecting binder but got null!
+2026-12-10 18:29:39.968  I  SerialService: 'DEHI-VR-448': GET http://164.52.223.163:4636/api/device/products/mapped?search=DEHI-VR-448 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-10 18:29:40.170  I  SerialService: 'DEHI-VR-448': GET http://164.52.223.163:4636/api/device/products/mapped?search=DEHI-VR-448&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-10 18:29:40.361  I  SerialService: 'DEHI-VR-448': GET http://164.52.223.163:4636/api/device/products/mapped?search=DEHI-VR-448&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-10 18:29:40.579  I  SerialService: 'DEHI-VR-448': GET http://164.52.223.163:4636/api/device/products/mapped?search=DEHI-VR-448&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-10 18:29:40.599  I  SerialService: 'DEHI-VR-448': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-10 18:29:40.601  I  SerialService: 'DEHI-VR-448': server holds 0 RFID(s); taking the lowest free serial 1 (DEHIVR4480001)
+2026-12-10 18:29:44.104  I  SerialService: 'DEHI-VR-448': GET http://164.52.223.163:4636/api/device/products/mapped?search=DEHI-VR-448 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-10 18:29:44.302  I  SerialService: 'DEHI-VR-448': GET http://164.52.223.163:4636/api/device/products/mapped?search=DEHI-VR-448&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-10 18:29:44.506  I  SerialService: 'DEHI-VR-448': GET http://164.52.223.163:4636/api/device/products/mapped?search=DEHI-VR-448&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-10 18:29:44.776  I  SerialService: 'DEHI-VR-448': GET http://164.52.223.163:4636/api/device/products/mapped?search=DEHI-VR-448&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-10 18:29:44.804  I  SerialService: 'DEHI-VR-448': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-10 18:29:44.806  I  SerialService: 'DEHI-VR-448': server holds 0 RFID(s); taking the lowest free serial 1 (DEHIVR4480001)
+2026-12-10 18:29:45.669  I  Registration: Upload accepted for DEHIVR4480001: HTTP 200 {"updated":1,"tags":[{"id":11770,"epc":"DEHIVR4480001","itemCode":"DEHI-VR-448","serialNo":1}]}
+2026-12-10 18:29:45.817  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-10 18:29:45.968  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-10 18:29:45.970  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-10 18:29:53.126 31551 31563 W System  : A resource failed to call CursorWindow.close. 
+12-10 18:29:53.126 31551 31563 W System  : A resource failed to call AbstractCursor.close. 
+12-10 18:29:53.126 31551 31563 W System  : A resource failed to call CursorWindow.close. 
+12-10 18:29:53.126 31551 31563 W System  : A resource failed to call AbstractCursor.close. 
+12-10 18:30:17.771 31551 31581 W Parcel  : Expecting binder but got null!
+12-10 18:30:24.679 31551 31581 W Parcel  : Expecting binder but got null!
+12-10 18:30:25.140 31551 31563 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-10 18:30:25.140 31551 31563 W System  : A resource failed to call SQLiteConnection.close. 
+12-10 18:30:25.141 31551 31563 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-10 18:30:25.141 31551 31563 W System  : A resource failed to call close. 
+12-10 18:30:29.165 31551 31551 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+2026-12-10 18:30:29.608  I  SerialService: 'DEHI-VR-449': GET http://164.52.223.163:4636/api/device/products/mapped?search=DEHI-VR-449 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-10 18:30:29.792  I  SerialService: 'DEHI-VR-449': GET http://164.52.223.163:4636/api/device/products/mapped?search=DEHI-VR-449&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-10 18:30:30.078  I  SerialService: 'DEHI-VR-449': GET http://164.52.223.163:4636/api/device/products/mapped?search=DEHI-VR-449&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-10 18:30:30.286  I  SerialService: 'DEHI-VR-449': GET http://164.52.223.163:4636/api/device/products/mapped?search=DEHI-VR-449&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-10 18:30:30.317  I  SerialService: 'DEHI-VR-449': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-10 18:30:30.319  I  SerialService: 'DEHI-VR-449': server holds 0 RFID(s); taking the lowest free serial 1 (DEHIVR4490001)
+2026-12-10 18:30:33.200  I  SerialService: 'DEHI-VR-449': GET http://164.52.223.163:4636/api/device/products/mapped?search=DEHI-VR-449 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-10 18:30:33.377  I  SerialService: 'DEHI-VR-449': GET http://164.52.223.163:4636/api/device/products/mapped?search=DEHI-VR-449&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-10 18:30:33.597  I  SerialService: 'DEHI-VR-449': GET http://164.52.223.163:4636/api/device/products/mapped?search=DEHI-VR-449&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-10 18:30:33.820  I  SerialService: 'DEHI-VR-449': GET http://164.52.223.163:4636/api/device/products/mapped?search=DEHI-VR-449&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-10 18:30:33.852  I  SerialService: 'DEHI-VR-449': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-10 18:30:33.853  I  SerialService: 'DEHI-VR-449': server holds 0 RFID(s); taking the lowest free serial 1 (DEHIVR4490001)
+2026-12-10 18:30:34.678  I  Registration: Upload accepted for DEHIVR4490001: HTTP 200 {"updated":1,"tags":[{"id":11771,"epc":"DEHIVR4490001","itemCode":"DEHI-VR-449","serialNo":1}]}
+2026-12-10 18:30:34.779  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-10 18:30:34.886  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-10 18:30:34.889  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-10 18:30:40.005 31551 31563 W System  : A resource failed to call CursorWindow.close. 
+12-10 18:30:40.005 31551 31563 W System  : A resource failed to call AbstractCursor.close. 
+12-10 18:30:40.005 31551 31563 W System  : A resource failed to call CursorWindow.close. 
+12-10 18:30:40.005 31551 31563 W System  : A resource failed to call AbstractCursor.close. 
+12-10 18:31:16.373 31551 31581 W Parcel  : Expecting binder but got null!
+12-10 18:31:21.812 31551 31581 W Parcel  : Expecting binder but got null!
+2026-12-10 18:31:34.044  I  SerialService: 'DEHI-JQ-20': GET http://164.52.223.163:4636/api/device/products/mapped?search=DEHI-JQ-20 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-10 18:31:34.338  I  SerialService: 'DEHI-JQ-20': GET http://164.52.223.163:4636/api/device/products/mapped?search=DEHI-JQ-20&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-10 18:31:34.514  I  SerialService: 'DEHI-JQ-20': GET http://164.52.223.163:4636/api/device/products/mapped?search=DEHI-JQ-20&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-10 18:31:34.681  I  SerialService: 'DEHI-JQ-20': GET http://164.52.223.163:4636/api/device/products/mapped?search=DEHI-JQ-20&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-10 18:31:34.713  I  SerialService: 'DEHI-JQ-20': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-10 18:31:34.714  I  SerialService: 'DEHI-JQ-20': server holds 0 RFID(s); taking the lowest free serial 1 (DEHIJQ200001)
+2026-12-10 18:31:36.258  I  SerialService: 'DEHI-JQ-20': GET http://164.52.223.163:4636/api/device/products/mapped?search=DEHI-JQ-20 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-10 18:31:36.522  I  SerialService: 'DEHI-JQ-20': GET http://164.52.223.163:4636/api/device/products/mapped?search=DEHI-JQ-20&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-10 18:31:36.839  I  SerialService: 'DEHI-JQ-20': GET http://164.52.223.163:4636/api/device/products/mapped?search=DEHI-JQ-20&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-10 18:31:37.025  I  SerialService: 'DEHI-JQ-20': GET http://164.52.223.163:4636/api/device/products/mapped?search=DEHI-JQ-20&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-10 18:31:37.059  I  SerialService: 'DEHI-JQ-20': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-10 18:31:37.060  I  SerialService: 'DEHI-JQ-20': server holds 0 RFID(s); taking the lowest free serial 1 (DEHIJQ200001)
+2026-12-10 18:31:40.374  W  Registration: Write failed: Write Failed after 3 attempts. Keep tag close and try again.
+2026-12-10 18:31:42.599  I  SerialService: 'DEHI-JQ-20': GET http://164.52.223.163:4636/api/device/products/mapped?search=DEHI-JQ-20 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-10 18:31:42.771  I  SerialService: 'DEHI-JQ-20': GET http://164.52.223.163:4636/api/device/products/mapped?search=DEHI-JQ-20&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-10 18:31:42.944  I  SerialService: 'DEHI-JQ-20': GET http://164.52.223.163:4636/api/device/products/mapped?search=DEHI-JQ-20&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-10 18:31:43.132  I  SerialService: 'DEHI-JQ-20': GET http://164.52.223.163:4636/api/device/products/mapped?search=DEHI-JQ-20&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-10 18:31:43.160  I  SerialService: 'DEHI-JQ-20': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-10 18:31:43.161  I  SerialService: 'DEHI-JQ-20': server holds 0 RFID(s); taking the lowest free serial 1 (DEHIJQ200001)
+2026-12-10 18:31:44.036  I  Registration: Upload accepted for DEHIJQ200001: HTTP 200 {"updated":1,"tags":[{"id":11772,"epc":"DEHIJQ200001","itemCode":"DEHI-JQ-20","serialNo":1}]}
+2026-12-10 18:31:44.144  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-10 18:31:44.261  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-10 18:31:44.269  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-10 18:31:59.365 31551 31563 W System  : A resource failed to call CursorWindow.close. 
+12-10 18:31:59.365 31551 31563 W System  : A resource failed to call AbstractCursor.close. 
+12-10 18:31:59.367 31551 31563 W System  : A resource failed to call CursorWindow.close. 
+12-10 18:31:59.367 31551 31563 W System  : A resource failed to call AbstractCursor.close. 
+12-10 18:31:59.368 31551 31563 W System  : A resource failed to call CursorWindow.close. 
+12-10 18:31:59.368 31551 31563 W System  : A resource failed to call AbstractCursor.close. 
+12-10 18:32:05.751 31551 31581 W Parcel  : Expecting binder but got null!
+12-10 18:32:10.974 31551 31581 W Parcel  : Expecting binder but got null!
+2026-12-10 18:32:12.568  I  SerialService: 'DEHI-JQ-45': GET http://164.52.223.163:4636/api/device/products/mapped?search=DEHI-JQ-45 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-10 18:32:12.734  I  SerialService: 'DEHI-JQ-45': GET http://164.52.223.163:4636/api/device/products/mapped?search=DEHI-JQ-45&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-10 18:32:13.057  I  SerialService: 'DEHI-JQ-45': GET http://164.52.223.163:4636/api/device/products/mapped?search=DEHI-JQ-45&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-10 18:32:13.236  I  SerialService: 'DEHI-JQ-45': GET http://164.52.223.163:4636/api/device/products/mapped?search=DEHI-JQ-45&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-10 18:32:13.259  I  SerialService: 'DEHI-JQ-45': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-10 18:32:13.261  I  SerialService: 'DEHI-JQ-45': server holds 0 RFID(s); taking the lowest free serial 1 (DEHIJQ450001)
+2026-12-10 18:32:14.858  I  SerialService: 'DEHI-JQ-45': GET http://164.52.223.163:4636/api/device/products/mapped?search=DEHI-JQ-45 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-10 18:32:15.045  I  SerialService: 'DEHI-JQ-45': GET http://164.52.223.163:4636/api/device/products/mapped?search=DEHI-JQ-45&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-10 18:32:15.273  I  SerialService: 'DEHI-JQ-45': GET http://164.52.223.163:4636/api/device/products/mapped?search=DEHI-JQ-45&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-10 18:32:15.465  I  SerialService: 'DEHI-JQ-45': GET http://164.52.223.163:4636/api/device/products/mapped?search=DEHI-JQ-45&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-10 18:32:15.498  I  SerialService: 'DEHI-JQ-45': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-10 18:32:15.500  I  SerialService: 'DEHI-JQ-45': server holds 0 RFID(s); taking the lowest free serial 1 (DEHIJQ450001)
+2026-12-10 18:32:16.300  I  Registration: Upload accepted for DEHIJQ450001: HTTP 200 {"updated":1,"tags":[{"id":11773,"epc":"DEHIJQ450001","itemCode":"DEHI-JQ-45","serialNo":1}]}
+2026-12-10 18:32:16.410  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-10 18:32:16.603  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-10 18:32:16.605  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-10 18:32:27.534 31551 31581 W Parcel  : Expecting binder but got null!
+12-10 18:32:33.226 31551 31581 W Parcel  : Expecting binder but got null!
+12-10 18:32:33.629 31551 31563 W System  : A resource failed to call CursorWindow.close. 
+12-10 18:32:33.632 31551 31563 W System  : A resource failed to call AbstractCursor.close. 
+12-10 18:32:33.633 31551 31563 W System  : A resource failed to call CursorWindow.close. 
+12-10 18:32:33.633 31551 31563 W System  : A resource failed to call AbstractCursor.close. 
+12-10 18:32:33.643 31551 31563 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-10 18:32:33.643 31551 31563 W System  : A resource failed to call SQLiteConnection.close. 
+12-10 18:32:33.643 31551 31563 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-10 18:32:33.643 31551 31563 W System  : A resource failed to call close. 
+12-10 18:32:34.282 31551 31551 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+12-10 18:32:35.181 31551 31581 W Parcel  : Expecting binder but got null!
+12-10 18:33:31.358 31551 31551 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
