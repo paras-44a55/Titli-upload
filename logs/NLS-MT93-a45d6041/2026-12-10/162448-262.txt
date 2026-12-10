@@ -1,0 +1,98 @@
+# pushed 2026-12-10 16:24:48.262 (scheduled)
+# app=2.3 (build 14) device=Newland NLS-MT93 display=MT93-GL_V2.10.010_113007 android=13 (sdk 33) server=http://164.52.223.163:4636 location=TITLI FASHIONS SURAT
+# bytes 267828..280423
+
+2026-12-10 16:19:07.310  I  UhfSession: UHF reader powered down: app moved to the background
+12-10 16:19:40.495 31551 31551 E SurfaceSyncer: Failed to find sync for id=0
+12-10 16:19:40.495 31551 31551 E SurfaceSyncer: Failed to find sync for id=1
+12-10 16:19:40.495 31551 31551 E SurfaceSyncer: Failed to find sync for id=2
+12-10 16:19:40.495 31551 31551 E SurfaceSyncer: Failed to find sync for id=3
+2026-12-10 16:19:42.975  I  UhfSession: UHF reader powered up
+2026-12-10 16:20:44.712  I  SerialService: 'VG-31585': GET http://164.52.223.163:4636/api/device/products/mapped?search=VG-31585 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-10 16:20:44.906  I  SerialService: 'VG-31585': GET http://164.52.223.163:4636/api/device/products/mapped?search=VG-31585&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-10 16:20:45.109  I  SerialService: 'VG-31585': GET http://164.52.223.163:4636/api/device/products/mapped?search=VG-31585&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-10 16:20:45.304  I  SerialService: 'VG-31585': GET http://164.52.223.163:4636/api/device/products/mapped?search=VG-31585&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-10 16:20:45.325  I  SerialService: 'VG-31585': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-10 16:20:45.326  I  SerialService: 'VG-31585': server holds 0 RFID(s); taking the lowest free serial 1 (VG315850001)
+2026-12-10 16:20:48.215  I  SerialService: 'VG-31585': GET http://164.52.223.163:4636/api/device/products/mapped?search=VG-31585 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-10 16:20:48.421  I  SerialService: 'VG-31585': GET http://164.52.223.163:4636/api/device/products/mapped?search=VG-31585&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-10 16:20:48.605  I  SerialService: 'VG-31585': GET http://164.52.223.163:4636/api/device/products/mapped?search=VG-31585&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-10 16:20:48.780  I  SerialService: 'VG-31585': GET http://164.52.223.163:4636/api/device/products/mapped?search=VG-31585&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-10 16:20:48.818  I  SerialService: 'VG-31585': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-10 16:20:48.820  I  SerialService: 'VG-31585': server holds 0 RFID(s); taking the lowest free serial 1 (VG315850001)
+2026-12-10 16:20:50.803  I  Registration: Upload accepted for VG315850001: HTTP 200 {"updated":1,"tags":[{"id":11714,"epc":"VG315850001","itemCode":"VG-31585","serialNo":1}]}
+2026-12-10 16:20:50.916  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-10 16:20:51.093  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-10 16:20:51.095  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-10 16:20:51.688 31551 31563 W System  : A resource failed to call CursorWindow.close. 
+12-10 16:20:51.688 31551 31563 W System  : A resource failed to call AbstractCursor.close. 
+12-10 16:20:51.689 31551 31563 W System  : A resource failed to call CursorWindow.close. 
+12-10 16:20:51.689 31551 31563 W System  : A resource failed to call AbstractCursor.close. 
+12-10 16:21:29.997 31551 31563 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-10 16:21:29.997 31551 31563 W System  : A resource failed to call SQLiteConnection.close. 
+12-10 16:21:29.998 31551 31563 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-10 16:21:29.998 31551 31563 W System  : A resource failed to call close. 
+2026-12-10 16:22:39.709  I  SerialService: 'VG-31124': GET http://164.52.223.163:4636/api/device/products/mapped?search=VG-31124 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-10 16:22:39.892  I  SerialService: 'VG-31124': GET http://164.52.223.163:4636/api/device/products/mapped?search=VG-31124&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-10 16:22:40.225  I  SerialService: 'VG-31124': GET http://164.52.223.163:4636/api/device/products/mapped?search=VG-31124&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-10 16:22:40.405  I  SerialService: 'VG-31124': GET http://164.52.223.163:4636/api/device/products/mapped?search=VG-31124&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-10 16:22:40.427  I  SerialService: 'VG-31124': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-10 16:22:40.429  I  SerialService: 'VG-31124': server holds 0 RFID(s); taking the lowest free serial 1 (VG311240001)
+2026-12-10 16:22:43.248  I  SerialService: 'VG-31124': GET http://164.52.223.163:4636/api/device/products/mapped?search=VG-31124 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-10 16:22:43.438  I  SerialService: 'VG-31124': GET http://164.52.223.163:4636/api/device/products/mapped?search=VG-31124&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-10 16:22:43.753  I  SerialService: 'VG-31124': GET http://164.52.223.163:4636/api/device/products/mapped?search=VG-31124&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-10 16:22:43.934  I  SerialService: 'VG-31124': GET http://164.52.223.163:4636/api/device/products/mapped?search=VG-31124&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-10 16:22:43.965  I  SerialService: 'VG-31124': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-10 16:22:43.967  I  SerialService: 'VG-31124': server holds 0 RFID(s); taking the lowest free serial 1 (VG311240001)
+2026-12-10 16:22:44.672  I  Registration: Upload accepted for VG311240001: HTTP 200 {"updated":1,"tags":[{"id":11715,"epc":"VG311240001","itemCode":"VG-31124","serialNo":1}]}
+2026-12-10 16:22:44.883  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-10 16:22:44.989  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-10 16:22:44.991  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-10 16:22:52.196 31551 31563 W System  : A resource failed to call CursorWindow.close. 
+12-10 16:22:52.196 31551 31563 W System  : A resource failed to call AbstractCursor.close. 
+12-10 16:22:52.199 31551 31563 W System  : A resource failed to call CursorWindow.close. 
+12-10 16:22:52.199 31551 31563 W System  : A resource failed to call AbstractCursor.close. 
+12-10 16:23:25.642 31551 31563 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-10 16:23:25.642 31551 31563 W System  : A resource failed to call SQLiteConnection.close. 
+12-10 16:23:25.643 31551 31563 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-10 16:23:25.643 31551 31563 W System  : A resource failed to call close. 
+2026-12-10 16:24:33.089  I  SerialService: 'VG-31038': GET http://164.52.223.163:4636/api/device/products/mapped?search=VG-31038 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-10 16:24:33.337  I  SerialService: 'VG-31038': GET http://164.52.223.163:4636/api/device/products/mapped?search=VG-31038&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-10 16:24:33.515  I  SerialService: 'VG-31038': GET http://164.52.223.163:4636/api/device/products/mapped?search=VG-31038&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-10 16:24:33.813  I  SerialService: 'VG-31038': GET http://164.52.223.163:4636/api/device/products/mapped?search=VG-31038&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-10 16:24:33.846  I  SerialService: 'VG-31038': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-10 16:24:33.848  I  SerialService: 'VG-31038': server holds 0 RFID(s); taking the lowest free serial 1 (VG310380001)
+2026-12-10 16:24:42.941  I  SerialService: 'VG-31038': GET http://164.52.223.163:4636/api/device/products/mapped?search=VG-31038 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-10 16:24:43.126  I  SerialService: 'VG-31038': GET http://164.52.223.163:4636/api/device/products/mapped?search=VG-31038&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-10 16:24:43.327  I  SerialService: 'VG-31038': GET http://164.52.223.163:4636/api/device/products/mapped?search=VG-31038&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-10 16:24:43.597  I  SerialService: 'VG-31038': GET http://164.52.223.163:4636/api/device/products/mapped?search=VG-31038&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-10 16:24:43.636  I  SerialService: 'VG-31038': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-10 16:24:43.638  I  SerialService: 'VG-31038': server holds 0 RFID(s); taking the lowest free serial 1 (VG310380001)
+2026-12-10 16:24:44.549  I  Registration: Upload accepted for VG310380001: HTTP 200 {"updated":1,"tags":[{"id":11716,"epc":"VG310380001","itemCode":"VG-31038","serialNo":1}]}
+2026-12-10 16:24:44.685  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-10 16:24:44.846  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-10 16:24:44.849  I  Registration: Uploaded 1 tag(s); 2 still pending
