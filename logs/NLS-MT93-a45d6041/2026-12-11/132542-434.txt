@@ -1,0 +1,90 @@
+# pushed 2026-12-11 13:25:42.434 (backgrounded)
+# app=2.3 (build 14) device=Newland NLS-MT93 display=MT93-GL_V2.10.010_113007 android=13 (sdk 33) server=http://164.52.223.163:4636 location=TITLI FASHIONS SURAT
+# bytes 351362..360754
+
+2026-12-11 13:11:24.126  I  SerialService: 'PF-6411-2': GET http://164.52.223.163:4636/api/device/products/mapped?search=PF-6411-2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-11 13:11:24.326  I  SerialService: 'PF-6411-2': GET http://164.52.223.163:4636/api/device/products/mapped?search=PF-6411-2&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-11 13:11:24.514  I  SerialService: 'PF-6411-2': GET http://164.52.223.163:4636/api/device/products/mapped?search=PF-6411-2&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-11 13:11:24.700  I  SerialService: 'PF-6411-2': GET http://164.52.223.163:4636/api/device/products/mapped?search=PF-6411-2&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-11 13:11:24.727  I  SerialService: 'PF-6411-2': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-11 13:11:24.728  I  SerialService: 'PF-6411-2': server holds 0 RFID(s); taking the lowest free serial 1 (PF641120001)
+12-11 13:11:25.307 31551 31563 W System  : A resource failed to call CursorWindow.close. 
+12-11 13:11:25.307 31551 31563 W System  : A resource failed to call AbstractCursor.close. 
+12-11 13:11:25.308 31551 31563 W System  : A resource failed to call CursorWindow.close. 
+12-11 13:11:25.308 31551 31563 W System  : A resource failed to call AbstractCursor.close. 
+2026-12-11 13:11:25.463  I  Registration: Upload accepted for PF641120001: HTTP 200 {"updated":1,"tags":[{"id":11894,"epc":"PF641120001","itemCode":"PF-6411-2","serialNo":1}]}
+2026-12-11 13:11:25.664  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-11 13:11:25.850  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-11 13:11:25.852  I  Registration: Uploaded 1 tag(s); 2 still pending
+2026-12-11 13:11:53.644  I  SerialService: 'PF-6411-2': server holds 1 RFID(s) [1]; taking the lowest free serial 2 (PF641120002)
+2026-12-11 13:11:54.372  I  Registration: Upload accepted for PF641120002: HTTP 200 {"updated":1,"tags":[{"id":11895,"epc":"PF641120002","itemCode":"PF-6411-2","serialNo":2}]}
+2026-12-11 13:11:54.484  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-11 13:11:54.735  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-11 13:11:54.738  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-11 13:12:00.621 31551 31563 W System  : A resource failed to call CursorWindow.close. 
+12-11 13:12:00.621 31551 31563 W System  : A resource failed to call AbstractCursor.close. 
+12-11 13:12:00.630 31551 31563 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-11 13:12:00.630 31551 31563 W System  : A resource failed to call SQLiteConnection.close. 
+12-11 13:12:00.631 31551 31563 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-11 13:12:00.631 31551 31563 W System  : A resource failed to call close. 
+2026-12-11 13:12:34.157  I  SerialService: 'PF-6411-2': server holds 2 RFID(s) [1, 2]; taking the lowest free serial 3 (PF641120003)
+2026-12-11 13:12:35.216  I  Registration: Upload accepted for PF641120003: HTTP 200 {"updated":1,"tags":[{"id":11896,"epc":"PF641120003","itemCode":"PF-6411-2","serialNo":3}]}
+2026-12-11 13:12:35.326  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-11 13:12:35.421  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-11 13:12:35.426  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-11 13:12:50.307 31551 31563 W System  : A resource failed to call CursorWindow.close. 
+12-11 13:12:50.307 31551 31563 W System  : A resource failed to call AbstractCursor.close. 
+12-11 13:13:19.069 31551 31581 W Parcel  : Expecting binder but got null!
+12-11 13:13:49.764 31551 31581 W Parcel  : Expecting binder but got null!
+2026-12-11 13:14:00.061  I  SerialService: 'PF-27-IW': server holds 2 RFID(s) [1, 2]; taking the lowest free serial 3 (PF27IW0003)
+2026-12-11 13:14:02.560  I  SerialService: 'PF-27-IW': server holds 2 RFID(s) [1, 2]; taking the lowest free serial 3 (PF27IW0003)
+2026-12-11 13:14:03.410  I  Registration: Upload accepted for PF27IW0003: HTTP 200 {"updated":1,"tags":[{"id":11897,"epc":"PF27IW0003","itemCode":"PF-27-IW","serialNo":3}]}
+2026-12-11 13:14:03.547  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-11 13:14:03.666  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-11 13:14:03.669  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-11 13:14:20.845 31551  7105 E BufferQueueProducer: [SurfaceView[com.poxo.tittlifashionapplication/com.poxo.tittlifashionapplication.ui.registration.RegistrationActivity]#334(BLAST Consumer)334](id:7b3f0000018c,api:4,p:1165,c:31551) queueBuffer: BufferQueue has been abandoned
+12-11 13:14:20.870 31551  7484 E BufferQueueProducer: [SurfaceView[com.poxo.tittlifashionapplication/com.poxo.tittlifashionapplication.ui.registration.RegistrationActivity]#334(BLAST Consumer)334](id:7b3f0000018c,api:4,p:1165,c:31551) queueBuffer: BufferQueue has been abandoned
+12-11 13:14:20.871 31551  7484 E BufferQueueProducer: [SurfaceView[com.poxo.tittlifashionapplication/com.poxo.tittlifashionapplication.ui.registration.RegistrationActivity]#334(BLAST Consumer)334](id:7b3f0000018c,api:4,p:1165,c:31551) cancelBuffer: BufferQueue has been abandoned
+12-11 13:14:20.872 31551  7484 E BufferQueueProducer: [SurfaceView[com.poxo.tittlifashionapplication/com.poxo.tittlifashionapplication.ui.registration.RegistrationActivity]#334(BLAST Consumer)334](id:7b3f0000018c,api:4,p:1165,c:31551) cancelBuffer: BufferQueue has been abandoned
+12-11 13:14:20.885 31551  7484 E BufferQueueProducer: [SurfaceView[com.poxo.tittlifashionapplication/com.poxo.tittlifashionapplication.ui.registration.RegistrationActivity]#334(BLAST Consumer)334](id:7b3f0000018c,api:4,p:1165,c:31551) cancelBuffer: BufferQueue has been abandoned
+12-11 13:14:20.886 31551  7484 E BufferQueueProducer: [SurfaceView[com.poxo.tittlifashionapplication/com.poxo.tittlifashionapplication.ui.registration.RegistrationActivity]#334(BLAST Consumer)334](id:7b3f0000018c,api:4,p:1165,c:31551) cancelBuffer: BufferQueue has been abandoned
+12-11 13:14:20.888 31551  7484 E BufferQueueProducer: [SurfaceView[com.poxo.tittlifashionapplication/com.poxo.tittlifashionapplication.ui.registration.RegistrationActivity]#334(BLAST Consumer)334](id:7b3f0000018c,api:4,p:1165,c:31551) cancelBuffer: BufferQueue has been abandoned
+12-11 13:14:23.190 31551 31581 W Parcel  : Expecting binder but got null!
+12-11 13:14:26.637 31551 31581 W Parcel  : Expecting binder but got null!
+12-11 13:14:39.131 31551 31581 W Parcel  : Expecting binder but got null!
+2026-12-11 13:15:01.923  I  UhfSession: UHF reader powered down: no screen is using the reader
+2026-12-11 13:15:04.434  W  UhfSession: Could not power up the UHF reader
+12-11 13:24:30.957 31551 31581 W Parcel  : Expecting binder but got null!
+2026-12-11 13:24:33.434  I  UhfSession: UHF reader powered up
