@@ -1,0 +1,77 @@
+# pushed 2026-12-12 16:53:12.661 (backgrounded)
+# app=2.3 (build 14) device=Newland NLS-MT93 display=MT93-GL_V2.10.010_113007 android=13 (sdk 33) server=http://164.52.223.163:4636 location=TITLI FASHIONS SURAT
+# bytes 512665..520537
+
+2026-12-12 16:47:13.404  I  UhfSession: UHF reader powered down: app moved to the background
+12-12 16:50:30.228  7205  7205 E SurfaceSyncer: Failed to find sync for id=0
+12-12 16:50:30.228  7205  7205 E SurfaceSyncer: Failed to find sync for id=1
+12-12 16:50:30.228  7205  7205 E SurfaceSyncer: Failed to find sync for id=2
+2026-12-12 16:50:32.850  I  UhfSession: UHF reader powered up
+2026-12-12 16:50:34.234  I  UhfSession: UHF reader powered down: app moved to the background
+12-12 16:51:38.461  7205  7205 E SurfaceSyncer: Failed to find sync for id=0
+12-12 16:51:38.461  7205  7205 E SurfaceSyncer: Failed to find sync for id=1
+12-12 16:51:38.461  7205  7205 E SurfaceSyncer: Failed to find sync for id=2
+12-12 16:51:38.461  7205  7205 E SurfaceSyncer: Failed to find sync for id=3
+2026-12-12 16:51:40.955  I  UhfSession: UHF reader powered up
+12-12 16:52:12.326  7205  7234 W Parcel  : Expecting binder but got null!
+12-12 16:52:14.646  7205  7217 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-12 16:52:14.647  7205  7217 W System  : A resource failed to call SQLiteConnection.close. 
+12-12 16:52:14.647  7205  7217 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-12 16:52:14.647  7205  7217 W System  : A resource failed to call close. 
+2026-12-12 16:52:18.534  I  ProductSync: unmapped for location 1 needed 7 page(s): 1218 row(s), server reported 1218
+2026-12-12 16:52:18.989  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-12 16:52:19.169  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-12 16:52:24.261  I  SerialService: 'RDPL-252': GET http://164.52.223.163:4636/api/device/products/mapped?search=RDPL-252 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-12 16:52:24.431  I  SerialService: 'RDPL-252': GET http://164.52.223.163:4636/api/device/products/mapped?search=RDPL-252&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-12 16:52:24.592  I  SerialService: 'RDPL-252': GET http://164.52.223.163:4636/api/device/products/mapped?search=RDPL-252&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-12 16:52:24.768  I  SerialService: 'RDPL-252': GET http://164.52.223.163:4636/api/device/products/mapped?search=RDPL-252&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-12 16:52:24.796  I  SerialService: 'RDPL-252': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-12 16:52:24.802  I  SerialService: 'RDPL-252': server holds 0 RFID(s); taking the lowest free serial 1 (RDPL2520001)
+2026-12-12 16:52:38.958  I  SerialService: 'RDPL-252': GET http://164.52.223.163:4636/api/device/products/mapped?search=RDPL-252 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-12 16:52:39.127  I  SerialService: 'RDPL-252': GET http://164.52.223.163:4636/api/device/products/mapped?search=RDPL-252&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-12 16:52:39.290  I  SerialService: 'RDPL-252': GET http://164.52.223.163:4636/api/device/products/mapped?search=RDPL-252&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-12 16:52:39.460  I  SerialService: 'RDPL-252': GET http://164.52.223.163:4636/api/device/products/mapped?search=RDPL-252&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-12 16:52:39.484  I  SerialService: 'RDPL-252': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-12 16:52:39.485  I  SerialService: 'RDPL-252': server holds 0 RFID(s); taking the lowest free serial 1 (RDPL2520001)
+2026-12-12 16:52:40.574  I  Registration: Upload accepted for RDPL2520001: HTTP 200 {"updated":1,"tags":[{"id":12053,"epc":"RDPL2520001","itemCode":"RDPL-252","serialNo":1}]}
+2026-12-12 16:52:40.677  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-12 16:52:40.843  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-12 16:52:40.847  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-12 16:52:53.739  7205  7217 W System  : A resource failed to call CursorWindow.close. 
+12-12 16:52:53.740  7205  7217 W System  : A resource failed to call AbstractCursor.close. 
+12-12 16:52:53.745  7205  7217 W System  : A resource failed to call CursorWindow.close. 
+12-12 16:52:53.745  7205  7217 W System  : A resource failed to call AbstractCursor.close. 
+12-12 16:52:53.748  7205  7217 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-12 16:52:53.748  7205  7217 W System  : A resource failed to call SQLiteConnection.close. 
+12-12 16:52:53.748  7205  7217 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-12 16:52:53.748  7205  7217 W System  : A resource failed to call close. 
+12-12 16:52:53.748  7205  7217 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-12 16:52:53.748  7205  7217 W System  : A resource failed to call SQLiteConnection.close. 
+12-12 16:52:53.749  7205  7217 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-12 16:52:53.749  7205  7217 W System  : A resource failed to call close. 
+2026-12-12 16:53:04.284  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-12 16:53:04.478  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
