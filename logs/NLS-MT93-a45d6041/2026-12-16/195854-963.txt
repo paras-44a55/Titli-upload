@@ -1,0 +1,172 @@
+# pushed 2026-12-16 19:58:54.963 (scheduled)
+# app=2.3 (build 14) device=Newland NLS-MT93 display=MT93-GL_V2.10.010_113007 android=13 (sdk 33) server=http://164.52.223.163:4636 location=TITLI FASHIONS SURAT
+# bytes 17880..37365
+
+2026-12-16 19:51:28.716  I  UhfSession: UHF reader powered down: app moved to the background
+12-16 19:53:27.522 30255 30255 E SurfaceSyncer: Failed to find sync for id=0
+12-16 19:53:27.522 30255 30255 E SurfaceSyncer: Failed to find sync for id=1
+12-16 19:53:27.522 30255 30255 E SurfaceSyncer: Failed to find sync for id=2
+12-16 19:53:27.522 30255 30255 E SurfaceSyncer: Failed to find sync for id=3
+2026-12-16 19:53:30.014  I  UhfSession: UHF reader powered up
+12-16 19:53:31.105 30255 30286 W Parcel  : Expecting binder but got null!
+2026-12-16 19:53:46.462  I  SerialService: 'STPL-1182': GET http://164.52.223.163:4636/api/device/products/mapped?search=STPL-1182 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-16 19:53:46.718  I  SerialService: 'STPL-1182': GET http://164.52.223.163:4636/api/device/products/mapped?search=STPL-1182&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-16 19:53:46.950  I  SerialService: 'STPL-1182': GET http://164.52.223.163:4636/api/device/products/mapped?search=STPL-1182&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-16 19:53:47.279  I  SerialService: 'STPL-1182': GET http://164.52.223.163:4636/api/device/products/mapped?search=STPL-1182&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-16 19:53:47.308  I  SerialService: 'STPL-1182': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-16 19:53:47.309  I  SerialService: 'STPL-1182': server holds 0 RFID(s); taking the lowest free serial 1 (STPL11820001)
+2026-12-16 19:53:51.116  I  SerialService: 'STPL-1182': GET http://164.52.223.163:4636/api/device/products/mapped?search=STPL-1182 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-16 19:53:51.475  I  SerialService: 'STPL-1182': GET http://164.52.223.163:4636/api/device/products/mapped?search=STPL-1182&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-16 19:53:51.706  I  SerialService: 'STPL-1182': GET http://164.52.223.163:4636/api/device/products/mapped?search=STPL-1182&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-16 19:53:51.925  I  SerialService: 'STPL-1182': GET http://164.52.223.163:4636/api/device/products/mapped?search=STPL-1182&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-16 19:53:51.955  I  SerialService: 'STPL-1182': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-16 19:53:51.956  I  SerialService: 'STPL-1182': server holds 0 RFID(s); taking the lowest free serial 1 (STPL11820001)
+2026-12-16 19:53:52.801  I  Registration: Upload accepted for STPL11820001: HTTP 200 {"updated":1,"tags":[{"id":12240,"epc":"STPL11820001","itemCode":"STPL-1182","serialNo":1}]}
+2026-12-16 19:53:52.965  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-16 19:53:53.112  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-16 19:53:53.116  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-16 19:54:02.406 30255 30268 W System  : A resource failed to call CursorWindow.close. 
+12-16 19:54:02.406 30255 30268 W System  : A resource failed to call AbstractCursor.close. 
+12-16 19:54:02.407 30255 30268 W System  : A resource failed to call CursorWindow.close. 
+12-16 19:54:02.408 30255 30268 W System  : A resource failed to call AbstractCursor.close. 
+12-16 19:54:35.808 30255 30268 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-16 19:54:35.808 30255 30268 W System  : A resource failed to call SQLiteConnection.close. 
+12-16 19:54:35.809 30255 30268 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-16 19:54:35.809 30255 30268 W System  : A resource failed to call close. 
+12-16 19:54:47.567 30255 30286 W Parcel  : Expecting binder but got null!
+12-16 19:55:01.148 30255 30255 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+12-16 19:55:01.749 30255 30286 W Parcel  : Expecting binder but got null!
+12-16 19:55:05.007 30255 30255 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+12-16 19:55:05.189 30255 30286 W Parcel  : Expecting binder but got null!
+12-16 19:55:28.080 30255 30286 W Parcel  : Expecting binder but got null!
+12-16 19:55:28.732 30255 30255 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+12-16 19:55:29.457 30255 30286 W Parcel  : Expecting binder but got null!
+12-16 19:55:40.870 30255 30286 W Parcel  : Expecting binder but got null!
+12-16 19:55:41.593 30255 30255 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+12-16 19:55:43.043 30255 30286 W Parcel  : Expecting binder but got null!
+12-16 19:55:43.212 30255 30255 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+12-16 19:55:43.711 30255 30286 W Parcel  : Expecting binder but got null!
+12-16 19:55:51.640 30255 30286 W Parcel  : Expecting binder but got null!
+12-16 19:55:53.494 30255 30255 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+12-16 19:55:53.622 30255 30286 W Parcel  : Expecting binder but got null!
+12-16 19:56:21.201 30255 30286 W Parcel  : Expecting binder but got null!
+12-16 19:56:21.779 30255 30255 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+12-16 19:56:22.369 30255 30286 W Parcel  : Expecting binder but got null!
+12-16 19:56:35.031 30255 30255 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+12-16 19:56:35.641 30255 30286 W Parcel  : Expecting binder but got null!
+12-16 19:56:39.147 30255 30255 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+12-16 19:56:39.404 30255 30286 W Parcel  : Expecting binder but got null!
+12-16 19:56:44.576 30255 30255 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+12-16 19:56:46.170 30255 30286 W Parcel  : Expecting binder but got null!
+2026-12-16 19:56:49.677  I  ProductSync: unmapped for location 1 needed 7 page(s): 1237 row(s), server reported 1237
+12-16 19:56:49.741 30255 30268 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-16 19:56:49.741 30255 30268 W System  : A resource failed to call SQLiteConnection.close. 
+12-16 19:56:49.742 30255 30268 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-16 19:56:49.742 30255 30268 W System  : A resource failed to call close. 
+2026-12-16 19:56:49.937  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-16 19:56:50.119  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+12-16 19:57:17.095 30255 30268 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-16 19:57:17.095 30255 30268 W System  : A resource failed to call SQLiteConnection.close. 
+12-16 19:57:17.096 30255 30268 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-16 19:57:17.096 30255 30268 W System  : A resource failed to call close. 
+2026-12-16 19:57:21.238  I  SerialService: 'STPL-1328': GET http://164.52.223.163:4636/api/device/products/mapped?search=STPL-1328 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-16 19:57:21.679  I  SerialService: 'STPL-1328': GET http://164.52.223.163:4636/api/device/products/mapped?search=STPL-1328&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-16 19:57:21.905  I  SerialService: 'STPL-1328': GET http://164.52.223.163:4636/api/device/products/mapped?search=STPL-1328&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-16 19:57:22.288  I  SerialService: 'STPL-1328': GET http://164.52.223.163:4636/api/device/products/mapped?search=STPL-1328&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-16 19:57:22.308  I  SerialService: 'STPL-1328': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-16 19:57:22.310  I  SerialService: 'STPL-1328': server holds 0 RFID(s); taking the lowest free serial 1 (STPL13280001)
+2026-12-16 19:57:23.831  I  SerialService: 'STPL-1328': GET http://164.52.223.163:4636/api/device/products/mapped?search=STPL-1328 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-16 19:57:24.062  I  SerialService: 'STPL-1328': GET http://164.52.223.163:4636/api/device/products/mapped?search=STPL-1328&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-16 19:57:25.263  I  SerialService: 'STPL-1328': GET http://164.52.223.163:4636/api/device/products/mapped?search=STPL-1328&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-16 19:57:25.491  I  SerialService: 'STPL-1328': GET http://164.52.223.163:4636/api/device/products/mapped?search=STPL-1328&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-16 19:57:25.519  I  SerialService: 'STPL-1328': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-16 19:57:25.520  I  SerialService: 'STPL-1328': server holds 0 RFID(s); taking the lowest free serial 1 (STPL13280001)
+12-16 19:57:25.557 30255 30268 W System  : A resource failed to call CursorWindow.close. 
+12-16 19:57:25.557 30255 30268 W System  : A resource failed to call AbstractCursor.close. 
+12-16 19:57:25.558 30255 30268 W System  : A resource failed to call CursorWindow.close. 
+12-16 19:57:25.558 30255 30268 W System  : A resource failed to call AbstractCursor.close. 
+2026-12-16 19:57:26.396  I  Registration: Upload accepted for STPL13280001: HTTP 200 {"updated":1,"tags":[{"id":12241,"epc":"STPL13280001","itemCode":"STPL-1328","serialNo":1}]}
+2026-12-16 19:57:26.636  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-16 19:57:27.407  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-16 19:57:27.410  I  Registration: Uploaded 1 tag(s); 2 still pending
+2026-12-16 19:57:57.227  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-16 19:57:57.716  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-16 19:57:59.873  I  SerialService: 'STPL-1133': GET http://164.52.223.163:4636/api/device/products/mapped?search=STPL-1133 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-16 19:58:00.107  I  SerialService: 'STPL-1133': GET http://164.52.223.163:4636/api/device/products/mapped?search=STPL-1133&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-16 19:58:00.338  I  SerialService: 'STPL-1133': GET http://164.52.223.163:4636/api/device/products/mapped?search=STPL-1133&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-16 19:58:00.573  I  SerialService: 'STPL-1133': GET http://164.52.223.163:4636/api/device/products/mapped?search=STPL-1133&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-16 19:58:00.597  I  SerialService: 'STPL-1133': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-16 19:58:00.598  I  SerialService: 'STPL-1133': server holds 0 RFID(s); taking the lowest free serial 1 (STPL11330001)
+2026-12-16 19:58:05.627  I  SerialService: 'STPL-1133': GET http://164.52.223.163:4636/api/device/products/mapped?search=STPL-1133 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-16 19:58:05.867  I  SerialService: 'STPL-1133': GET http://164.52.223.163:4636/api/device/products/mapped?search=STPL-1133&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-16 19:58:06.098  I  SerialService: 'STPL-1133': GET http://164.52.223.163:4636/api/device/products/mapped?search=STPL-1133&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-16 19:58:06.318  I  SerialService: 'STPL-1133': GET http://164.52.223.163:4636/api/device/products/mapped?search=STPL-1133&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-16 19:58:06.346  I  SerialService: 'STPL-1133': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-16 19:58:06.349  I  SerialService: 'STPL-1133': server holds 0 RFID(s); taking the lowest free serial 1 (STPL11330001)
+2026-12-16 19:58:07.127  I  Registration: Upload accepted for STPL11330001: HTTP 200 {"updated":1,"tags":[{"id":12242,"epc":"STPL11330001","itemCode":"STPL-1133","serialNo":1}]}
+2026-12-16 19:58:07.277  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-16 19:58:07.430  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-16 19:58:07.433  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-16 19:58:22.643 30255 30268 W System  : A resource failed to call CursorWindow.close. 
+12-16 19:58:22.644 30255 30268 W System  : A resource failed to call AbstractCursor.close. 
+12-16 19:58:22.646 30255 30268 W System  : A resource failed to call CursorWindow.close. 
+12-16 19:58:22.646 30255 30268 W System  : A resource failed to call AbstractCursor.close. 
+12-16 19:58:22.650 30255 30268 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-16 19:58:22.650 30255 30268 W System  : A resource failed to call SQLiteConnection.close. 
+12-16 19:58:22.650 30255 30268 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-16 19:58:22.650 30255 30268 W System  : A resource failed to call close. 
+2026-12-16 19:58:45.679  I  SerialService: 'STPL-1133': server holds 1 RFID(s) [1]; taking the lowest free serial 2 (STPL11330002)
+12-16 19:58:46.242 30255 30268 W System  : A resource failed to call CursorWindow.close. 
+12-16 19:58:46.242 30255 30268 W System  : A resource failed to call AbstractCursor.close. 
+2026-12-16 19:58:46.681  I  Registration: Upload accepted for STPL11330002: HTTP 200 {"updated":1,"tags":[{"id":12243,"epc":"STPL11330002","itemCode":"STPL-1133","serialNo":2}]}
+2026-12-16 19:58:46.937  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-16 19:58:47.151  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-16 19:58:47.159  I  Registration: Uploaded 1 tag(s); 2 still pending
