@@ -1,0 +1,64 @@
+# pushed 2026-12-16 19:15:20.885 (backgrounded)
+# app=2.3 (build 14) device=Newland NLS-MT93 display=MT93-GL_V2.10.010_113007 android=13 (sdk 33) server=http://164.52.223.163:4636 location=TITLI FASHIONS SURAT
+# bytes 426020..431639
+
+12-16 19:12:58.720 20753 20753 E SurfaceSyncer: Failed to find sync for id=0
+12-16 19:12:58.720 20753 20753 E SurfaceSyncer: Failed to find sync for id=1
+12-16 19:12:58.720 20753 20753 E SurfaceSyncer: Failed to find sync for id=2
+2026-12-16 19:13:01.214  I  UhfSession: UHF reader powered up
+12-16 19:13:02.724 20753 20782 W Parcel  : Expecting binder but got null!
+12-16 19:13:03.218 20753 20753 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+2026-12-16 19:13:04.809  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-16 19:13:05.022  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+12-16 19:13:10.549 20753 20763 W hionapplication: Reducing the number of considered missed Gc histogram windows from 386 to 100
+12-16 19:13:16.069 20753 20782 W Parcel  : Expecting binder but got null!
+12-16 19:13:21.277 20753 20765 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-16 19:13:21.277 20753 20765 W System  : A resource failed to call SQLiteConnection.close. 
+12-16 19:13:21.278 20753 20765 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-16 19:13:21.278 20753 20765 W System  : A resource failed to call close. 
+2026-12-16 19:13:27.841  I  ProductSync: unmapped for location 1 needed 7 page(s): 1233 row(s), server reported 1233
+12-16 19:13:27.953 20753 20765 W System  : A resource failed to call close. 
+2026-12-16 19:13:28.219  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-16 19:13:28.366  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+12-16 19:13:38.758 20753 20782 W Parcel  : Expecting binder but got null!
+12-16 19:13:56.318 20753 20753 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+12-16 19:13:57.384 20753 20782 W Parcel  : Expecting binder but got null!
+2026-12-16 19:14:04.607  I  SerialService: 'KSL-APSARA': server holds 2 RFID(s) [1, 2]; taking the lowest free serial 3 (KSLAPSARA0003)
+2026-12-16 19:14:07.703  I  SerialService: 'KSL-APSARA': server holds 2 RFID(s) [1, 2]; taking the lowest free serial 3 (KSLAPSARA0003)
+2026-12-16 19:14:10.891  W  Registration: Write failed: Write Failed after 3 attempts. Keep tag close and try again.
+2026-12-16 19:14:15.424  I  SerialService: 'KSL-APSARA': server holds 2 RFID(s) [1, 2]; taking the lowest free serial 3 (KSLAPSARA0003)
+2026-12-16 19:14:16.974  I  Registration: Upload accepted for KSLAPSARA0003: HTTP 200 {"updated":1,"tags":[{"id":12200,"epc":"KSLAPSARA0003","itemCode":"KSL-APSARA","serialNo":3}]}
+2026-12-16 19:14:17.129  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-16 19:14:17.291  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-16 19:14:17.293  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-16 19:14:24.136 20753 20765 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-16 19:14:24.136 20753 20765 W System  : A resource failed to call SQLiteConnection.close. 
+12-16 19:14:24.137 20753 20765 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-16 19:14:24.137 20753 20765 W System  : A resource failed to call close. 
+12-16 19:14:24.137 20753 20765 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-16 19:14:24.138 20753 20765 W System  : A resource failed to call SQLiteConnection.close. 
+12-16 19:14:24.138 20753 20765 W System  : A resource failed to call SQLiteConnectionPool.close. 
