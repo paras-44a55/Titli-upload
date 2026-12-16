@@ -1,0 +1,261 @@
+# pushed 2026-12-16 20:25:50.457 (backgrounded)
+# app=2.3 (build 14) device=Newland NLS-MT93 display=MT93-GL_V2.10.010_113007 android=13 (sdk 33) server=http://164.52.223.163:4636 location=TITLI FASHIONS SURAT
+# bytes 75524..109157
+
+12-16 20:17:45.407  8054  8054 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+12-16 20:17:45.865  8054  8083 W Parcel  : Expecting binder but got null!
+12-16 20:17:46.134  8054  8054 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+12-16 20:17:46.705  8054  8083 W Parcel  : Expecting binder but got null!
+12-16 20:17:55.509  8054  8083 W Parcel  : Expecting binder but got null!
+12-16 20:18:01.113  8054  8054 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+2026-12-16 20:18:01.363  I  SerialService: 'MFA-D108': GET http://164.52.223.163:4636/api/device/products/mapped?search=MFA-D108 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-16 20:18:01.609  I  SerialService: 'MFA-D108': GET http://164.52.223.163:4636/api/device/products/mapped?search=MFA-D108&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-16 20:18:01.824  I  SerialService: 'MFA-D108': GET http://164.52.223.163:4636/api/device/products/mapped?search=MFA-D108&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-16 20:18:02.055  I  SerialService: 'MFA-D108': GET http://164.52.223.163:4636/api/device/products/mapped?search=MFA-D108&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-16 20:18:02.076  I  SerialService: 'MFA-D108': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-16 20:18:02.078  I  SerialService: 'MFA-D108': server holds 0 RFID(s); taking the lowest free serial 1 (MFAD1080001)
+2026-12-16 20:18:06.995  I  SerialService: 'MFA-D108': GET http://164.52.223.163:4636/api/device/products/mapped?search=MFA-D108 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-16 20:18:07.554  I  SerialService: 'MFA-D108': GET http://164.52.223.163:4636/api/device/products/mapped?search=MFA-D108&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-16 20:18:07.769  I  SerialService: 'MFA-D108': GET http://164.52.223.163:4636/api/device/products/mapped?search=MFA-D108&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-16 20:18:08.210  I  SerialService: 'MFA-D108': GET http://164.52.223.163:4636/api/device/products/mapped?search=MFA-D108&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-16 20:18:08.242  I  SerialService: 'MFA-D108': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-16 20:18:08.244  I  SerialService: 'MFA-D108': server holds 0 RFID(s); taking the lowest free serial 1 (MFAD1080001)
+2026-12-16 20:18:09.308  I  Registration: Upload accepted for MFAD1080001: HTTP 200 {"updated":1,"tags":[{"id":12251,"epc":"MFAD1080001","itemCode":"MFA-D108","serialNo":1}]}
+2026-12-16 20:18:09.532  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-16 20:18:09.754  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-16 20:18:09.759  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-16 20:18:11.483  8054  8066 W System  : A resource failed to call CursorWindow.close. 
+12-16 20:18:11.483  8054  8066 W System  : A resource failed to call AbstractCursor.close. 
+12-16 20:18:11.484  8054  8066 W System  : A resource failed to call CursorWindow.close. 
+12-16 20:18:11.485  8054  8066 W System  : A resource failed to call AbstractCursor.close. 
+2026-12-16 20:19:19.153  I  UhfSession: UHF reader powered down: app moved to the background
+12-16 20:20:18.488  8054  8054 E SurfaceSyncer: Failed to find sync for id=0
+12-16 20:20:18.488  8054  8054 E SurfaceSyncer: Failed to find sync for id=1
+12-16 20:20:18.488  8054  8054 E SurfaceSyncer: Failed to find sync for id=2
+2026-12-16 20:20:20.978  I  UhfSession: UHF reader powered up
+12-16 20:20:30.778  8054  8083 W Parcel  : Expecting binder but got null!
+12-16 20:20:44.364  8054  8083 W Parcel  : Expecting binder but got null!
+2026-12-16 20:20:54.848  I  SerialService: 'MFA-S63': GET http://164.52.223.163:4636/api/device/products/mapped?search=MFA-S63 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-16 20:20:55.072  I  SerialService: 'MFA-S63': GET http://164.52.223.163:4636/api/device/products/mapped?search=MFA-S63&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-16 20:20:55.272  I  SerialService: 'MFA-S63': GET http://164.52.223.163:4636/api/device/products/mapped?search=MFA-S63&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-16 20:20:55.487  I  SerialService: 'MFA-S63': GET http://164.52.223.163:4636/api/device/products/mapped?search=MFA-S63&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-16 20:20:55.518  I  SerialService: 'MFA-S63': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-16 20:20:55.520  I  SerialService: 'MFA-S63': server holds 0 RFID(s); taking the lowest free serial 1 (MFAS630001)
+2026-12-16 20:20:56.396  I  SerialService: 'MFA-S63': GET http://164.52.223.163:4636/api/device/products/mapped?search=MFA-S63 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-16 20:20:56.623  I  SerialService: 'MFA-S63': GET http://164.52.223.163:4636/api/device/products/mapped?search=MFA-S63&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-16 20:20:56.841  I  SerialService: 'MFA-S63': GET http://164.52.223.163:4636/api/device/products/mapped?search=MFA-S63&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-16 20:20:57.073  I  SerialService: 'MFA-S63': GET http://164.52.223.163:4636/api/device/products/mapped?search=MFA-S63&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-16 20:20:57.107  I  SerialService: 'MFA-S63': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-16 20:20:57.108  I  SerialService: 'MFA-S63': server holds 0 RFID(s); taking the lowest free serial 1 (MFAS630001)
+2026-12-16 20:20:58.018  I  Registration: Upload accepted for MFAS630001: HTTP 200 {"updated":1,"tags":[{"id":12252,"epc":"MFAS630001","itemCode":"MFA-S63","serialNo":1}]}
+2026-12-16 20:20:58.157  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-16 20:20:58.340  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-16 20:20:58.346  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-16 20:21:10.145  8054  8083 W Parcel  : Expecting binder but got null!
+12-16 20:21:16.182  8054  8083 W Parcel  : Expecting binder but got null!
+12-16 20:21:35.201  8054  8066 W System  : A resource failed to call CursorWindow.close. 
+12-16 20:21:35.202  8054  8066 W System  : A resource failed to call AbstractCursor.close. 
+12-16 20:21:35.202  8054  8066 W System  : A resource failed to call CursorWindow.close. 
+12-16 20:21:35.202  8054  8066 W System  : A resource failed to call AbstractCursor.close. 
+2026-12-16 20:21:53.333  I  SerialService: 'MFA-S34': GET http://164.52.223.163:4636/api/device/products/mapped?search=MFA-S34 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-16 20:21:53.781  I  SerialService: 'MFA-S34': GET http://164.52.223.163:4636/api/device/products/mapped?search=MFA-S34&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-16 20:21:54.147  I  SerialService: 'MFA-S34': GET http://164.52.223.163:4636/api/device/products/mapped?search=MFA-S34&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-16 20:21:54.660  I  SerialService: 'MFA-S34': GET http://164.52.223.163:4636/api/device/products/mapped?search=MFA-S34&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-16 20:21:54.695  I  SerialService: 'MFA-S34': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-16 20:21:54.697  I  SerialService: 'MFA-S34': server holds 0 RFID(s); taking the lowest free serial 1 (MFAS340001)
+2026-12-16 20:21:56.861  I  SerialService: 'MFA-S34': GET http://164.52.223.163:4636/api/device/products/mapped?search=MFA-S34 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-16 20:21:57.101  I  SerialService: 'MFA-S34': GET http://164.52.223.163:4636/api/device/products/mapped?search=MFA-S34&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-16 20:21:57.317  I  SerialService: 'MFA-S34': GET http://164.52.223.163:4636/api/device/products/mapped?search=MFA-S34&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-16 20:21:57.536  I  SerialService: 'MFA-S34': GET http://164.52.223.163:4636/api/device/products/mapped?search=MFA-S34&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-16 20:21:57.566  I  SerialService: 'MFA-S34': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-16 20:21:57.567  I  SerialService: 'MFA-S34': server holds 0 RFID(s); taking the lowest free serial 1 (MFAS340001)
+2026-12-16 20:21:58.336  I  Registration: Upload accepted for MFAS340001: HTTP 200 {"updated":1,"tags":[{"id":12253,"epc":"MFAS340001","itemCode":"MFA-S34","serialNo":1}]}
+2026-12-16 20:21:58.473  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-16 20:21:58.617  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-16 20:21:58.620  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-16 20:22:07.583  8054  8083 W Parcel  : Expecting binder but got null!
+12-16 20:22:09.033  8054  8066 W System  : A resource failed to call close. 
+12-16 20:22:09.033  8054  8066 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-16 20:22:09.033  8054  8066 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-16 20:22:09.033  8054  8066 W System  : A resource failed to call SQLiteConnection.close. 
+12-16 20:22:09.037  8054  8066 W System  : A resource failed to call AbstractCursor.close. 
+12-16 20:22:09.037  8054  8066 W System  : A resource failed to call AbstractCursor.close. 
+12-16 20:22:14.360  8054  8083 W Parcel  : Expecting binder but got null!
+2026-12-16 20:22:47.051  I  SerialService: 'MFA-D57': GET http://164.52.223.163:4636/api/device/products/mapped?search=MFA-D57 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-16 20:22:47.263  I  SerialService: 'MFA-D57': GET http://164.52.223.163:4636/api/device/products/mapped?search=MFA-D57&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-16 20:22:47.482  I  SerialService: 'MFA-D57': GET http://164.52.223.163:4636/api/device/products/mapped?search=MFA-D57&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-16 20:22:47.704  I  SerialService: 'MFA-D57': GET http://164.52.223.163:4636/api/device/products/mapped?search=MFA-D57&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-16 20:22:47.734  I  SerialService: 'MFA-D57': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-16 20:22:47.736  I  SerialService: 'MFA-D57': server holds 0 RFID(s); taking the lowest free serial 1 (MFAD570001)
+2026-12-16 20:22:49.521  I  SerialService: 'MFA-D57': GET http://164.52.223.163:4636/api/device/products/mapped?search=MFA-D57 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-16 20:22:49.742  I  SerialService: 'MFA-D57': GET http://164.52.223.163:4636/api/device/products/mapped?search=MFA-D57&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-16 20:22:49.958  I  SerialService: 'MFA-D57': GET http://164.52.223.163:4636/api/device/products/mapped?search=MFA-D57&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-16 20:22:50.178  I  SerialService: 'MFA-D57': GET http://164.52.223.163:4636/api/device/products/mapped?search=MFA-D57&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-16 20:22:50.205  I  SerialService: 'MFA-D57': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-16 20:22:50.207  I  SerialService: 'MFA-D57': server holds 0 RFID(s); taking the lowest free serial 1 (MFAD570001)
+2026-12-16 20:22:51.035  I  Registration: Upload accepted for MFAD570001: HTTP 200 {"updated":1,"tags":[{"id":12254,"epc":"MFAD570001","itemCode":"MFA-D57","serialNo":1}]}
+2026-12-16 20:22:51.185  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-16 20:22:51.425  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-16 20:22:51.430  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-16 20:23:04.847  8054  8083 W Parcel  : Expecting binder but got null!
+12-16 20:23:11.251  8054  8083 W Parcel  : Expecting binder but got null!
+12-16 20:23:14.016  8054  8054 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+2026-12-16 20:23:14.739  I  SerialService: 'MFA-S64': GET http://164.52.223.163:4636/api/device/products/mapped?search=MFA-S64 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-16 20:23:14.958  I  SerialService: 'MFA-S64': GET http://164.52.223.163:4636/api/device/products/mapped?search=MFA-S64&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-16 20:23:15.180  I  SerialService: 'MFA-S64': GET http://164.52.223.163:4636/api/device/products/mapped?search=MFA-S64&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-16 20:23:15.391  I  SerialService: 'MFA-S64': GET http://164.52.223.163:4636/api/device/products/mapped?search=MFA-S64&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-16 20:23:15.427  I  SerialService: 'MFA-S64': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-16 20:23:15.429  I  SerialService: 'MFA-S64': server holds 0 RFID(s); taking the lowest free serial 1 (MFAS640001)
+2026-12-16 20:23:18.019  I  SerialService: 'MFA-S64': GET http://164.52.223.163:4636/api/device/products/mapped?search=MFA-S64 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-16 20:23:18.233  I  SerialService: 'MFA-S64': GET http://164.52.223.163:4636/api/device/products/mapped?search=MFA-S64&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-16 20:23:18.483  I  SerialService: 'MFA-S64': GET http://164.52.223.163:4636/api/device/products/mapped?search=MFA-S64&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-16 20:23:18.702  I  SerialService: 'MFA-S64': GET http://164.52.223.163:4636/api/device/products/mapped?search=MFA-S64&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-16 20:23:18.733  I  SerialService: 'MFA-S64': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-16 20:23:18.735  I  SerialService: 'MFA-S64': server holds 0 RFID(s); taking the lowest free serial 1 (MFAS640001)
+2026-12-16 20:23:19.492  I  Registration: Upload accepted for MFAS640001: HTTP 200 {"updated":1,"tags":[{"id":12255,"epc":"MFAS640001","itemCode":"MFA-S64","serialNo":1}]}
+2026-12-16 20:23:19.634  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-16 20:23:19.761  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-16 20:23:19.766  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-16 20:23:22.102  8054  8066 W System  : A resource failed to call CursorWindow.close. 
+12-16 20:23:22.102  8054  8066 W System  : A resource failed to call AbstractCursor.close. 
+12-16 20:23:22.102  8054  8066 W System  : A resource failed to call CursorWindow.close. 
+12-16 20:23:22.103  8054  8066 W System  : A resource failed to call AbstractCursor.close. 
+12-16 20:23:22.109  8054  8066 W System  : A resource failed to call CursorWindow.close. 
+12-16 20:23:22.109  8054  8066 W System  : A resource failed to call AbstractCursor.close. 
+12-16 20:23:22.109  8054  8066 W System  : A resource failed to call CursorWindow.close. 
+12-16 20:23:22.109  8054  8066 W System  : A resource failed to call AbstractCursor.close. 
+12-16 20:23:22.109  8054  8066 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-16 20:23:22.109  8054  8066 W System  : A resource failed to call SQLiteConnection.close. 
+12-16 20:23:22.110  8054  8066 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-16 20:23:22.110  8054  8066 W System  : A resource failed to call close. 
+12-16 20:23:57.337  8054  8083 W Parcel  : Expecting binder but got null!
+12-16 20:24:05.949  8054  8083 W Parcel  : Expecting binder but got null!
+2026-12-16 20:24:13.071  I  SerialService: 'MFA-S77': GET http://164.52.223.163:4636/api/device/products/mapped?search=MFA-S77 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-16 20:24:13.282  I  SerialService: 'MFA-S77': GET http://164.52.223.163:4636/api/device/products/mapped?search=MFA-S77&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-16 20:24:13.502  I  SerialService: 'MFA-S77': GET http://164.52.223.163:4636/api/device/products/mapped?search=MFA-S77&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-16 20:24:13.709  I  SerialService: 'MFA-S77': GET http://164.52.223.163:4636/api/device/products/mapped?search=MFA-S77&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-16 20:24:13.742  I  SerialService: 'MFA-S77': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-16 20:24:13.744  I  SerialService: 'MFA-S77': server holds 0 RFID(s); taking the lowest free serial 1 (MFAS770001)
+2026-12-16 20:24:14.501  I  SerialService: 'MFA-S77': GET http://164.52.223.163:4636/api/device/products/mapped?search=MFA-S77 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-16 20:24:14.894  I  SerialService: 'MFA-S77': GET http://164.52.223.163:4636/api/device/products/mapped?search=MFA-S77&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-16 20:24:15.160  I  SerialService: 'MFA-S77': GET http://164.52.223.163:4636/api/device/products/mapped?search=MFA-S77&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-16 20:24:15.467  I  SerialService: 'MFA-S77': GET http://164.52.223.163:4636/api/device/products/mapped?search=MFA-S77&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-16 20:24:15.501  I  SerialService: 'MFA-S77': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-16 20:24:15.503  I  SerialService: 'MFA-S77': server holds 0 RFID(s); taking the lowest free serial 1 (MFAS770001)
+2026-12-16 20:24:16.302  I  Registration: Upload accepted for MFAS770001: HTTP 200 {"updated":1,"tags":[{"id":12256,"epc":"MFAS770001","itemCode":"MFA-S77","serialNo":1}]}
+2026-12-16 20:24:16.445  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-16 20:24:16.577  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-16 20:24:16.581  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-16 20:24:25.861  8054  8083 W Parcel  : Expecting binder but got null!
+12-16 20:24:30.989  8054  8054 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+12-16 20:24:31.641  8054  8083 W Parcel  : Expecting binder but got null!
+12-16 20:24:49.987  8054  8066 W System  : A resource failed to call CursorWindow.close. 
+12-16 20:24:49.987  8054  8066 W System  : A resource failed to call AbstractCursor.close. 
+12-16 20:24:49.987  8054  8066 W System  : A resource failed to call CursorWindow.close. 
+12-16 20:24:49.987  8054  8066 W System  : A resource failed to call AbstractCursor.close. 
+12-16 20:24:49.987  8054  8066 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-16 20:24:49.987  8054  8066 W System  : A resource failed to call SQLiteConnection.close. 
+12-16 20:24:49.988  8054  8066 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-16 20:24:49.988  8054  8066 W System  : A resource failed to call close. 
+2026-12-16 20:24:54.498  I  SerialService: 'MFA-S49': GET http://164.52.223.163:4636/api/device/products/mapped?search=MFA-S49 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-16 20:24:54.719  I  SerialService: 'MFA-S49': GET http://164.52.223.163:4636/api/device/products/mapped?search=MFA-S49&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-16 20:24:55.411  I  SerialService: 'MFA-S49': GET http://164.52.223.163:4636/api/device/products/mapped?search=MFA-S49&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-16 20:24:55.736  I  SerialService: 'MFA-S49': GET http://164.52.223.163:4636/api/device/products/mapped?search=MFA-S49&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-16 20:24:55.764  I  SerialService: 'MFA-S49': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-16 20:24:55.765  I  SerialService: 'MFA-S49': server holds 0 RFID(s); taking the lowest free serial 1 (MFAS490001)
+2026-12-16 20:24:57.824  I  SerialService: 'MFA-S49': GET http://164.52.223.163:4636/api/device/products/mapped?search=MFA-S49 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-16 20:24:58.354  I  SerialService: 'MFA-S49': GET http://164.52.223.163:4636/api/device/products/mapped?search=MFA-S49&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-16 20:24:58.714  I  SerialService: 'MFA-S49': GET http://164.52.223.163:4636/api/device/products/mapped?search=MFA-S49&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-16 20:24:59.035  I  SerialService: 'MFA-S49': GET http://164.52.223.163:4636/api/device/products/mapped?search=MFA-S49&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-16 20:24:59.066  I  SerialService: 'MFA-S49': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-16 20:24:59.068  I  SerialService: 'MFA-S49': server holds 0 RFID(s); taking the lowest free serial 1 (MFAS490001)
+2026-12-16 20:24:59.811  I  Registration: Upload accepted for MFAS490001: HTTP 200 {"updated":1,"tags":[{"id":12257,"epc":"MFAS490001","itemCode":"MFA-S49","serialNo":1}]}
+2026-12-16 20:24:59.945  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-16 20:25:00.091  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-16 20:25:00.095  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-16 20:25:08.422  8054  8066 W System  : A resource failed to call CursorWindow.close. 
+12-16 20:25:08.422  8054  8066 W System  : A resource failed to call AbstractCursor.close. 
+12-16 20:25:08.422  8054  8066 W System  : A resource failed to call CursorWindow.close. 
+12-16 20:25:08.423  8054  8066 W System  : A resource failed to call AbstractCursor.close. 
+12-16 20:25:28.216  8054  8083 W Parcel  : Expecting binder but got null!
+12-16 20:25:38.403  8054  8083 W Parcel  : Expecting binder but got null!
+2026-12-16 20:25:43.468  I  SerialService: 'MFA-S16': GET http://164.52.223.163:4636/api/device/products/mapped?search=MFA-S16 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-16 20:25:43.688  I  SerialService: 'MFA-S16': GET http://164.52.223.163:4636/api/device/products/mapped?search=MFA-S16&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-16 20:25:43.937  I  SerialService: 'MFA-S16': GET http://164.52.223.163:4636/api/device/products/mapped?search=MFA-S16&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-16 20:25:44.162  I  SerialService: 'MFA-S16': GET http://164.52.223.163:4636/api/device/products/mapped?search=MFA-S16&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-16 20:25:44.193  I  SerialService: 'MFA-S16': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-16 20:25:44.194  I  SerialService: 'MFA-S16': server holds 0 RFID(s); taking the lowest free serial 1 (MFAS160001)
+2026-12-16 20:25:44.861  I  SerialService: 'MFA-S16': GET http://164.52.223.163:4636/api/device/products/mapped?search=MFA-S16 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-16 20:25:45.087  I  SerialService: 'MFA-S16': GET http://164.52.223.163:4636/api/device/products/mapped?search=MFA-S16&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-16 20:25:45.305  I  SerialService: 'MFA-S16': GET http://164.52.223.163:4636/api/device/products/mapped?search=MFA-S16&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-16 20:25:45.518  I  SerialService: 'MFA-S16': GET http://164.52.223.163:4636/api/device/products/mapped?search=MFA-S16&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-16 20:25:45.550  I  SerialService: 'MFA-S16': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-16 20:25:45.551  I  SerialService: 'MFA-S16': server holds 0 RFID(s); taking the lowest free serial 1 (MFAS160001)
+2026-12-16 20:25:46.327  I  Registration: Upload accepted for MFAS160001: HTTP 200 {"updated":1,"tags":[{"id":12258,"epc":"MFAS160001","itemCode":"MFA-S16","serialNo":1}]}
+2026-12-16 20:25:46.547  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-16 20:25:46.684  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-16 20:25:46.688  I  Registration: Uploaded 1 tag(s); 2 still pending
