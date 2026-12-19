@@ -1,0 +1,165 @@
+# pushed 2026-12-19 13:26:11.625 (backgrounded)
+# app=2.3 (build 14) device=Newland NLS-MT93 display=MT93-GL_V8.10.002_115006 android=15 (sdk 35) server=http://164.52.223.163:4636 location=TITLI BHILWARA
+# bytes 398728..417764
+
+12-19 12:01:10.611  5075  5083 W System  : A resource failed to call close. 
+12-19 12:01:10.612  5075  5083 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-19 12:01:10.612  5075  5083 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-19 12:01:10.613  5075  5083 W System  : A resource failed to call SQLiteConnection.close. 
+12-19 12:01:10.625  5075  5083 W System  : A resource failed to call close. 
+12-19 12:01:10.625  5075  5083 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-19 12:01:10.625  5075  5083 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-19 12:01:10.625  5075  5083 W System  : A resource failed to call SQLiteConnection.close. 
+12-19 12:01:10.626  5075  5083 W System  : A resource failed to call close. 
+12-19 12:01:10.626  5075  5083 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-19 12:01:10.626  5075  5083 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-19 12:01:10.627  5075  5083 W System  : A resource failed to call SQLiteConnection.close. 
+12-19 12:01:10.632  5075  5083 W System  : A resource failed to call close. 
+12-19 12:01:10.632  5075  5083 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-19 12:01:10.632  5075  5083 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-19 12:01:10.633  5075  5083 W System  : A resource failed to call SQLiteConnection.close. 
+12-19 12:01:10.634  5075  5083 W System  : A resource failed to call close. 
+12-19 12:01:10.634  5075  5083 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-19 12:01:10.634  5075  5083 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-19 12:01:10.634  5075  5083 W System  : A resource failed to call SQLiteConnection.close. 
+12-19 12:01:10.644  5075  5083 W System  : A resource failed to call close. 
+12-19 12:01:10.645  5075  5083 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-19 12:01:10.645  5075  5083 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-19 12:01:10.645  5075  5083 W System  : A resource failed to call SQLiteConnection.close. 
+2026-12-19 13:23:15.352  E  ProductSync: mapped page 1 failed
+java.net.ConnectException: Failed to connect to /164.52.223.163:4636
+	at com.android.okhttp.internal.io.RealConnection.connectSocket(RealConnection.java:145)
+	at com.android.okhttp.internal.io.RealConnection.connect(RealConnection.java:114)
+	at com.android.okhttp.internal.http.StreamAllocation.findConnection(StreamAllocation.java:186)
+	at com.android.okhttp.internal.http.StreamAllocation.findHealthyConnection(StreamAllocation.java:128)
+	at com.android.okhttp.internal.http.StreamAllocation.newStream(StreamAllocation.java:97)
+	at com.android.okhttp.internal.http.HttpEngine.connect(HttpEngine.java:289)
+	at com.android.okhttp.internal.http.HttpEngine.sendRequest(HttpEngine.java:232)
+	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.execute(HttpURLConnectionImpl.java:465)
+	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.getResponse(HttpURLConnectionImpl.java:411)
+	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.getResponseCode(HttpURLConnectionImpl.java:542)
+	at com.poxo.tittlifashionapplication.data.ProductSync.fetchAll(ProductSync.kt:297)
+	at com.poxo.tittlifashionapplication.data.ProductSync.fetchAll$default(ProductSync.kt:251)
+	at com.poxo.tittlifashionapplication.data.ProductSync.ensureFresh(ProductSync.kt:193)
+	at com.poxo.tittlifashionapplication.data.ProductSync.ensureFresh$default(ProductSync.kt:160)
+	at com.poxo.tittlifashionapplication.ui.registration.RegistrationActivity.syncMappedProductsOnOpen$lambda$58(RegistrationActivity.kt:912)
+	at com.poxo.tittlifashionapplication.ui.registration.RegistrationActivity.$r8$lambda$TT7FZ8zkUTc6x8w3XxDxD-_q_7g(RegistrationActivity.kt:0)
+	at com.poxo.tittlifashionapplication.ui.registration.RegistrationActivity$$ExternalSyntheticLambda51.run(D8$$SyntheticClass:0)
+	at java.lang.Thread.run(Thread.java:1571)
+2026-12-19 13:23:15.370  W  ProductSync: unmapped row-count probe failed
+java.net.ConnectException: Failed to connect to /164.52.223.163:4636
+	at com.android.okhttp.internal.io.RealConnection.connectSocket(RealConnection.java:145)
+	at com.android.okhttp.internal.io.RealConnection.connect(RealConnection.java:114)
+	at com.android.okhttp.internal.http.StreamAllocation.findConnection(StreamAllocation.java:186)
+	at com.android.okhttp.internal.http.StreamAllocation.findHealthyConnection(StreamAllocation.java:128)
+	at com.android.okhttp.internal.http.StreamAllocation.newStream(StreamAllocation.java:97)
+	at com.android.okhttp.internal.http.HttpEngine.connect(HttpEngine.java:289)
+	at com.android.okhttp.internal.http.HttpEngine.sendRequest(HttpEngine.java:232)
+	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.execute(HttpURLConnectionImpl.java:465)
+	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.getResponse(HttpURLConnectionImpl.java:411)
+	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.getResponseCode(HttpURLConnectionImpl.java:542)
+	at com.poxo.tittlifashionapplication.data.ProductSync.serverRowCount(ProductSync.kt:228)
+	at com.poxo.tittlifashionapplication.data.ProductSync.ensureFresh(ProductSync.kt:177)
+	at com.poxo.tittlifashionapplication.data.ProductSync.ensureFresh$default(ProductSync.kt:160)
+	at com.poxo.tittlifashionapplication.ui.registration.RegistrationActivity.syncMappedProductsOnOpen$lambda$58(RegistrationActivity.kt:990)
+	at com.poxo.tittlifashionapplication.ui.registration.RegistrationActivity.$r8$lambda$TT7FZ8zkUTc6x8w3XxDxD-_q_7g(RegistrationActivity.kt:0)
+	at com.poxo.tittlifashionapplication.ui.registration.RegistrationActivity$$ExternalSyntheticLambda51.run(D8$$SyntheticClass:0)
+	at java.lang.Thread.run(Thread.java:1571)
+2026-12-19 13:23:15.385  E  ProductSync: unmapped page 1 failed
+java.net.ConnectException: Failed to connect to /164.52.223.163:4636
+	at com.android.okhttp.internal.io.RealConnection.connectSocket(RealConnection.java:145)
+	at com.android.okhttp.internal.io.RealConnection.connect(RealConnection.java:114)
+	at com.android.okhttp.internal.http.StreamAllocation.findConnection(StreamAllocation.java:186)
+	at com.android.okhttp.internal.http.StreamAllocation.findHealthyConnection(StreamAllocation.java:128)
+	at com.android.okhttp.internal.http.StreamAllocation.newStream(StreamAllocation.java:97)
+	at com.android.okhttp.internal.http.HttpEngine.connect(HttpEngine.java:289)
+	at com.android.okhttp.internal.http.HttpEngine.sendRequest(HttpEngine.java:232)
+	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.execute(HttpURLConnectionImpl.java:465)
+	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.getResponse(HttpURLConnectionImpl.java:411)
+	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.getResponseCode(HttpURLConnectionImpl.java:542)
+	at com.poxo.tittlifashionapplication.data.ProductSync.fetchAll(ProductSync.kt:297)
+	at com.poxo.tittlifashionapplication.data.ProductSync.fetchAll$default(ProductSync.kt:251)
+	at com.poxo.tittlifashionapplication.data.ProductSync.ensureFresh(ProductSync.kt:193)
+	at com.poxo.tittlifashionapplication.data.ProductSync.ensureFresh$default(ProductSync.kt:160)
+	at com.poxo.tittlifashionapplication.ui.registration.RegistrationActivity.syncMappedProductsOnOpen$lambda$58(RegistrationActivity.kt:990)
+	at com.poxo.tittlifashionapplication.ui.registration.RegistrationActivity.$r8$lambda$TT7FZ8zkUTc6x8w3XxDxD-_q_7g(RegistrationActivity.kt:0)
+	at com.poxo.tittlifashionapplication.ui.registration.RegistrationActivity$$ExternalSyntheticLambda51.run(D8$$SyntheticClass:0)
+	at java.lang.Thread.run(Thread.java:1571)
+2026-12-19 13:23:15.529  W  Net: wifi DISCONNECTED — link had been up for 5778s
+2026-12-19 13:23:16.410  W  UhfSession: Could not power up the UHF reader
+2026-12-19 13:23:20.306  I  Net: wifi connected
+2026-12-19 13:23:20.307  W  Net: wifi is up but has NO internet (rssi -43 dBm)
+2026-12-19 13:23:20.345  I  Net: wifi has internet (rssi -43 dBm)
+12-19 13:23:28.366  5075  5075 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@cbd04b8
+12-19 13:23:37.675  5075  5075 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@9dd0539
+12-19 13:23:37.681  5075  5075 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+2026-12-19 13:23:41.703  E  ProductSync: mapped page 1 failed
+java.net.SocketTimeoutException: timeout
+	at com.android.okhttp.okio.Okio$3.newTimeoutException(Okio.java:214)
+	at com.android.okhttp.okio.AsyncTimeout.exit(AsyncTimeout.java:263)
+	at com.android.okhttp.okio.AsyncTimeout$2.read(AsyncTimeout.java:217)
+	at com.android.okhttp.okio.RealBufferedSource.indexOf(RealBufferedSource.java:307)
+	at com.android.okhttp.okio.RealBufferedSource.indexOf(RealBufferedSource.java:301)
+	at com.android.okhttp.okio.RealBufferedSource.readUtf8LineStrict(RealBufferedSource.java:197)
+	at com.android.okhttp.internal.http.Http1xStream.readResponse(Http1xStream.java:188)
+	at com.android.okhttp.internal.http.Http1xStream.readResponseHeaders(Http1xStream.java:129)
+	at com.android.okhttp.internal.http.HttpEngine.readNetworkResponse(HttpEngine.java:750)
+	at com.android.okhttp.internal.http.HttpEngine.readResponse(HttpEngine.java:622)
+	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.execute(HttpURLConnectionImpl.java:475)
+	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.getResponse(HttpURLConnectionImpl.java:411)
+	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.getResponseCode(HttpURLConnectionImpl.java:542)
+	at com.poxo.tittlifashionapplication.data.ProductSync.fetchAll(ProductSync.kt:297)
+	at com.poxo.tittlifashionapplication.data.ProductSync.fetchAll$default(ProductSync.kt:251)
+	at com.poxo.tittlifashionapplication.data.ProductSync.ensureFresh(ProductSync.kt:193)
+	at com.poxo.tittlifashionapplication.data.ProductSync.ensureFresh$default(ProductSync.kt:160)
+	at com.poxo.tittlifashionapplication.ui.registration.RegistrationActivity.refreshMappedProducts(RegistrationActivity.kt:1771)
+	at com.poxo.tittlifashionapplication.ui.registration.RegistrationActivity.onItemCodeSelectionChanged$lambda$25(RegistrationActivity.kt:381)
+	at com.poxo.tittlifashionapplication.ui.registration.RegistrationActivity.$r8$lambda$LWWnTSX6nv00dLcQIdEnwOerGvY(RegistrationActivity.kt:0)
+	at com.poxo.tittlifashionapplication.ui.registration.RegistrationActivity$$ExternalSyntheticLambda54.run(D8$$SyntheticClass:0)
+	at java.lang.Thread.run(Thread.java:1571)
+Caused by: java.net.SocketException: Socket closed
+	at java.net.SocketInputStream.read(SocketInputStream.java:188)
+	at java.net.SocketInputStream.read(SocketInputStream.java:143)
+	at com.android.okhttp.okio.Okio$2.read(Okio.java:138)
+	at com.android.okhttp.okio.AsyncTimeout$2.read(AsyncTimeout.java:213)
+	... 19 more
+2026-12-19 13:23:42.003  I  SerialService: 'ONA-142768': GET http://164.52.223.163:4636/api/device/products/mapped?search=ONA-142768 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-19 13:23:42.128  I  SerialService: 'ONA-142768': GET http://164.52.223.163:4636/api/device/products/mapped?search=ONA-142768&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-19 13:23:42.247  I  SerialService: 'ONA-142768': GET http://164.52.223.163:4636/api/device/products/mapped?search=ONA-142768&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-19 13:23:42.364  I  SerialService: 'ONA-142768': GET http://164.52.223.163:4636/api/device/products/mapped?search=ONA-142768&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-19 13:23:42.415  I  SerialService: 'ONA-142768': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-19 13:23:42.416  I  SerialService: 'ONA-142768': server holds 0 RFID(s); taking the lowest free serial 1 (ONA1427680001)
+2026-12-19 13:23:44.717  I  SerialService: 'ONA-142768': GET http://164.52.223.163:4636/api/device/products/mapped?search=ONA-142768 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-19 13:23:44.831  I  SerialService: 'ONA-142768': GET http://164.52.223.163:4636/api/device/products/mapped?search=ONA-142768&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-19 13:23:44.948  I  SerialService: 'ONA-142768': GET http://164.52.223.163:4636/api/device/products/mapped?search=ONA-142768&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-19 13:23:45.067  I  SerialService: 'ONA-142768': GET http://164.52.223.163:4636/api/device/products/mapped?search=ONA-142768&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-19 13:23:45.091  I  SerialService: 'ONA-142768': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-19 13:23:45.092  I  SerialService: 'ONA-142768': server holds 0 RFID(s); taking the lowest free serial 1 (ONA1427680001)
+12-19 13:23:47.203  5075  5083 W System  : A resource failed to call AbstractCursor.close. 
+12-19 13:23:47.204  5075  5083 W System  : A resource failed to call AbstractCursor.close. 
+2026-12-19 13:23:47.750  I  UhfSession: UHF reader powered up
+2026-12-19 13:23:48.731  I  Registration: Upload accepted for ONA1427680001: HTTP 200 {"updated":1,"tags":[{"id":12458,"epc":"ONA1427680001","itemCode":"ONA-142768","serialNo":1}]}
+2026-12-19 13:23:48.733  I  Registration: Uploaded 1 tag(s); 0 still pending
+12-19 13:23:54.314  5075  5075 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@a5fea47
+12-19 13:23:54.330  5075  7802 E BufferQueueProducer: [SurfaceView[com.poxo.tittlifashionapplication/com.poxo.tittlifashionapplication.ui.registration.RegistrationActivity]#30(BLAST Consumer)30](id:13d300000022,api:4,p:1494,c:5075) queueBuffer: BufferQueue has been abandoned
+12-19 13:23:54.336  5075  7802 E BufferQueueProducer: [SurfaceView[com.poxo.tittlifashionapplication/com.poxo.tittlifashionapplication.ui.registration.RegistrationActivity]#30(BLAST Consumer)30](id:13d300000022,api:4,p:1494,c:5075) cancelBuffer: BufferQueue has been abandoned
+12-19 13:23:54.339  5075  5086 E BufferQueueProducer: [SurfaceView[com.poxo.tittlifashionapplication/com.poxo.tittlifashionapplication.ui.registration.RegistrationActivity]#30(BLAST Consumer)30](id:13d300000022,api:4,p:1494,c:5075) cancelBuffer: BufferQueue has been abandoned
+12-19 13:23:54.340  5075  5086 E BufferQueueProducer: [SurfaceView[com.poxo.tittlifashionapplication/com.poxo.tittlifashionapplication.ui.registration.RegistrationActivity]#30(BLAST Consumer)30](id:13d300000022,api:4,p:1494,c:5075) cancelBuffer: BufferQueue has been abandoned
+12-19 13:23:54.341  5075  5086 E BufferQueueProducer: [SurfaceView[com.poxo.tittlifashionapplication/com.poxo.tittlifashionapplication.ui.registration.RegistrationActivity]#30(BLAST Consumer)30](id:13d300000022,api:4,p:1494,c:5075) cancelBuffer: BufferQueue has been abandoned
+12-19 13:23:54.342  5075  5086 E BufferQueueProducer: [SurfaceView[com.poxo.tittlifashionapplication/com.poxo.tittlifashionapplication.ui.registration.RegistrationActivity]#30(BLAST Consumer)30](id:13d300000022,api:4,p:1494,c:5075) cancelBuffer: BufferQueue has been abandoned
+2026-12-19 13:23:58.282  I  Net: Blank Audit: mapped-product sync started
+2026-12-19 13:23:58.283  I  Net: Blank Audit: opened, powering the UHF module up
+2026-12-19 13:23:59.170  I  UhfSession: UHF reader powered down: no screen is using the reader
+12-19 13:24:00.261  5075  5083 W System  : A resource failed to call close. 
+12-19 13:24:00.261  5075  5083 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-19 13:24:00.261  5075  5083 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-19 13:24:00.261  5075  5083 W System  : A resource failed to call SQLiteConnection.close. 
+2026-12-19 13:24:01.524  I  Net: Blank Audit: mapped-product sync finished (11708 row(s))
+2026-12-19 13:24:01.679  W  UhfSession: Could not power up the UHF reader
+12-19 13:24:01.748  5075  5075 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@71e68b
+12-19 13:24:20.205  5075  5075 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@77a9661
+2026-12-19 13:24:24.263  I  UhfSession: UHF reader powered up
+12-19 13:24:27.073  5075  5075 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@9ae6984
+2026-12-19 13:24:27.903  I  Net: Blank Audit: closed, releasing the UHF module
+12-19 13:24:27.909  5075  5075 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@1b15801
+2026-12-19 13:24:32.652  I  UhfSession: UHF reader powered down: no screen is using the reader
