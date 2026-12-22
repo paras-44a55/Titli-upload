@@ -1,0 +1,609 @@
+# pushed 2026-12-22 17:58:37.462 (backgrounded)
+# app=2.3 (build 14) device=Newland NLS-MT93 display=MT93-GL_V2.10.010_113007 android=13 (sdk 33) server=http://164.52.223.163:4636 location=TITLI FASHIONS SURAT
+# bytes 76906..143687
+
+12-22 17:42:36.642 14966 15003 W Parcel  : Expecting binder but got null!
+12-22 17:42:48.357 14966 14987 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-22 17:42:48.357 14966 14987 W System  : A resource failed to call SQLiteConnection.close. 
+12-22 17:42:48.357 14966 14987 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-22 17:42:48.357 14966 14987 W System  : A resource failed to call close. 
+2026-12-22 17:42:55.201  I  SerialService: 'RD-RAJMOTI': GET http://164.52.223.163:4636/api/device/products/mapped?search=RD-RAJMOTI -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-22 17:42:55.372  I  SerialService: 'RD-RAJMOTI': GET http://164.52.223.163:4636/api/device/products/mapped?search=RD-RAJMOTI&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-22 17:42:55.534  I  SerialService: 'RD-RAJMOTI': GET http://164.52.223.163:4636/api/device/products/mapped?search=RD-RAJMOTI&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-22 17:42:55.705  I  SerialService: 'RD-RAJMOTI': GET http://164.52.223.163:4636/api/device/products/mapped?search=RD-RAJMOTI&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-22 17:42:55.729  I  SerialService: 'RD-RAJMOTI': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-22 17:42:55.732  I  SerialService: 'RD-RAJMOTI': server holds 0 RFID(s); taking the lowest free serial 1 (RDRAJMOTI0001)
+2026-12-22 17:42:57.115  I  SerialService: 'RD-RAJMOTI': GET http://164.52.223.163:4636/api/device/products/mapped?search=RD-RAJMOTI -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-22 17:42:57.283  I  SerialService: 'RD-RAJMOTI': GET http://164.52.223.163:4636/api/device/products/mapped?search=RD-RAJMOTI&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-22 17:42:57.460  I  SerialService: 'RD-RAJMOTI': GET http://164.52.223.163:4636/api/device/products/mapped?search=RD-RAJMOTI&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-22 17:42:57.645  I  SerialService: 'RD-RAJMOTI': GET http://164.52.223.163:4636/api/device/products/mapped?search=RD-RAJMOTI&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-22 17:42:57.672  I  SerialService: 'RD-RAJMOTI': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-22 17:42:57.673  I  SerialService: 'RD-RAJMOTI': server holds 0 RFID(s); taking the lowest free serial 1 (RDRAJMOTI0001)
+2026-12-22 17:42:59.288  I  Registration: Upload accepted for RDRAJMOTI0001: HTTP 200 {"updated":1,"tags":[{"id":12568,"epc":"RDRAJMOTI0001","itemCode":"RD-RAJMOTI","serialNo":1}]}
+2026-12-22 17:42:59.447  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-22 17:42:59.525  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-22 17:42:59.529  I  Registration: Uploaded 1 tag(s); 2 still pending
+2026-12-22 17:43:21.647  I  SerialService: 'RD-RAJMOTI': server holds 1 RFID(s) [1]; taking the lowest free serial 2 (RDRAJMOTI0002)
+2026-12-22 17:43:22.429  I  Registration: Upload accepted for RDRAJMOTI0002: HTTP 200 {"updated":1,"tags":[{"id":12569,"epc":"RDRAJMOTI0002","itemCode":"RD-RAJMOTI","serialNo":2}]}
+2026-12-22 17:43:22.528  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-22 17:43:22.613  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-22 17:43:22.618  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-22 17:43:27.992 14966 14987 W System  : A resource failed to call CursorWindow.close. 
+12-22 17:43:27.992 14966 14987 W System  : A resource failed to call AbstractCursor.close. 
+12-22 17:43:28.005 14966 14987 W System  : A resource failed to call CursorWindow.close. 
+12-22 17:43:28.005 14966 14987 W System  : A resource failed to call AbstractCursor.close. 
+12-22 17:43:28.006 14966 14987 W System  : A resource failed to call CursorWindow.close. 
+12-22 17:43:28.006 14966 14987 W System  : A resource failed to call AbstractCursor.close. 
+12-22 17:43:28.006 14966 14987 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-22 17:43:28.007 14966 14987 W System  : A resource failed to call SQLiteConnection.close. 
+12-22 17:43:28.007 14966 14987 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-22 17:43:28.007 14966 14987 W System  : A resource failed to call close. 
+2026-12-22 17:43:40.028  I  SerialService: 'RD-RAJMOTI': server holds 2 RFID(s) [1, 2]; taking the lowest free serial 3 (RDRAJMOTI0003)
+2026-12-22 17:43:40.827  I  Registration: Upload accepted for RDRAJMOTI0003: HTTP 200 {"updated":1,"tags":[{"id":12570,"epc":"RDRAJMOTI0003","itemCode":"RD-RAJMOTI","serialNo":3}]}
+2026-12-22 17:43:41.031  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-22 17:43:41.241  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-22 17:43:41.246  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-22 17:43:48.448 14966 14987 W System  : A resource failed to call CursorWindow.close. 
+12-22 17:43:48.448 14966 14987 W System  : A resource failed to call AbstractCursor.close. 
+2026-12-22 17:44:05.638  I  SerialService: 'RD-RAJMOTI': server holds 3 RFID(s) [1, 2, 3]; taking the lowest free serial 4 (RDRAJMOTI0004)
+12-22 17:44:06.305 14966 14987 W System  : A resource failed to call CursorWindow.close. 
+12-22 17:44:06.305 14966 14987 W System  : A resource failed to call AbstractCursor.close. 
+2026-12-22 17:44:06.336  I  Registration: Upload accepted for RDRAJMOTI0004: HTTP 200 {"updated":1,"tags":[{"id":12571,"epc":"RDRAJMOTI0004","itemCode":"RD-RAJMOTI","serialNo":4}]}
+2026-12-22 17:44:06.546  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-22 17:44:06.637  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-22 17:44:06.641  I  Registration: Uploaded 1 tag(s); 2 still pending
+2026-12-22 17:44:28.711  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+12-22 17:44:28.734 14966 15003 W Parcel  : Expecting binder but got null!
+2026-12-22 17:44:28.793  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+12-22 17:44:35.587 14966 15003 W Parcel  : Expecting binder but got null!
+12-22 17:44:43.236 14966 14966 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+12-22 17:44:43.845 14966 15003 W Parcel  : Expecting binder but got null!
+12-22 17:44:47.721 14966 14966 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+12-22 17:44:50.236 14966 14987 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-22 17:44:50.236 14966 14987 W System  : A resource failed to call SQLiteConnection.close. 
+12-22 17:44:50.236 14966 14987 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-22 17:44:50.236 14966 14987 W System  : A resource failed to call close. 
+2026-12-22 17:44:52.855  I  SerialService: 'RD-KULFI': GET http://164.52.223.163:4636/api/device/products/mapped?search=RD-KULFI -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-22 17:44:53.195  I  SerialService: 'RD-KULFI': GET http://164.52.223.163:4636/api/device/products/mapped?search=RD-KULFI&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-22 17:44:53.433  I  SerialService: 'RD-KULFI': GET http://164.52.223.163:4636/api/device/products/mapped?search=RD-KULFI&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-22 17:44:53.624  I  SerialService: 'RD-KULFI': GET http://164.52.223.163:4636/api/device/products/mapped?search=RD-KULFI&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-22 17:44:53.642  I  SerialService: 'RD-KULFI': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-22 17:44:53.644  I  SerialService: 'RD-KULFI': server holds 0 RFID(s); taking the lowest free serial 1 (RDKULFI0001)
+2026-12-22 17:44:54.459  I  SerialService: 'RD-KULFI': GET http://164.52.223.163:4636/api/device/products/mapped?search=RD-KULFI -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-22 17:44:54.723  I  SerialService: 'RD-KULFI': GET http://164.52.223.163:4636/api/device/products/mapped?search=RD-KULFI&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-22 17:44:54.939  I  SerialService: 'RD-KULFI': GET http://164.52.223.163:4636/api/device/products/mapped?search=RD-KULFI&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-22 17:44:55.136  I  SerialService: 'RD-KULFI': GET http://164.52.223.163:4636/api/device/products/mapped?search=RD-KULFI&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-22 17:44:55.152  I  SerialService: 'RD-KULFI': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-22 17:44:55.154  I  SerialService: 'RD-KULFI': server holds 0 RFID(s); taking the lowest free serial 1 (RDKULFI0001)
+2026-12-22 17:44:55.846  I  Registration: Upload accepted for RDKULFI0001: HTTP 200 {"updated":1,"tags":[{"id":12572,"epc":"RDKULFI0001","itemCode":"RD-KULFI","serialNo":1}]}
+2026-12-22 17:44:55.938  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-22 17:44:56.450  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-22 17:44:56.456  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-22 17:45:25.793 14966 14987 W System  : A resource failed to call CursorWindow.close. 
+12-22 17:45:25.794 14966 14987 W System  : A resource failed to call AbstractCursor.close. 
+12-22 17:45:25.796 14966 14987 W System  : A resource failed to call CursorWindow.close. 
+12-22 17:45:25.796 14966 14987 W System  : A resource failed to call AbstractCursor.close. 
+12-22 17:45:25.797 14966 14987 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-22 17:45:25.797 14966 14987 W System  : A resource failed to call SQLiteConnection.close. 
+12-22 17:45:25.798 14966 14987 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-22 17:45:25.799 14966 14987 W System  : A resource failed to call close. 
+2026-12-22 17:45:34.338  I  SerialService: 'RD-KULFI': server holds 1 RFID(s) [1]; taking the lowest free serial 2 (RDKULFI0002)
+2026-12-22 17:45:35.153  I  Registration: Upload accepted for RDKULFI0002: HTTP 200 {"updated":1,"tags":[{"id":12573,"epc":"RDKULFI0002","itemCode":"RD-KULFI","serialNo":2}]}
+2026-12-22 17:45:35.256  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-22 17:45:35.346  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-22 17:45:35.349  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-22 17:45:44.524 14966 14987 W System  : A resource failed to call CursorWindow.close. 
+12-22 17:45:44.524 14966 14987 W System  : A resource failed to call AbstractCursor.close. 
+12-22 17:45:52.159 14966 15003 W Parcel  : Expecting binder but got null!
+12-22 17:46:03.449 14966 15003 W Parcel  : Expecting binder but got null!
+12-22 17:46:06.666 14966 14966 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+2026-12-22 17:46:12.617  I  SerialService: 'RD-SWEETS': GET http://164.52.223.163:4636/api/device/products/mapped?search=RD-SWEETS -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-22 17:46:12.839  I  SerialService: 'RD-SWEETS': GET http://164.52.223.163:4636/api/device/products/mapped?search=RD-SWEETS&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-22 17:46:13.014  I  SerialService: 'RD-SWEETS': GET http://164.52.223.163:4636/api/device/products/mapped?search=RD-SWEETS&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-22 17:46:13.176  I  SerialService: 'RD-SWEETS': GET http://164.52.223.163:4636/api/device/products/mapped?search=RD-SWEETS&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-22 17:46:13.205  I  SerialService: 'RD-SWEETS': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-22 17:46:13.207  I  SerialService: 'RD-SWEETS': server holds 0 RFID(s); taking the lowest free serial 1 (RDSWEETS0001)
+2026-12-22 17:46:14.364  I  SerialService: 'RD-SWEETS': GET http://164.52.223.163:4636/api/device/products/mapped?search=RD-SWEETS -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-22 17:46:14.554  I  SerialService: 'RD-SWEETS': GET http://164.52.223.163:4636/api/device/products/mapped?search=RD-SWEETS&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-22 17:46:14.759  I  SerialService: 'RD-SWEETS': GET http://164.52.223.163:4636/api/device/products/mapped?search=RD-SWEETS&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-22 17:46:15.047  I  SerialService: 'RD-SWEETS': GET http://164.52.223.163:4636/api/device/products/mapped?search=RD-SWEETS&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-22 17:46:15.085  I  SerialService: 'RD-SWEETS': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-22 17:46:15.086  I  SerialService: 'RD-SWEETS': server holds 0 RFID(s); taking the lowest free serial 1 (RDSWEETS0001)
+2026-12-22 17:46:15.774  I  Registration: Upload accepted for RDSWEETS0001: HTTP 200 {"updated":1,"tags":[{"id":12574,"epc":"RDSWEETS0001","itemCode":"RD-SWEETS","serialNo":1}]}
+2026-12-22 17:46:15.904  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-22 17:46:15.995  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-22 17:46:15.997  I  Registration: Uploaded 1 tag(s); 2 still pending
+2026-12-22 17:46:35.745  I  SerialService: 'RD-SWEETS': server holds 1 RFID(s) [1]; taking the lowest free serial 2 (RDSWEETS0002)
+2026-12-22 17:46:36.541  I  Registration: Upload accepted for RDSWEETS0002: HTTP 200 {"updated":1,"tags":[{"id":12575,"epc":"RDSWEETS0002","itemCode":"RD-SWEETS","serialNo":2}]}
+2026-12-22 17:46:36.625  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-22 17:46:36.746  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-22 17:46:36.750  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-22 17:46:45.775 14966 14987 W System  : A resource failed to call CursorWindow.close. 
+12-22 17:46:45.775 14966 14987 W System  : A resource failed to call AbstractCursor.close. 
+12-22 17:46:45.782 14966 14987 W System  : A resource failed to call CursorWindow.close. 
+12-22 17:46:45.782 14966 14987 W System  : A resource failed to call AbstractCursor.close. 
+12-22 17:46:45.782 14966 14987 W System  : A resource failed to call CursorWindow.close. 
+12-22 17:46:45.782 14966 14987 W System  : A resource failed to call AbstractCursor.close. 
+12-22 17:46:45.783 14966 14987 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-22 17:46:45.783 14966 14987 W System  : A resource failed to call SQLiteConnection.close. 
+12-22 17:46:45.783 14966 14987 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-22 17:46:45.783 14966 14987 W System  : A resource failed to call close. 
+2026-12-22 17:46:50.920  I  SerialService: 'RD-SWEETS': server holds 2 RFID(s) [1, 2]; taking the lowest free serial 3 (RDSWEETS0003)
+2026-12-22 17:46:51.624  I  Registration: Upload accepted for RDSWEETS0003: HTTP 200 {"updated":1,"tags":[{"id":12576,"epc":"RDSWEETS0003","itemCode":"RD-SWEETS","serialNo":3}]}
+2026-12-22 17:46:51.733  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-22 17:46:51.816  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-22 17:46:51.820  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-22 17:46:59.375 14966 15003 W Parcel  : Expecting binder but got null!
+12-22 17:47:03.154 14966 14987 W System  : A resource failed to call CursorWindow.close. 
+12-22 17:47:03.154 14966 14987 W System  : A resource failed to call AbstractCursor.close. 
+12-22 17:47:06.928 14966 15003 W Parcel  : Expecting binder but got null!
+2026-12-22 17:47:25.288  I  SerialService: 'RD-BHUMIKA': GET http://164.52.223.163:4636/api/device/products/mapped?search=RD-BHUMIKA -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-22 17:47:25.494  I  SerialService: 'RD-BHUMIKA': GET http://164.52.223.163:4636/api/device/products/mapped?search=RD-BHUMIKA&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-22 17:47:25.657  I  SerialService: 'RD-BHUMIKA': GET http://164.52.223.163:4636/api/device/products/mapped?search=RD-BHUMIKA&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-22 17:47:25.866  I  SerialService: 'RD-BHUMIKA': GET http://164.52.223.163:4636/api/device/products/mapped?search=RD-BHUMIKA&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-22 17:47:25.891  I  SerialService: 'RD-BHUMIKA': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-22 17:47:25.893  I  SerialService: 'RD-BHUMIKA': server holds 0 RFID(s); taking the lowest free serial 1 (RDBHUMIKA0001)
+2026-12-22 17:47:27.688  I  SerialService: 'RD-BHUMIKA': GET http://164.52.223.163:4636/api/device/products/mapped?search=RD-BHUMIKA -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-22 17:47:27.863  I  SerialService: 'RD-BHUMIKA': GET http://164.52.223.163:4636/api/device/products/mapped?search=RD-BHUMIKA&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-22 17:47:28.064  I  SerialService: 'RD-BHUMIKA': GET http://164.52.223.163:4636/api/device/products/mapped?search=RD-BHUMIKA&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-22 17:47:28.258  I  SerialService: 'RD-BHUMIKA': GET http://164.52.223.163:4636/api/device/products/mapped?search=RD-BHUMIKA&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-22 17:47:28.291  I  SerialService: 'RD-BHUMIKA': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-22 17:47:28.292  I  SerialService: 'RD-BHUMIKA': server holds 0 RFID(s); taking the lowest free serial 1 (RDBHUMIKA0001)
+2026-12-22 17:47:29.002  I  Registration: Upload accepted for RDBHUMIKA0001: HTTP 200 {"updated":1,"tags":[{"id":12577,"epc":"RDBHUMIKA0001","itemCode":"RD-BHUMIKA","serialNo":1}]}
+2026-12-22 17:47:29.091  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-22 17:47:29.193  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-22 17:47:29.197  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-22 17:48:03.478 14966 14987 W System  : A resource failed to call CursorWindow.close. 
+12-22 17:48:03.478 14966 14987 W System  : A resource failed to call AbstractCursor.close. 
+12-22 17:48:03.479 14966 14987 W System  : A resource failed to call CursorWindow.close. 
+12-22 17:48:03.479 14966 14987 W System  : A resource failed to call AbstractCursor.close. 
+12-22 17:48:03.479 14966 14987 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-22 17:48:03.479 14966 14987 W System  : A resource failed to call SQLiteConnection.close. 
+12-22 17:48:03.480 14966 14987 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-22 17:48:03.480 14966 14987 W System  : A resource failed to call close. 
+2026-12-22 17:48:07.793  I  SerialService: 'RD-BHUMIKA': server holds 1 RFID(s) [1]; taking the lowest free serial 2 (RDBHUMIKA0002)
+2026-12-22 17:48:08.481  I  Registration: Upload accepted for RDBHUMIKA0002: HTTP 200 {"updated":1,"tags":[{"id":12578,"epc":"RDBHUMIKA0002","itemCode":"RD-BHUMIKA","serialNo":2}]}
+2026-12-22 17:48:08.578  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-22 17:48:08.658  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-22 17:48:08.662  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-22 17:48:23.085 14966 14987 W System  : A resource failed to call CursorWindow.close. 
+12-22 17:48:23.085 14966 14987 W System  : A resource failed to call AbstractCursor.close. 
+2026-12-22 17:48:27.658  I  SerialService: 'RD-BHUMIKA': server holds 2 RFID(s) [1, 2]; taking the lowest free serial 3 (RDBHUMIKA0003)
+2026-12-22 17:48:28.349  I  Registration: Upload accepted for RDBHUMIKA0003: HTTP 200 {"updated":1,"tags":[{"id":12579,"epc":"RDBHUMIKA0003","itemCode":"RD-BHUMIKA","serialNo":3}]}
+2026-12-22 17:48:28.435  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-22 17:48:28.568  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-22 17:48:28.572  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-22 17:48:40.326 14966 14987 W System  : A resource failed to call CursorWindow.close. 
+12-22 17:48:40.326 14966 14987 W System  : A resource failed to call AbstractCursor.close. 
+2026-12-22 17:48:44.203  I  SerialService: 'RD-BHUMIKA': server holds 3 RFID(s) [1, 2, 3]; taking the lowest free serial 4 (RDBHUMIKA0004)
+2026-12-22 17:48:45.032  I  Registration: Upload accepted for RDBHUMIKA0004: HTTP 200 {"updated":1,"tags":[{"id":12580,"epc":"RDBHUMIKA0004","itemCode":"RD-BHUMIKA","serialNo":4}]}
+2026-12-22 17:48:45.129  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-22 17:48:45.214  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-22 17:48:45.218  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-22 17:48:56.804 14966 14987 W System  : A resource failed to call CursorWindow.close. 
+12-22 17:48:56.804 14966 14987 W System  : A resource failed to call AbstractCursor.close. 
+12-22 17:49:05.636 14966 15003 W Parcel  : Expecting binder but got null!
+12-22 17:49:12.329 14966 14966 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+12-22 17:49:13.291 14966 15003 W Parcel  : Expecting binder but got null!
+12-22 17:49:18.228 14966 15003 W Parcel  : Expecting binder but got null!
+12-22 17:49:19.545 14966 14966 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+2026-12-22 17:49:23.128  I  SerialService: 'RD-A-2': GET http://164.52.223.163:4636/api/device/products/mapped?search=RD-A-2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-22 17:49:23.350  I  SerialService: 'RD-A-2': GET http://164.52.223.163:4636/api/device/products/mapped?search=RD-A-2&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-22 17:49:23.534  I  SerialService: 'RD-A-2': GET http://164.52.223.163:4636/api/device/products/mapped?search=RD-A-2&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-22 17:49:23.720  I  SerialService: 'RD-A-2': GET http://164.52.223.163:4636/api/device/products/mapped?search=RD-A-2&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-22 17:49:23.745  I  SerialService: 'RD-A-2': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-22 17:49:23.746  I  SerialService: 'RD-A-2': server holds 0 RFID(s); taking the lowest free serial 1 (RDA20001)
+2026-12-22 17:49:25.195  I  SerialService: 'RD-A-2': GET http://164.52.223.163:4636/api/device/products/mapped?search=RD-A-2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-22 17:49:25.376  I  SerialService: 'RD-A-2': GET http://164.52.223.163:4636/api/device/products/mapped?search=RD-A-2&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-22 17:49:25.545  I  SerialService: 'RD-A-2': GET http://164.52.223.163:4636/api/device/products/mapped?search=RD-A-2&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-22 17:49:25.735  I  SerialService: 'RD-A-2': GET http://164.52.223.163:4636/api/device/products/mapped?search=RD-A-2&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-22 17:49:25.764  I  SerialService: 'RD-A-2': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-22 17:49:25.766  I  SerialService: 'RD-A-2': server holds 0 RFID(s); taking the lowest free serial 1 (RDA20001)
+2026-12-22 17:49:27.344  I  Registration: Upload accepted for RDA20001: HTTP 200 {"updated":1,"tags":[{"id":12581,"epc":"RDA20001","itemCode":"RD-A-2","serialNo":1}]}
+2026-12-22 17:49:27.444  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-22 17:49:27.521  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-22 17:49:27.524  I  Registration: Uploaded 1 tag(s); 2 still pending
+2026-12-22 17:49:50.946  I  SerialService: 'RD-A-2': server holds 1 RFID(s) [1]; taking the lowest free serial 2 (RDA20002)
+2026-12-22 17:49:51.742  I  Registration: Upload accepted for RDA20002: HTTP 200 {"updated":1,"tags":[{"id":12582,"epc":"RDA20002","itemCode":"RD-A-2","serialNo":2}]}
+2026-12-22 17:49:51.821  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-22 17:49:51.944  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-22 17:49:51.948  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-22 17:49:56.093 14966 14987 W System  : A resource failed to call CursorWindow.close. 
+12-22 17:49:56.093 14966 14987 W System  : A resource failed to call AbstractCursor.close. 
+12-22 17:49:56.097 14966 14987 W System  : A resource failed to call CursorWindow.close. 
+12-22 17:49:56.097 14966 14987 W System  : A resource failed to call AbstractCursor.close. 
+12-22 17:49:56.097 14966 14987 W System  : A resource failed to call CursorWindow.close. 
+12-22 17:49:56.097 14966 14987 W System  : A resource failed to call AbstractCursor.close. 
+12-22 17:49:56.097 14966 14987 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-22 17:49:56.097 14966 14987 W System  : A resource failed to call SQLiteConnection.close. 
+12-22 17:49:56.098 14966 14987 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-22 17:49:56.098 14966 14987 W System  : A resource failed to call close. 
+2026-12-22 17:50:06.355  I  SerialService: 'RD-A-2': server holds 2 RFID(s) [1, 2]; taking the lowest free serial 3 (RDA20003)
+2026-12-22 17:50:07.216  I  Registration: Upload accepted for RDA20003: HTTP 200 {"updated":1,"tags":[{"id":12583,"epc":"RDA20003","itemCode":"RD-A-2","serialNo":3}]}
+2026-12-22 17:50:07.314  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-22 17:50:07.407  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-22 17:50:07.409  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-22 17:50:15.920 14966 14987 W System  : A resource failed to call CursorWindow.close. 
+12-22 17:50:15.920 14966 14987 W System  : A resource failed to call AbstractCursor.close. 
+12-22 17:50:25.654 14966 15003 W Parcel  : Expecting binder but got null!
+12-22 17:50:33.767 14966 14966 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+12-22 17:50:34.325 14966 15003 W Parcel  : Expecting binder but got null!
+2026-12-22 17:50:48.047  I  SerialService: 'RD-ONCE-MORE': GET http://164.52.223.163:4636/api/device/products/mapped?search=RD-ONCE-MORE -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-22 17:50:48.218  I  SerialService: 'RD-ONCE-MORE': GET http://164.52.223.163:4636/api/device/products/mapped?search=RD-ONCE-MORE&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-22 17:50:48.382  I  SerialService: 'RD-ONCE-MORE': GET http://164.52.223.163:4636/api/device/products/mapped?search=RD-ONCE-MORE&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-22 17:50:48.544  I  SerialService: 'RD-ONCE-MORE': GET http://164.52.223.163:4636/api/device/products/mapped?search=RD-ONCE-MORE&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-22 17:50:48.567  I  SerialService: 'RD-ONCE-MORE': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-22 17:50:48.569  I  SerialService: 'RD-ONCE-MORE': server holds 0 RFID(s); taking the lowest free serial 1 (RDONCEMORE0001)
+2026-12-22 17:50:49.326  I  SerialService: 'RD-ONCE-MORE': GET http://164.52.223.163:4636/api/device/products/mapped?search=RD-ONCE-MORE -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-22 17:50:49.749  I  SerialService: 'RD-ONCE-MORE': GET http://164.52.223.163:4636/api/device/products/mapped?search=RD-ONCE-MORE&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-22 17:50:49.929  I  SerialService: 'RD-ONCE-MORE': GET http://164.52.223.163:4636/api/device/products/mapped?search=RD-ONCE-MORE&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-22 17:50:50.103  I  SerialService: 'RD-ONCE-MORE': GET http://164.52.223.163:4636/api/device/products/mapped?search=RD-ONCE-MORE&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-22 17:50:50.133  I  SerialService: 'RD-ONCE-MORE': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-22 17:50:50.135  I  SerialService: 'RD-ONCE-MORE': server holds 0 RFID(s); taking the lowest free serial 1 (RDONCEMORE0001)
+2026-12-22 17:50:51.117  I  Registration: Upload accepted for RDONCEMORE0001: HTTP 200 {"updated":1,"tags":[{"id":12584,"epc":"RDONCEMORE0001","itemCode":"RD-ONCE-MORE","serialNo":1}]}
+2026-12-22 17:50:51.192  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-22 17:50:51.286  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-22 17:50:51.291  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-22 17:50:51.331 14966 14987 W System  : A resource failed to call CursorWindow.close. 
+12-22 17:50:51.331 14966 14987 W System  : A resource failed to call AbstractCursor.close. 
+12-22 17:50:51.332 14966 14987 W System  : A resource failed to call CursorWindow.close. 
+12-22 17:50:51.333 14966 14987 W System  : A resource failed to call AbstractCursor.close. 
+2026-12-22 17:51:17.761  I  SerialService: 'RD-ONCE-MORE': server holds 1 RFID(s) [1]; taking the lowest free serial 2 (RDONCEMORE0002)
+2026-12-22 17:51:18.710  I  Registration: Upload accepted for RDONCEMORE0002: HTTP 200 {"updated":1,"tags":[{"id":12585,"epc":"RDONCEMORE0002","itemCode":"RD-ONCE-MORE","serialNo":2}]}
+2026-12-22 17:51:18.974  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-22 17:51:18.997  I  SerialService: 'RD-ONCE-MORE': server holds 2 RFID(s) [1, 2]; taking the lowest free serial 3 (RDONCEMORE0003)
+2026-12-22 17:51:19.060  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-22 17:51:19.065  I  Registration: Uploaded 1 tag(s); 2 still pending
+2026-12-22 17:51:22.208  W  Registration: Write failed: Write Failed after 3 attempts. Keep tag close and try again.
+12-22 17:51:26.642 14966 14987 W System  : A resource failed to call CursorWindow.close. 
+12-22 17:51:26.642 14966 14987 W System  : A resource failed to call AbstractCursor.close. 
+12-22 17:51:26.643 14966 14987 W System  : A resource failed to call CursorWindow.close. 
+12-22 17:51:26.643 14966 14987 W System  : A resource failed to call AbstractCursor.close. 
+12-22 17:51:26.654 14966 14987 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-22 17:51:26.655 14966 14987 W System  : A resource failed to call SQLiteConnection.close. 
+12-22 17:51:26.656 14966 14987 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-22 17:51:26.656 14966 14987 W System  : A resource failed to call close. 
+2026-12-22 17:51:46.410  I  SerialService: 'RD-ONCE-MORE': server holds 2 RFID(s) [1, 2]; taking the lowest free serial 3 (RDONCEMORE0003)
+12-22 17:51:47.021 14966 14987 W System  : A resource failed to call CursorWindow.close. 
+12-22 17:51:47.021 14966 14987 W System  : A resource failed to call AbstractCursor.close. 
+2026-12-22 17:51:47.234  I  Registration: Upload accepted for RDONCEMORE0003: HTTP 200 {"updated":1,"tags":[{"id":12586,"epc":"RDONCEMORE0003","itemCode":"RD-ONCE-MORE","serialNo":3}]}
+2026-12-22 17:51:47.327  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-22 17:51:47.519  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-22 17:51:47.526  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-22 17:52:52.234 14966 15003 W Parcel  : Expecting binder but got null!
+12-22 17:53:01.749 14966 15003 W Parcel  : Expecting binder but got null!
+12-22 17:53:04.472 14966 14966 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+2026-12-22 17:53:08.563  I  SerialService: 'RD-COCKTAIL-1': GET http://164.52.223.163:4636/api/device/products/mapped?search=RD-COCKTAIL-1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-22 17:53:08.754  I  SerialService: 'RD-COCKTAIL-1': GET http://164.52.223.163:4636/api/device/products/mapped?search=RD-COCKTAIL-1&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-22 17:53:08.919  I  SerialService: 'RD-COCKTAIL-1': GET http://164.52.223.163:4636/api/device/products/mapped?search=RD-COCKTAIL-1&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-22 17:53:09.083  I  SerialService: 'RD-COCKTAIL-1': GET http://164.52.223.163:4636/api/device/products/mapped?search=RD-COCKTAIL-1&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-22 17:53:09.116  I  SerialService: 'RD-COCKTAIL-1': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-22 17:53:09.117  I  SerialService: 'RD-COCKTAIL-1': server holds 0 RFID(s); taking the lowest free serial 1 (RDCOCKTAIL10001)
+2026-12-22 17:53:10.043  I  SerialService: 'RD-COCKTAIL-1': GET http://164.52.223.163:4636/api/device/products/mapped?search=RD-COCKTAIL-1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-22 17:53:10.228  I  SerialService: 'RD-COCKTAIL-1': GET http://164.52.223.163:4636/api/device/products/mapped?search=RD-COCKTAIL-1&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-22 17:53:10.462  I  SerialService: 'RD-COCKTAIL-1': GET http://164.52.223.163:4636/api/device/products/mapped?search=RD-COCKTAIL-1&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-22 17:53:10.652  I  SerialService: 'RD-COCKTAIL-1': GET http://164.52.223.163:4636/api/device/products/mapped?search=RD-COCKTAIL-1&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-22 17:53:10.694  I  SerialService: 'RD-COCKTAIL-1': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-22 17:53:10.696  I  SerialService: 'RD-COCKTAIL-1': server holds 0 RFID(s); taking the lowest free serial 1 (RDCOCKTAIL10001)
+2026-12-22 17:53:11.485  I  Registration: Upload accepted for RDCOCKTAIL10001: HTTP 200 {"updated":1,"tags":[{"id":12587,"epc":"RDCOCKTAIL10001","itemCode":"RD-COCKTAIL-1","serialNo":1}]}
+2026-12-22 17:53:11.602  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-22 17:53:11.705  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-22 17:53:11.709  I  Registration: Uploaded 1 tag(s); 2 still pending
+2026-12-22 17:53:29.788  I  SerialService: 'RD-COCKTAIL-1': server holds 1 RFID(s) [1]; taking the lowest free serial 2 (RDCOCKTAIL10002)
+2026-12-22 17:53:30.464  I  Registration: Upload accepted for RDCOCKTAIL10002: HTTP 200 {"updated":1,"tags":[{"id":12588,"epc":"RDCOCKTAIL10002","itemCode":"RD-COCKTAIL-1","serialNo":2}]}
+2026-12-22 17:53:30.541  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-22 17:53:30.620  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-22 17:53:30.623  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-22 17:53:47.419 14966 14987 W System  : A resource failed to call CursorWindow.close. 
+12-22 17:53:47.420 14966 14987 W System  : A resource failed to call AbstractCursor.close. 
+12-22 17:53:47.427 14966 14987 W System  : A resource failed to call CursorWindow.close. 
+12-22 17:53:47.427 14966 14987 W System  : A resource failed to call AbstractCursor.close. 
+12-22 17:53:47.428 14966 14987 W System  : A resource failed to call CursorWindow.close. 
+12-22 17:53:47.428 14966 14987 W System  : A resource failed to call AbstractCursor.close. 
+12-22 17:53:47.428 14966 14987 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-22 17:53:47.429 14966 14987 W System  : A resource failed to call SQLiteConnection.close. 
+12-22 17:53:47.429 14966 14987 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-22 17:53:47.429 14966 14987 W System  : A resource failed to call close. 
+2026-12-22 17:54:02.532  I  SerialService: 'RD-COCKTAIL-1': server holds 2 RFID(s) [1, 2]; taking the lowest free serial 3 (RDCOCKTAIL10003)
+2026-12-22 17:54:03.233  I  Registration: Upload accepted for RDCOCKTAIL10003: HTTP 200 {"updated":1,"tags":[{"id":12589,"epc":"RDCOCKTAIL10003","itemCode":"RD-COCKTAIL-1","serialNo":3}]}
+2026-12-22 17:54:03.313  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-22 17:54:03.395  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-22 17:54:03.400  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-22 17:54:07.170 14966 14987 W System  : A resource failed to call CursorWindow.close. 
+12-22 17:54:07.170 14966 14987 W System  : A resource failed to call AbstractCursor.close. 
+12-22 17:54:43.624 14966 15003 W Parcel  : Expecting binder but got null!
+12-22 17:54:50.688 14966 14966 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+12-22 17:54:51.255 14966 15003 W Parcel  : Expecting binder but got null!
+2026-12-22 17:55:02.641  I  SerialService: 'RD-GAJI-B': GET http://164.52.223.163:4636/api/device/products/mapped?search=RD-GAJI-B -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-22 17:55:03.942  I  SerialService: 'RD-GAJI-B': GET http://164.52.223.163:4636/api/device/products/mapped?search=RD-GAJI-B&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-22 17:55:04.128  I  SerialService: 'RD-GAJI-B': GET http://164.52.223.163:4636/api/device/products/mapped?search=RD-GAJI-B&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-22 17:55:04.521  I  SerialService: 'RD-GAJI-B': GET http://164.52.223.163:4636/api/device/products/mapped?search=RD-GAJI-B&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-22 17:55:04.552  I  SerialService: 'RD-GAJI-B': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-22 17:55:04.554  I  SerialService: 'RD-GAJI-B': server holds 0 RFID(s); taking the lowest free serial 1 (RDGAJIB0001)
+2026-12-22 17:55:05.668  I  SerialService: 'RD-GAJI-B': GET http://164.52.223.163:4636/api/device/products/mapped?search=RD-GAJI-B -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-22 17:55:05.879  I  SerialService: 'RD-GAJI-B': GET http://164.52.223.163:4636/api/device/products/mapped?search=RD-GAJI-B&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-22 17:55:06.039  I  SerialService: 'RD-GAJI-B': GET http://164.52.223.163:4636/api/device/products/mapped?search=RD-GAJI-B&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-22 17:55:06.199  I  SerialService: 'RD-GAJI-B': GET http://164.52.223.163:4636/api/device/products/mapped?search=RD-GAJI-B&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-22 17:55:06.229  I  SerialService: 'RD-GAJI-B': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-22 17:55:06.230  I  SerialService: 'RD-GAJI-B': server holds 0 RFID(s); taking the lowest free serial 1 (RDGAJIB0001)
+2026-12-22 17:55:06.936  I  Registration: Upload accepted for RDGAJIB0001: HTTP 200 {"updated":1,"tags":[{"id":12590,"epc":"RDGAJIB0001","itemCode":"RD-GAJI-B","serialNo":1}]}
+2026-12-22 17:55:07.012  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-22 17:55:07.212  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-22 17:55:07.215  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-22 17:55:40.978 14966 14987 W System  : A resource failed to call CursorWindow.close. 
+12-22 17:55:40.978 14966 14987 W System  : A resource failed to call AbstractCursor.close. 
+12-22 17:55:40.979 14966 14987 W System  : A resource failed to call CursorWindow.close. 
+12-22 17:55:40.979 14966 14987 W System  : A resource failed to call AbstractCursor.close. 
+12-22 17:55:40.979 14966 14987 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-22 17:55:40.979 14966 14987 W System  : A resource failed to call SQLiteConnection.close. 
+12-22 17:55:40.981 14966 14987 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-22 17:55:40.981 14966 14987 W System  : A resource failed to call close. 
+2026-12-22 17:56:05.067  I  SerialService: 'RD-GAJI-B': server holds 1 RFID(s) [1]; taking the lowest free serial 2 (RDGAJIB0002)
+2026-12-22 17:56:05.917  I  Registration: Upload accepted for RDGAJIB0002: HTTP 200 {"updated":1,"tags":[{"id":12591,"epc":"RDGAJIB0002","itemCode":"RD-GAJI-B","serialNo":2}]}
+2026-12-22 17:56:05.995  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-22 17:56:06.059  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-22 17:56:06.063  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-22 17:56:23.925 14966 14987 W System  : A resource failed to call CursorWindow.close. 
+12-22 17:56:23.925 14966 14987 W System  : A resource failed to call AbstractCursor.close. 
+12-22 17:56:25.427 14966 15003 W Parcel  : Expecting binder but got null!
+12-22 17:56:31.214 14966 15003 W Parcel  : Expecting binder but got null!
+2026-12-22 17:57:12.376  I  SerialService: 'RD-GAJI-LAKDA-PATTA': GET http://164.52.223.163:4636/api/device/products/mapped?search=RD-GAJI-LAKDA-PATTA -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-22 17:57:12.537  I  SerialService: 'RD-GAJI-LAKDA-PATTA': GET http://164.52.223.163:4636/api/device/products/mapped?search=RD-GAJI-LAKDA-PATTA&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-22 17:57:12.824  I  SerialService: 'RD-GAJI-LAKDA-PATTA': GET http://164.52.223.163:4636/api/device/products/mapped?search=RD-GAJI-LAKDA-PATTA&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-22 17:57:12.997  I  SerialService: 'RD-GAJI-LAKDA-PATTA': GET http://164.52.223.163:4636/api/device/products/mapped?search=RD-GAJI-LAKDA-PATTA&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-22 17:57:13.019  I  SerialService: 'RD-GAJI-LAKDA-PATTA': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-22 17:57:13.021  I  SerialService: 'RD-GAJI-LAKDA-PATTA': server holds 0 RFID(s); taking the lowest free serial 1 (RDGAJILAKDAPATTA0001)
+2026-12-22 17:57:17.338  I  SerialService: 'RD-GAJI-LAKDA-PATTA': GET http://164.52.223.163:4636/api/device/products/mapped?search=RD-GAJI-LAKDA-PATTA -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-22 17:57:17.501  I  SerialService: 'RD-GAJI-LAKDA-PATTA': GET http://164.52.223.163:4636/api/device/products/mapped?search=RD-GAJI-LAKDA-PATTA&locationId=1 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-22 17:57:17.671  I  SerialService: 'RD-GAJI-LAKDA-PATTA': GET http://164.52.223.163:4636/api/device/products/mapped?search=RD-GAJI-LAKDA-PATTA&locationId=2 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-22 17:57:17.885  I  SerialService: 'RD-GAJI-LAKDA-PATTA': GET http://164.52.223.163:4636/api/device/products/mapped?search=RD-GAJI-LAKDA-PATTA&locationId=4 -> HTTP 200, 0 item(s), total=0, 0 matching row(s), no serial: {"items":[],"total":0,"page":1,"pageSize":0}
+2026-12-22 17:57:17.917  I  SerialService: 'RD-GAJI-LAKDA-PATTA': no RFID found at any of 4 scope(s) (locations [1, 2, 4]) - treating as unregistered
+2026-12-22 17:57:17.919  I  SerialService: 'RD-GAJI-LAKDA-PATTA': server holds 0 RFID(s); taking the lowest free serial 1 (RDGAJILAKDAPATTA0001)
+2026-12-22 17:57:18.807  I  Registration: Upload accepted for RDGAJILAKDAPATTA0001: HTTP 200 {"updated":1,"tags":[{"id":12592,"epc":"RDGAJILAKDAPATTA0001","itemCode":"RD-GAJI-LAKDA-PATTA","serialNo":1}]}
+2026-12-22 17:57:18.897  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-22 17:57:19.010  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-22 17:57:19.013  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-22 17:57:45.987 14966 14987 W System  : A resource failed to call CursorWindow.close. 
+12-22 17:57:45.988 14966 14987 W System  : A resource failed to call AbstractCursor.close. 
+12-22 17:57:45.990 14966 14987 W System  : A resource failed to call CursorWindow.close. 
+12-22 17:57:45.990 14966 14987 W System  : A resource failed to call AbstractCursor.close. 
+12-22 17:57:45.991 14966 14987 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-22 17:57:45.991 14966 14987 W System  : A resource failed to call SQLiteConnection.close. 
+12-22 17:57:45.993 14966 14987 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-22 17:57:45.994 14966 14987 W System  : A resource failed to call close. 
+2026-12-22 17:57:52.246  I  SerialService: 'RD-GAJI-LAKDA-PATTA': server holds 1 RFID(s) [1]; taking the lowest free serial 2 (RDGAJILAKDAPATTA0002)
+2026-12-22 17:57:52.952  I  Registration: Upload accepted for RDGAJILAKDAPATTA0002: HTTP 200 {"updated":1,"tags":[{"id":12593,"epc":"RDGAJILAKDAPATTA0002","itemCode":"RD-GAJI-LAKDA-PATTA","serialNo":2}]}
+2026-12-22 17:57:53.081  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-22 17:57:53.170  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-22 17:57:53.173  I  Registration: Uploaded 1 tag(s); 2 still pending
+12-22 17:58:04.716 14966 14987 W System  : A resource failed to call CursorWindow.close. 
+12-22 17:58:04.716 14966 14987 W System  : A resource failed to call AbstractCursor.close. 
+2026-12-22 17:58:29.578  I  SerialService: 'RD-GAJI-LAKDA-PATTA': server holds 2 RFID(s) [1, 2]; taking the lowest free serial 3 (RDGAJILAKDAPATTA0003)
+2026-12-22 17:58:30.428  I  Registration: Upload accepted for RDGAJILAKDAPATTA0003: HTTP 200 {"updated":1,"tags":[{"id":12594,"epc":"RDGAJILAKDAPATTA0003","itemCode":"RD-GAJI-LAKDA-PATTA","serialNo":3}]}
+2026-12-22 17:58:30.535  E  Registration: Upload rejected for DBY12790001
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12116,"epc":"DBY12790001","itemCode":"DBY-1279","serialNo":1}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790001 is already registered to a different tag (id 1, item )."}
+2026-12-22 17:58:30.619  E  Registration: Upload rejected for DBY12790002
+  POST http://164.52.223.163:4636/api/device/tags/serialise
+  payload: {"tags":[{"id":12117,"epc":"DBY12790002","itemCode":"DBY-1279","serialNo":2}]}
+  HTTP 409
+  response: {"message":"EPC DBY12790002 is already registered to a different tag (id 2, item )."}
+2026-12-22 17:58:30.621  I  Registration: Uploaded 1 tag(s); 2 still pending
