@@ -1,0 +1,110 @@
+# pushed 2026-12-22 20:12:52.779 (backgrounded)
+# app=2.3 (build 14) device=Newland NLS-MT93 display=MT93-GL_V2.10.010_113007 android=13 (sdk 33) server=http://164.52.223.163:4636 location=TITLI FASHIONS SURAT
+# bytes 186511..199090
+
+2026-12-22 19:50:03.769  I  ProductSync: unmapped for location 1 needed 6 page(s): 1191 row(s), server reported 1191
+2026-12-22 19:50:17.993  E  ProductSync: mapped page 1 failed
+java.net.SocketException: Software caused connection abort
+	at java.net.SocketInputStream.socketRead0(Native Method)
+	at java.net.SocketInputStream.socketRead(SocketInputStream.java:118)
+	at java.net.SocketInputStream.read(SocketInputStream.java:173)
+	at java.net.SocketInputStream.read(SocketInputStream.java:143)
+	at com.android.okhttp.okio.Okio$2.read(Okio.java:138)
+	at com.android.okhttp.okio.AsyncTimeout$2.read(AsyncTimeout.java:213)
+	at com.android.okhttp.okio.RealBufferedSource.read(RealBufferedSource.java:51)
+	at com.android.okhttp.internal.http.Http1xStream$ChunkedSource.read(Http1xStream.java:441)
+	at com.android.okhttp.okio.RealBufferedSource$1.read(RealBufferedSource.java:372)
+	at sun.nio.cs.StreamDecoder.readBytes(StreamDecoder.java:291)
+	at sun.nio.cs.StreamDecoder.implRead(StreamDecoder.java:355)
+	at sun.nio.cs.StreamDecoder.read(StreamDecoder.java:181)
+	at java.io.InputStreamReader.read(InputStreamReader.java:180)
+	at java.io.BufferedReader.read1(BufferedReader.java:221)
+	at java.io.BufferedReader.read(BufferedReader.java:298)
+	at java.io.Reader.read(Reader.java:229)
+	at kotlin.io.TextStreamsKt.copyTo(ReadWrite.kt:132)
+	at kotlin.io.TextStreamsKt.copyTo$default(ReadWrite.kt:125)
+	at kotlin.io.TextStreamsKt.readText(ReadWrite.kt:112)
+	at com.poxo.tittlifashionapplication.data.ProductSync.fetchAll(ProductSync.kt:314)
+	at com.poxo.tittlifashionapplication.data.ProductSync.fetchAll$default(ProductSync.kt:251)
+	at com.poxo.tittlifashionapplication.ui.sync.SyncDataActivity.startSync$lambda$30(SyncDataActivity.kt:319)
+	at com.poxo.tittlifashionapplication.ui.sync.SyncDataActivity.$r8$lambda$4Yj5XQwDlDeGkby0wdofE0TbQWU(Unknown Source:0)
+	at com.poxo.tittlifashionapplication.ui.sync.SyncDataActivity$$ExternalSyntheticLambda19.run(D8$$SyntheticClass:0)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1137)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:637)
+	at java.lang.Thread.run(Thread.java:1012)
+2026-12-22 20:11:17.346  W  Net: wifi DISCONNECTED — link had been up for 8968s
+12-22 20:11:31.156 14966 15003 W Parcel  : Expecting binder but got null!
+--------- beginning of system
+12-22 20:11:31.173 14966 14966 W VRI[MainActivity]: Cancelling event (no window focus):KeyEvent { action=ACTION_UP, keyCode=KEYCODE_BACK, scanCode=158, metaState=0, flags=0x28, repeatCount=0, eventTime=892496117568811, downTime=892496106550000, deviceId=4, source=0x101, displayId=-1 }
+12-22 20:11:31.174 14966 14966 W VRI[MainActivity]: Cancelling event (no window focus):KeyEvent { action=ACTION_UP, keyCode=KEYCODE_BACK, scanCode=158, metaState=0, flags=0x28, repeatCount=0, eventTime=892496117568811, downTime=892496106550000, deviceId=4, source=0x101, displayId=-1 }
+12-22 20:11:31.174 14966 14966 W VRI[MainActivity]: Cancelling event (no window focus):KeyEvent { action=ACTION_UP, keyCode=KEYCODE_BACK, scanCode=158, metaState=0, flags=0x28, repeatCount=0, eventTime=892496117568811, downTime=892496106550000, deviceId=4, source=0x101, displayId=-1 }
+12-22 20:11:31.174 14966 14966 W VRI[MainActivity]: Cancelling event (no window focus):KeyEvent { action=ACTION_UP, keyCode=KEYCODE_BACK, scanCode=158, metaState=0, flags=0x28, repeatCount=0, eventTime=892496117568811, downTime=892496106550000, deviceId=4, source=0x101, displayId=-1 }
+12-22 20:11:31.174 14966 14966 W VRI[MainActivity]: Cancelling event (no window focus):KeyEvent { action=ACTION_UP, keyCode=KEYCODE_BACK, scanCode=158, metaState=0, flags=0x28, repeatCount=0, eventTime=892496117568811, downTime=892496106550000, deviceId=4, source=0x101, displayId=-1 }
+12-22 20:11:31.174 14966 14966 W VRI[MainActivity]: Cancelling event (no window focus):KeyEvent { action=ACTION_UP, keyCode=KEYCODE_BACK, scanCode=158, metaState=0, flags=0x28, repeatCount=0, eventTime=892496117568811, downTime=892496106550000, deviceId=4, source=0x101, displayId=-1 }
+12-22 20:11:31.443 14966 14966 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+12-22 20:11:31.640 14966 15003 W Parcel  : Expecting binder but got null!
+2026-12-22 20:12:38.465  I  Session: app=2.3 (build 14) device=Newland NLS-MT93 display=MT93-GL_V2.10.010_113007 android=13 (sdk 33) server=<not configured> location=TITLI FASHIONS SURAT
+2026-12-22 20:12:38.473  I  LogUploader: Automatic log push on: paras-44a55/Titli-upload@log every 30 min as NLS-MT93-a45d6041
+--------- beginning of main
+12-22 20:12:38.640  3470  3470 W hionapplication: Accessing hidden method Landroid/view/ViewGroup;->makeOptionalFitsSystemWindows()V (unsupported, reflection, allowed)
+12-22 20:12:38.654  3470  3508 W System.err: java.net.ConnectException: Failed to connect to /164.52.223.163:4636
+12-22 20:12:38.654  3470  3508 W System.err: 	at com.android.okhttp.internal.io.RealConnection.connectSocket(RealConnection.java:147)
+12-22 20:12:38.654  3470  3508 W System.err: 	at com.android.okhttp.internal.io.RealConnection.connect(RealConnection.java:116)
+12-22 20:12:38.654  3470  3508 W System.err: 	at com.android.okhttp.internal.http.StreamAllocation.findConnection(StreamAllocation.java:186)
+12-22 20:12:38.654  3470  3508 W System.err: 	at com.android.okhttp.internal.http.StreamAllocation.findHealthyConnection(StreamAllocation.java:128)
+12-22 20:12:38.655  3470  3508 W System.err: 	at com.android.okhttp.internal.http.StreamAllocation.newStream(StreamAllocation.java:97)
+12-22 20:12:38.655  3470  3508 W System.err: 	at com.android.okhttp.internal.http.HttpEngine.connect(HttpEngine.java:289)
+12-22 20:12:38.655  3470  3508 W System.err: 	at com.android.okhttp.internal.http.HttpEngine.sendRequest(HttpEngine.java:232)
+12-22 20:12:38.655  3470  3508 W System.err: 	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.execute(HttpURLConnectionImpl.java:465)
+12-22 20:12:38.655  3470  3508 W System.err: 	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.getResponse(HttpURLConnectionImpl.java:411)
+12-22 20:12:38.655  3470  3508 W System.err: 	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.getResponseCode(HttpURLConnectionImpl.java:542)
+12-22 20:12:38.655  3470  3508 W System.err: 	at com.poxo.tittlifashionapplication.ui.login.LoginActivity.checkBaseUrlAndLoadDevices$lambda$28(LoginActivity.kt:395)
+12-22 20:12:38.655  3470  3508 W System.err: 	at com.poxo.tittlifashionapplication.ui.login.LoginActivity.$r8$lambda$nxYQi5EMqmj3SGEKoN4CwSW-lYY(Unknown Source:0)
+12-22 20:12:38.655  3470  3508 W System.err: 	at com.poxo.tittlifashionapplication.ui.login.LoginActivity$$ExternalSyntheticLambda18.run(D8$$SyntheticClass:0)
+12-22 20:12:38.655  3470  3508 W System.err: 	at java.lang.Thread.run(Thread.java:1012)
+12-22 20:12:38.709  3470  3470 E FBI     : Can't load library: dlopen failed: library "libmagtsync.so" not found
+12-22 20:12:38.770  3470  3503 W Parcel  : Expecting binder but got null!
+12-22 20:12:39.924  3470  3503 W Parcel  : Expecting binder but got null!
+12-22 20:12:41.285  3470  3608 W System.err: java.net.ConnectException: Failed to connect to /164.52.223.163:4636
+12-22 20:12:41.285  3470  3608 W System.err: 	at com.android.okhttp.internal.io.RealConnection.connectSocket(RealConnection.java:147)
+12-22 20:12:41.285  3470  3608 W System.err: 	at com.android.okhttp.internal.io.RealConnection.connect(RealConnection.java:116)
+12-22 20:12:41.285  3470  3608 W System.err: 	at com.android.okhttp.internal.http.StreamAllocation.findConnection(StreamAllocation.java:186)
+12-22 20:12:41.285  3470  3608 W System.err: 	at com.android.okhttp.internal.http.StreamAllocation.findHealthyConnection(StreamAllocation.java:128)
+12-22 20:12:41.285  3470  3608 W System.err: 	at com.android.okhttp.internal.http.StreamAllocation.newStream(StreamAllocation.java:97)
+12-22 20:12:41.285  3470  3608 W System.err: 	at com.android.okhttp.internal.http.HttpEngine.connect(HttpEngine.java:289)
+12-22 20:12:41.285  3470  3608 W System.err: 	at com.android.okhttp.internal.http.HttpEngine.sendRequest(HttpEngine.java:232)
+12-22 20:12:41.285  3470  3608 W System.err: 	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.execute(HttpURLConnectionImpl.java:465)
+12-22 20:12:41.285  3470  3608 W System.err: 	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.connect(HttpURLConnectionImpl.java:131)
+12-22 20:12:41.285  3470  3608 W System.err: 	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.getOutputStream(HttpURLConnectionImpl.java:262)
+12-22 20:12:41.285  3470  3608 W System.err: 	at com.poxo.tittlifashionapplication.ui.login.LoginActivity.postLoginJson(LoginActivity.kt:323)
+12-22 20:12:41.285  3470  3608 W System.err: 	at com.poxo.tittlifashionapplication.ui.login.LoginActivity.onCreate$lambda$16$lambda$15(LoginActivity.kt:189)
+12-22 20:12:41.285  3470  3608 W System.err: 	at com.poxo.tittlifashionapplication.ui.login.LoginActivity.$r8$lambda$Xz32VlLMl48hetfwRdBO7U_TEF4(Unknown Source:0)
+12-22 20:12:41.285  3470  3608 W System.err: 	at com.poxo.tittlifashionapplication.ui.login.LoginActivity$$ExternalSyntheticLambda7.run(D8$$SyntheticClass:0)
+12-22 20:12:41.285  3470  3608 W System.err: 	at java.lang.Thread.run(Thread.java:1012)
+12-22 20:12:41.310  3470  3503 W Parcel  : Expecting binder but got null!
+12-22 20:12:41.395  3470  3503 W Parcel  : Expecting binder but got null!
+12-22 20:12:42.864  3470  3611 W System.err: java.net.ConnectException: Failed to connect to /164.52.223.163:4636
+12-22 20:12:42.864  3470  3611 W System.err: 	at com.android.okhttp.internal.io.RealConnection.connectSocket(RealConnection.java:147)
+12-22 20:12:42.864  3470  3611 W System.err: 	at com.android.okhttp.internal.io.RealConnection.connect(RealConnection.java:116)
+12-22 20:12:42.864  3470  3611 W System.err: 	at com.android.okhttp.internal.http.StreamAllocation.findConnection(StreamAllocation.java:186)
+12-22 20:12:42.865  3470  3611 W System.err: 	at com.android.okhttp.internal.http.StreamAllocation.findHealthyConnection(StreamAllocation.java:128)
+12-22 20:12:42.865  3470  3611 W System.err: 	at com.android.okhttp.internal.http.StreamAllocation.newStream(StreamAllocation.java:97)
+12-22 20:12:42.865  3470  3611 W System.err: 	at com.android.okhttp.internal.http.HttpEngine.connect(HttpEngine.java:289)
+12-22 20:12:42.865  3470  3611 W System.err: 	at com.android.okhttp.internal.http.HttpEngine.sendRequest(HttpEngine.java:232)
+12-22 20:12:42.865  3470  3611 W System.err: 	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.execute(HttpURLConnectionImpl.java:465)
+12-22 20:12:42.865  3470  3611 W System.err: 	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.connect(HttpURLConnectionImpl.java:131)
+12-22 20:12:42.865  3470  3611 W System.err: 	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.getOutputStream(HttpURLConnectionImpl.java:262)
+12-22 20:12:42.865  3470  3611 W System.err: 	at com.poxo.tittlifashionapplication.ui.login.LoginActivity.postLoginJson(LoginActivity.kt:323)
+12-22 20:12:42.865  3470  3611 W System.err: 	at com.poxo.tittlifashionapplication.ui.login.LoginActivity.onCreate$lambda$16$lambda$15(LoginActivity.kt:189)
+12-22 20:12:42.865  3470  3611 W System.err: 	at com.poxo.tittlifashionapplication.ui.login.LoginActivity.$r8$lambda$Xz32VlLMl48hetfwRdBO7U_TEF4(Unknown Source:0)
+12-22 20:12:42.865  3470  3611 W System.err: 	at com.poxo.tittlifashionapplication.ui.login.LoginActivity$$ExternalSyntheticLambda7.run(D8$$SyntheticClass:0)
+12-22 20:12:42.865  3470  3611 W System.err: 	at java.lang.Thread.run(Thread.java:1012)
+12-22 20:12:42.888  3470  3503 W Parcel  : Expecting binder but got null!
+12-22 20:12:42.991  3470  3503 W Parcel  : Expecting binder but got null!
+2026-12-22 20:12:50.131  I  Net: wifi connected
+2026-12-22 20:12:50.133  W  Net: wifi is up but has NO internet (rssi -73 dBm)
+2026-12-22 20:12:50.165  I  Net: wifi has internet (rssi -73 dBm)
+12-22 20:12:50.259  3470  3483 W System  : A resource failed to call close. 
+12-22 20:12:50.260  3470  3483 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-22 20:12:50.260  3470  3483 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-22 20:12:50.260  3470  3483 W System  : A resource failed to call SQLiteConnection.close. 
