@@ -1,0 +1,85 @@
+# pushed 2026-12-24 14:41:54.947 (backgrounded)
+# app=2.3 (build 14) device=Newland NLS-MT93 display=MT93-GL_V8.10.002_115006 android=15 (sdk 35) server=http://164.52.223.163:4636 location=TITLI BHILWARA
+# bytes 62421..72871
+
+2026-12-24 00:08:35.175  W  Net: wifi DISCONNECTED — link had been up for 21006s
+2026-12-24 00:09:10.077  I  Net: wifi connected
+2026-12-24 00:09:10.090  W  Net: wifi is up but has NO internet (rssi -52 dBm)
+2026-12-24 00:09:10.123  I  Net: wifi has internet (rssi -52 dBm)
+12-24 14:39:59.415 16585 16585 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@7d74274
+12-24 14:40:08.539 16585 26456 W System.err: java.net.ConnectException: Failed to connect to /164.52.223.163:4636
+12-24 14:40:08.539 16585 26456 W System.err: 	at com.android.okhttp.internal.io.RealConnection.connectSocket(RealConnection.java:145)
+12-24 14:40:08.539 16585 26456 W System.err: 	at com.android.okhttp.internal.io.RealConnection.connect(RealConnection.java:114)
+12-24 14:40:08.539 16585 26456 W System.err: 	at com.android.okhttp.internal.http.StreamAllocation.findConnection(StreamAllocation.java:186)
+12-24 14:40:08.539 16585 26456 W System.err: 	at com.android.okhttp.internal.http.StreamAllocation.findHealthyConnection(StreamAllocation.java:128)
+12-24 14:40:08.539 16585 26456 W System.err: 	at com.android.okhttp.internal.http.StreamAllocation.newStream(StreamAllocation.java:97)
+12-24 14:40:08.539 16585 26456 W System.err: 	at com.android.okhttp.internal.http.HttpEngine.connect(HttpEngine.java:289)
+12-24 14:40:08.539 16585 26456 W System.err: 	at com.android.okhttp.internal.http.HttpEngine.sendRequest(HttpEngine.java:232)
+12-24 14:40:08.539 16585 26456 W System.err: 	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.execute(HttpURLConnectionImpl.java:465)
+12-24 14:40:08.539 16585 26456 W System.err: 	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.connect(HttpURLConnectionImpl.java:131)
+12-24 14:40:08.539 16585 26456 W System.err: 	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.getOutputStream(HttpURLConnectionImpl.java:262)
+12-24 14:40:08.539 16585 26456 W System.err: 	at com.poxo.tittlifashionapplication.ui.login.LoginActivity.postLoginJson(LoginActivity.kt:323)
+12-24 14:40:08.539 16585 26456 W System.err: 	at com.poxo.tittlifashionapplication.ui.login.LoginActivity.onCreate$lambda$16$lambda$15(LoginActivity.kt:189)
+12-24 14:40:08.539 16585 26456 W System.err: 	at com.poxo.tittlifashionapplication.ui.login.LoginActivity.$r8$lambda$Xz32VlLMl48hetfwRdBO7U_TEF4(LoginActivity.kt:0)
+12-24 14:40:08.539 16585 26456 W System.err: 	at com.poxo.tittlifashionapplication.ui.login.LoginActivity$$ExternalSyntheticLambda7.run(D8$$SyntheticClass:0)
+12-24 14:40:08.539 16585 26456 W System.err: 	at java.lang.Thread.run(Thread.java:1571)
+12-24 14:40:08.542 16585 16585 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@9544151
+2026-12-24 14:40:08.545  W  Net: wifi DISCONNECTED — link had been up for 52258s
+2026-12-24 14:40:10.840  I  Net: wifi connected
+2026-12-24 14:40:10.846  W  Net: wifi is up but has NO internet (rssi -53 dBm)
+2026-12-24 14:40:10.872  I  Net: wifi has internet (rssi -53 dBm)
+12-24 14:40:15.717 16585 16585 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@ae20076
+12-24 14:40:32.226 16585 26508 W System.err: java.net.SocketTimeoutException: failed to connect to /164.52.223.163 (port 4636) from /192.168.29.223 (port 35708) after 15000ms
+12-24 14:40:32.231 16585 26508 W System.err: 	at libcore.io.IoBridge.connectErrno(IoBridge.java:234)
+12-24 14:40:32.231 16585 26508 W System.err: 	at libcore.io.IoBridge.connect(IoBridge.java:178)
+12-24 14:40:32.232 16585 26508 W System.err: 	at java.net.PlainSocketImpl.socketConnect(PlainSocketImpl.java:142)
+12-24 14:40:32.232 16585 26508 W System.err: 	at java.net.AbstractPlainSocketImpl.doConnect(AbstractPlainSocketImpl.java:390)
+12-24 14:40:32.232 16585 26508 W System.err: 	at java.net.AbstractPlainSocketImpl.connectToAddress(AbstractPlainSocketImpl.java:230)
+12-24 14:40:32.232 16585 26508 W System.err: 	at java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:212)
+12-24 14:40:32.232 16585 26508 W System.err: 	at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:436)
+12-24 14:40:32.232 16585 26508 W System.err: 	at java.net.Socket.connect(Socket.java:646)
+12-24 14:40:32.232 16585 26508 W System.err: 	at com.android.okhttp.internal.Platform.connectSocket(Platform.java:182)
+12-24 14:40:32.232 16585 26508 W System.err: 	at com.android.okhttp.internal.io.RealConnection.connectSocket(RealConnection.java:143)
+12-24 14:40:32.232 16585 26508 W System.err: 	at com.android.okhttp.internal.io.RealConnection.connect(RealConnection.java:114)
+12-24 14:40:32.232 16585 26508 W System.err: 	at com.android.okhttp.internal.http.StreamAllocation.findConnection(StreamAllocation.java:186)
+12-24 14:40:32.232 16585 26508 W System.err: 	at com.android.okhttp.internal.http.StreamAllocation.findHealthyConnection(StreamAllocation.java:128)
+12-24 14:40:32.232 16585 26508 W System.err: 	at com.android.okhttp.internal.http.StreamAllocation.newStream(StreamAllocation.java:97)
+12-24 14:40:32.232 16585 26508 W System.err: 	at com.android.okhttp.internal.http.HttpEngine.connect(HttpEngine.java:289)
+12-24 14:40:32.233 16585 26508 W System.err: 	at com.android.okhttp.internal.http.HttpEngine.sendRequest(HttpEngine.java:232)
+12-24 14:40:32.233 16585 26508 W System.err: 	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.execute(HttpURLConnectionImpl.java:465)
+12-24 14:40:32.233 16585 26508 W System.err: 	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.connect(HttpURLConnectionImpl.java:131)
+12-24 14:40:32.233 16585 26508 W System.err: 	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.getOutputStream(HttpURLConnectionImpl.java:262)
+12-24 14:40:32.233 16585 26508 W System.err: 	at com.poxo.tittlifashionapplication.ui.login.LoginActivity.postLoginJson(LoginActivity.kt:323)
+12-24 14:40:32.233 16585 26508 W System.err: 	at com.poxo.tittlifashionapplication.ui.login.LoginActivity.onCreate$lambda$16$lambda$15(LoginActivity.kt:189)
+12-24 14:40:32.233 16585 26508 W System.err: 	at com.poxo.tittlifashionapplication.ui.login.LoginActivity.$r8$lambda$Xz32VlLMl48hetfwRdBO7U_TEF4(LoginActivity.kt:0)
+12-24 14:40:32.233 16585 26508 W System.err: 	at com.poxo.tittlifashionapplication.ui.login.LoginActivity$$ExternalSyntheticLambda7.run(D8$$SyntheticClass:0)
+12-24 14:40:32.233 16585 26508 W System.err: 	at java.lang.Thread.run(Thread.java:1571)
+12-24 14:40:32.234 16585 16585 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@355965e
+12-24 14:40:37.167 16585 16585 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@aa5db1b
+12-24 14:40:53.214 16585 26535 W System.err: java.net.SocketTimeoutException: failed to connect to /164.52.223.163 (port 4636) from /192.168.29.223 (port 59660) after 15000ms
+12-24 14:40:53.214 16585 26535 W System.err: 	at libcore.io.IoBridge.connectErrno(IoBridge.java:234)
+12-24 14:40:53.214 16585 26535 W System.err: 	at libcore.io.IoBridge.connect(IoBridge.java:178)
+12-24 14:40:53.214 16585 26535 W System.err: 	at java.net.PlainSocketImpl.socketConnect(PlainSocketImpl.java:142)
+12-24 14:40:53.214 16585 26535 W System.err: 	at java.net.AbstractPlainSocketImpl.doConnect(AbstractPlainSocketImpl.java:390)
+12-24 14:40:53.214 16585 26535 W System.err: 	at java.net.AbstractPlainSocketImpl.connectToAddress(AbstractPlainSocketImpl.java:230)
+12-24 14:40:53.214 16585 26535 W System.err: 	at java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:212)
+12-24 14:40:53.214 16585 26535 W System.err: 	at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:436)
+12-24 14:40:53.214 16585 26535 W System.err: 	at java.net.Socket.connect(Socket.java:646)
+12-24 14:40:53.214 16585 26535 W System.err: 	at com.android.okhttp.internal.Platform.connectSocket(Platform.java:182)
+12-24 14:40:53.215 16585 26535 W System.err: 	at com.android.okhttp.internal.io.RealConnection.connectSocket(RealConnection.java:143)
+12-24 14:40:53.215 16585 26535 W System.err: 	at com.android.okhttp.internal.io.RealConnection.connect(RealConnection.java:114)
+12-24 14:40:53.215 16585 26535 W System.err: 	at com.android.okhttp.internal.http.StreamAllocation.findConnection(StreamAllocation.java:186)
+12-24 14:40:53.215 16585 26535 W System.err: 	at com.android.okhttp.internal.http.StreamAllocation.findHealthyConnection(StreamAllocation.java:128)
+12-24 14:40:53.215 16585 26535 W System.err: 	at com.android.okhttp.internal.http.StreamAllocation.newStream(StreamAllocation.java:97)
+12-24 14:40:53.215 16585 26535 W System.err: 	at com.android.okhttp.internal.http.HttpEngine.connect(HttpEngine.java:289)
+12-24 14:40:53.215 16585 26535 W System.err: 	at com.android.okhttp.internal.http.HttpEngine.sendRequest(HttpEngine.java:232)
+12-24 14:40:53.215 16585 26535 W System.err: 	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.execute(HttpURLConnectionImpl.java:465)
+12-24 14:40:53.215 16585 26535 W System.err: 	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.connect(HttpURLConnectionImpl.java:131)
+12-24 14:40:53.215 16585 26535 W System.err: 	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.getOutputStream(HttpURLConnectionImpl.java:262)
+12-24 14:40:53.215 16585 26535 W System.err: 	at com.poxo.tittlifashionapplication.ui.login.LoginActivity.postLoginJson(LoginActivity.kt:323)
+12-24 14:40:53.215 16585 26535 W System.err: 	at com.poxo.tittlifashionapplication.ui.login.LoginActivity.onCreate$lambda$16$lambda$15(LoginActivity.kt:189)
+12-24 14:40:53.215 16585 26535 W System.err: 	at com.poxo.tittlifashionapplication.ui.login.LoginActivity.$r8$lambda$Xz32VlLMl48hetfwRdBO7U_TEF4(LoginActivity.kt:0)
+12-24 14:40:53.215 16585 26535 W System.err: 	at com.poxo.tittlifashionapplication.ui.login.LoginActivity$$ExternalSyntheticLambda7.run(D8$$SyntheticClass:0)
+12-24 14:40:53.215 16585 26535 W System.err: 	at java.lang.Thread.run(Thread.java:1571)
+12-24 14:40:53.216 16585 16585 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@83060c7
+12-24 14:40:57.967 16585 16585 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@8cbccd9
