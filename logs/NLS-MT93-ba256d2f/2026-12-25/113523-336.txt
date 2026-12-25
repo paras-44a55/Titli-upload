@@ -1,0 +1,99 @@
+# pushed 2026-12-25 11:35:23.336 (scheduled)
+# app=2.3 (build 14) device=Newland NLS-MT93 display=MT93-GL_V8.10.002_115006 android=15 (sdk 35) server=http://164.52.223.163:4636 location=TITLI BHILWARA
+# bytes 106776..118976
+
+12-25 11:31:56.228  7033  7295 W System.err: java.net.SocketTimeoutException: failed to connect to /164.52.223.163 (port 4636) from /192.168.29.223 (port 40636) after 15000ms
+12-25 11:31:56.228  7033  7295 W System.err: 	at libcore.io.IoBridge.connectErrno(IoBridge.java:234)
+12-25 11:31:56.228  7033  7295 W System.err: 	at libcore.io.IoBridge.connect(IoBridge.java:178)
+12-25 11:31:56.228  7033  7295 W System.err: 	at java.net.PlainSocketImpl.socketConnect(PlainSocketImpl.java:142)
+12-25 11:31:56.228  7033  7295 W System.err: 	at java.net.AbstractPlainSocketImpl.doConnect(AbstractPlainSocketImpl.java:390)
+12-25 11:31:56.228  7033  7295 W System.err: 	at java.net.AbstractPlainSocketImpl.connectToAddress(AbstractPlainSocketImpl.java:230)
+12-25 11:31:56.228  7033  7295 W System.err: 	at java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:212)
+12-25 11:31:56.228  7033  7295 W System.err: 	at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:436)
+12-25 11:31:56.228  7033  7295 W System.err: 	at java.net.Socket.connect(Socket.java:646)
+12-25 11:31:56.228  7033  7295 W System.err: 	at com.android.okhttp.internal.Platform.connectSocket(Platform.java:182)
+12-25 11:31:56.229  7033  7295 W System.err: 	at com.android.okhttp.internal.io.RealConnection.connectSocket(RealConnection.java:143)
+12-25 11:31:56.229  7033  7295 W System.err: 	at com.android.okhttp.internal.io.RealConnection.connect(RealConnection.java:114)
+12-25 11:31:56.229  7033  7295 W System.err: 	at com.android.okhttp.internal.http.StreamAllocation.findConnection(StreamAllocation.java:186)
+12-25 11:31:56.229  7033  7295 W System.err: 	at com.android.okhttp.internal.http.StreamAllocation.findHealthyConnection(StreamAllocation.java:128)
+12-25 11:31:56.229  7033  7295 W System.err: 	at com.android.okhttp.internal.http.StreamAllocation.newStream(StreamAllocation.java:97)
+12-25 11:31:56.229  7033  7295 W System.err: 	at com.android.okhttp.internal.http.HttpEngine.connect(HttpEngine.java:289)
+12-25 11:31:56.229  7033  7295 W System.err: 	at com.android.okhttp.internal.http.HttpEngine.sendRequest(HttpEngine.java:232)
+12-25 11:31:56.229  7033  7295 W System.err: 	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.execute(HttpURLConnectionImpl.java:465)
+12-25 11:31:56.229  7033  7295 W System.err: 	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.connect(HttpURLConnectionImpl.java:131)
+12-25 11:31:56.229  7033  7295 W System.err: 	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.getOutputStream(HttpURLConnectionImpl.java:262)
+12-25 11:31:56.229  7033  7295 W System.err: 	at com.poxo.tittlifashionapplication.ui.login.LoginActivity.postLoginJson(LoginActivity.kt:323)
+12-25 11:31:56.229  7033  7295 W System.err: 	at com.poxo.tittlifashionapplication.ui.login.LoginActivity.onCreate$lambda$16$lambda$15(LoginActivity.kt:189)
+12-25 11:31:56.229  7033  7295 W System.err: 	at com.poxo.tittlifashionapplication.ui.login.LoginActivity.$r8$lambda$Xz32VlLMl48hetfwRdBO7U_TEF4(LoginActivity.kt:0)
+12-25 11:31:56.229  7033  7295 W System.err: 	at com.poxo.tittlifashionapplication.ui.login.LoginActivity$$ExternalSyntheticLambda7.run(D8$$SyntheticClass:0)
+12-25 11:31:56.229  7033  7295 W System.err: 	at java.lang.Thread.run(Thread.java:1571)
+12-25 11:31:56.230  7033  7033 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@abdce7b
+12-25 11:32:32.748  7033  7033 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@bcf31d0
+12-25 11:32:49.713  7033  7384 W System.err: java.net.SocketTimeoutException: failed to connect to /164.52.223.163 (port 4636) from /192.168.29.223 (port 48724) after 15000ms
+12-25 11:32:49.714  7033  7384 W System.err: 	at libcore.io.IoBridge.connectErrno(IoBridge.java:234)
+12-25 11:32:49.714  7033  7384 W System.err: 	at libcore.io.IoBridge.connect(IoBridge.java:178)
+12-25 11:32:49.714  7033  7384 W System.err: 	at java.net.PlainSocketImpl.socketConnect(PlainSocketImpl.java:142)
+12-25 11:32:49.714  7033  7384 W System.err: 	at java.net.AbstractPlainSocketImpl.doConnect(AbstractPlainSocketImpl.java:390)
+12-25 11:32:49.714  7033  7384 W System.err: 	at java.net.AbstractPlainSocketImpl.connectToAddress(AbstractPlainSocketImpl.java:230)
+12-25 11:32:49.714  7033  7384 W System.err: 	at java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:212)
+12-25 11:32:49.714  7033  7384 W System.err: 	at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:436)
+12-25 11:32:49.714  7033  7384 W System.err: 	at java.net.Socket.connect(Socket.java:646)
+12-25 11:32:49.714  7033  7384 W System.err: 	at com.android.okhttp.internal.Platform.connectSocket(Platform.java:182)
+12-25 11:32:49.714  7033  7384 W System.err: 	at com.android.okhttp.internal.io.RealConnection.connectSocket(RealConnection.java:143)
+12-25 11:32:49.714  7033  7384 W System.err: 	at com.android.okhttp.internal.io.RealConnection.connect(RealConnection.java:114)
+12-25 11:32:49.714  7033  7384 W System.err: 	at com.android.okhttp.internal.http.StreamAllocation.findConnection(StreamAllocation.java:186)
+12-25 11:32:49.714  7033  7384 W System.err: 	at com.android.okhttp.internal.http.StreamAllocation.findHealthyConnection(StreamAllocation.java:128)
+12-25 11:32:49.714  7033  7384 W System.err: 	at com.android.okhttp.internal.http.StreamAllocation.newStream(StreamAllocation.java:97)
+12-25 11:32:49.715  7033  7384 W System.err: 	at com.android.okhttp.internal.http.HttpEngine.connect(HttpEngine.java:289)
+12-25 11:32:49.715  7033  7384 W System.err: 	at com.android.okhttp.internal.http.HttpEngine.sendRequest(HttpEngine.java:232)
+12-25 11:32:49.715  7033  7384 W System.err: 	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.execute(HttpURLConnectionImpl.java:465)
+12-25 11:32:49.715  7033  7384 W System.err: 	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.connect(HttpURLConnectionImpl.java:131)
+12-25 11:32:49.715  7033  7384 W System.err: 	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.getOutputStream(HttpURLConnectionImpl.java:262)
+12-25 11:32:49.715  7033  7384 W System.err: 	at com.poxo.tittlifashionapplication.ui.login.LoginActivity.postLoginJson(LoginActivity.kt:323)
+12-25 11:32:49.715  7033  7384 W System.err: 	at com.poxo.tittlifashionapplication.ui.login.LoginActivity.onCreate$lambda$16$lambda$15(LoginActivity.kt:189)
+12-25 11:32:49.715  7033  7384 W System.err: 	at com.poxo.tittlifashionapplication.ui.login.LoginActivity.$r8$lambda$Xz32VlLMl48hetfwRdBO7U_TEF4(LoginActivity.kt:0)
+12-25 11:32:49.715  7033  7384 W System.err: 	at com.poxo.tittlifashionapplication.ui.login.LoginActivity$$ExternalSyntheticLambda7.run(D8$$SyntheticClass:0)
+12-25 11:32:49.715  7033  7384 W System.err: 	at java.lang.Thread.run(Thread.java:1571)
+12-25 11:32:49.716  7033  7033 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@3fbe6d5
+12-25 11:32:56.149  7033  7033 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@347a002
+12-25 11:32:58.003  7033  7033 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@4384ece
+2026-12-25 11:34:53.316  I  Session: app=2.3 (build 14) device=Newland NLS-MT93 display=MT93-GL_V8.10.002_115006 android=15 (sdk 35) server=<not configured> location=TITLI BHILWARA
+2026-12-25 11:34:53.328  I  LogUploader: Automatic log push on: paras-44a55/Titli-upload@log every 30 min as NLS-MT93-ba256d2f
+2026-12-25 11:34:53.355  I  Net: wifi connected
+2026-12-25 11:34:53.368  I  Net: wifi has internet (rssi -34 dBm)
+--------- beginning of main
+12-25 11:34:53.361  7915  7941 W QT      : qt_process_init() called
+12-25 11:34:53.362  7915  7941 E QT      : [QT]file does not exist
+12-25 11:34:53.362  7915  7941 W QT      : Support!!
+12-25 11:34:53.607  7915  7915 W HWUI    : Unknown dataspace 0
+12-25 11:34:53.765  7915  7939 W libc    : Access denied finding property "vendor.mbrain.enabled"
+12-25 11:34:53.790  7915  7939 W libc    : Access denied finding property "vendor.mbrain.enabled"
+12-25 11:35:01.622  7915  7943 W System.err: java.net.SocketTimeoutException: failed to connect to /164.52.223.163 (port 4636) from /192.168.29.223 (port 51784) after 8000ms
+12-25 11:35:01.628  7915  7943 W System.err: 	at libcore.io.IoBridge.connectErrno(IoBridge.java:234)
+12-25 11:35:01.628  7915  7943 W System.err: 	at libcore.io.IoBridge.connect(IoBridge.java:178)
+12-25 11:35:01.628  7915  7943 W System.err: 	at java.net.PlainSocketImpl.socketConnect(PlainSocketImpl.java:142)
+12-25 11:35:01.628  7915  7943 W System.err: 	at java.net.AbstractPlainSocketImpl.doConnect(AbstractPlainSocketImpl.java:390)
+12-25 11:35:01.628  7915  7943 W System.err: 	at java.net.AbstractPlainSocketImpl.connectToAddress(AbstractPlainSocketImpl.java:230)
+12-25 11:35:01.628  7915  7943 W System.err: 	at java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:212)
+12-25 11:35:01.629  7915  7943 W System.err: 	at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:436)
+12-25 11:35:01.629  7915  7943 W System.err: 	at java.net.Socket.connect(Socket.java:646)
+12-25 11:35:01.629  7915  7943 W System.err: 	at com.android.okhttp.internal.Platform.connectSocket(Platform.java:182)
+12-25 11:35:01.629  7915  7943 W System.err: 	at com.android.okhttp.internal.io.RealConnection.connectSocket(RealConnection.java:143)
+12-25 11:35:01.629  7915  7943 W System.err: 	at com.android.okhttp.internal.io.RealConnection.connect(RealConnection.java:114)
+12-25 11:35:01.629  7915  7943 W System.err: 	at com.android.okhttp.internal.http.StreamAllocation.findConnection(StreamAllocation.java:186)
+12-25 11:35:01.630  7915  7943 W System.err: 	at com.android.okhttp.internal.http.StreamAllocation.findHealthyConnection(StreamAllocation.java:128)
+12-25 11:35:01.630  7915  7943 W System.err: 	at com.android.okhttp.internal.http.StreamAllocation.newStream(StreamAllocation.java:97)
+12-25 11:35:01.630  7915  7943 W System.err: 	at com.android.okhttp.internal.http.HttpEngine.connect(HttpEngine.java:289)
+12-25 11:35:01.630  7915  7943 W System.err: 	at com.android.okhttp.internal.http.HttpEngine.sendRequest(HttpEngine.java:232)
+12-25 11:35:01.630  7915  7943 W System.err: 	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.execute(HttpURLConnectionImpl.java:465)
+12-25 11:35:01.631  7915  7943 W System.err: 	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.getResponse(HttpURLConnectionImpl.java:411)
+12-25 11:35:01.631  7915  7943 W System.err: 	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.getResponseCode(HttpURLConnectionImpl.java:542)
+12-25 11:35:01.631  7915  7943 W System.err: 	at com.poxo.tittlifashionapplication.ui.login.LoginActivity.checkBaseUrlAndLoadDevices$lambda$28(LoginActivity.kt:395)
+12-25 11:35:01.631  7915  7943 W System.err: 	at com.poxo.tittlifashionapplication.ui.login.LoginActivity.$r8$lambda$nxYQi5EMqmj3SGEKoN4CwSW-lYY(LoginActivity.kt:0)
+12-25 11:35:01.632  7915  7943 W System.err: 	at com.poxo.tittlifashionapplication.ui.login.LoginActivity$$ExternalSyntheticLambda18.run(D8$$SyntheticClass:0)
+12-25 11:35:01.632  7915  7943 W System.err: 	at java.lang.Thread.run(Thread.java:1571)
+12-25 11:35:12.632  7915  8026 W InteractionJankMonitor: Initializing without READ_DEVICE_CONFIG permission. enabled=false, interval=1, missedFrameThreshold=3, frameTimeThreshold=64, package=com.poxo.tittlifashionapplication
+12-25 11:35:16.389  7915  7923 W System  : A resource failed to call close. 
+12-25 11:35:16.390  7915  7923 W System  : A resource failed to call SQLiteConnectionPool.close. 
+12-25 11:35:16.390  7915  7923 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-25 11:35:16.391  7915  7923 W System  : A resource failed to call SQLiteConnection.close. 
