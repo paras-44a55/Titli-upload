@@ -1,0 +1,91 @@
+# pushed 2026-12-30 19:57:36.811 (scheduled)
+# app=2.4 (build 15) device=alps SD60RT display=V.SD60RT.2.1.29.2019120516 android=8.1.0 (sdk 27) server=http://10.5.50.171:5190 location=TITLI FASHIONS SURAT
+# bytes 194090..202927
+
+12-30 19:34:28.513 21727 21737 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-30 19:34:28.548 21727 21737 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-30 19:35:04.386 21727 21763 W OkHttpClient: A connection to https://api.github.com/ was leaked. Did you forget to close a response body?
+12-30 19:35:11.959 21727 21737 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-30 19:35:11.961 21727 21737 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-30 19:36:16.661 21727 21727 W StaticLayout: maxLineHeight should not be -1.  maxLines:2 lineCount:2
+12-30 19:36:16.723 21727 21727 W StaticLayout: maxLineHeight should not be -1.  maxLines:2 lineCount:2
+12-30 19:36:24.979 21727 21727 W StaticLayout: maxLineHeight should not be -1.  maxLines:2 lineCount:2
+12-30 19:36:24.981 21727 21727 W StaticLayout: maxLineHeight should not be -1.  maxLines:2 lineCount:2
+12-30 19:36:34.577 21727 21737 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+2026-12-30 19:36:48.871  I  ProductSync: unmapped for location 4 needed 6 page(s): 1165 row(s), server reported 1165
+12-30 19:38:06.454 21727 21727 W StaticLayout: maxLineHeight should not be -1.  maxLines:2 lineCount:2
+12-30 19:38:06.496 21727 21727 W StaticLayout: maxLineHeight should not be -1.  maxLines:2 lineCount:2
+12-30 19:38:14.390 21727 21727 W StaticLayout: maxLineHeight should not be -1.  maxLines:2 lineCount:2
+12-30 19:38:14.391 21727 21727 W StaticLayout: maxLineHeight should not be -1.  maxLines:2 lineCount:2
+12-30 19:38:30.727 21727 21737 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-30 19:38:30.788 21727 21737 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+2026-12-30 19:38:46.371  I  ProductSync: unmapped for location 1 needed 6 page(s): 1165 row(s), server reported 1165
+2026-12-30 19:43:34.308  E  ProductSync: mapped page 1 failed: HTTP 0 
+java.net.SocketTimeoutException: timeout
+	at com.android.okhttp.okio.Okio$3.newTimeoutException(Okio.java:212)
+	at com.android.okhttp.okio.AsyncTimeout.exit(AsyncTimeout.java:261)
+	at com.android.okhttp.okio.AsyncTimeout$2.read(AsyncTimeout.java:215)
+	at com.android.okhttp.okio.RealBufferedSource.indexOf(RealBufferedSource.java:306)
+	at com.android.okhttp.okio.RealBufferedSource.indexOf(RealBufferedSource.java:300)
+	at com.android.okhttp.okio.RealBufferedSource.readUtf8LineStrict(RealBufferedSource.java:196)
+	at com.android.okhttp.internal.http.Http1xStream.readResponse(Http1xStream.java:186)
+	at com.android.okhttp.internal.http.Http1xStream.readResponseHeaders(Http1xStream.java:127)
+	at com.android.okhttp.internal.http.HttpEngine.readNetworkResponse(HttpEngine.java:763)
+	at com.android.okhttp.internal.http.HttpEngine.readResponse(HttpEngine.java:635)
+	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.execute(HttpURLConnectionImpl.java:471)
+	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.getResponse(HttpURLConnectionImpl.java:407)
+	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.getResponseCode(HttpURLConnectionImpl.java:538)
+	at com.poxo.tittlifashionapplication.data.ApiEngine$Companion.exchange(ApiEngine.kt:160)
+	at com.poxo.tittlifashionapplication.data.ApiEngine.send(ApiEngine.kt:66)
+	at com.poxo.tittlifashionapplication.data.ApiClient.get(ApiClient.kt:18)
+	at com.poxo.tittlifashionapplication.data.ProductSync.fetchAll(ProductSync.kt:268)
+	at com.poxo.tittlifashionapplication.data.ProductSync.fetchAll$default(ProductSync.kt:231)
+	at com.poxo.tittlifashionapplication.ui.sync.SyncDataActivity.fetchProducts(SyncDataActivity.kt:236)
+	at com.poxo.tittlifashionapplication.ui.sync.SyncDataActivity.startSync$lambda$17(SyncDataActivity.kt:190)
+	at com.poxo.tittlifashionapplication.ui.sync.SyncDataActivity.$r8$lambda$GVntOIzG3TbbZmTBeeGJU7f8BLg(Unknown Source:0)
+	at com.poxo.tittlifashionapplication.ui.sync.SyncDataActivity$$ExternalSyntheticLambda13.run(D8$$SyntheticClass:0)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1162)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:636)
+	at java.lang.Thread.run(Thread.java:764)
+Caused by: java.net.SocketException: Socket closed
+	at java.net.SocketInputStream.read(SocketInputStream.java:203)
+	at java.net.SocketInputStream.read(SocketInputStream.java:139)
+	at com.android.okhttp.okio.Okio$2.read(Okio.java:136)
+	at com.android.okhttp.okio.AsyncTimeout$2.read(AsyncTimeout.java:211)
+	... 22 more
+2026-12-30 19:48:34.299  E  ProductSync: mapped page 1 failed: HTTP 0 
+java.net.SocketTimeoutException: timeout
+	at com.android.okhttp.okio.Okio$3.newTimeoutException(Okio.java:212)
+	at com.android.okhttp.okio.AsyncTimeout.exit(AsyncTimeout.java:261)
+	at com.android.okhttp.okio.AsyncTimeout$2.read(AsyncTimeout.java:215)
+	at com.android.okhttp.okio.RealBufferedSource.indexOf(RealBufferedSource.java:306)
+	at com.android.okhttp.okio.RealBufferedSource.indexOf(RealBufferedSource.java:300)
+	at com.android.okhttp.okio.RealBufferedSource.readUtf8LineStrict(RealBufferedSource.java:196)
+	at com.android.okhttp.internal.http.Http1xStream.readResponse(Http1xStream.java:186)
+	at com.android.okhttp.internal.http.Http1xStream.readResponseHeaders(Http1xStream.java:127)
+	at com.android.okhttp.internal.http.HttpEngine.readNetworkResponse(HttpEngine.java:763)
+	at com.android.okhttp.internal.http.HttpEngine.readResponse(HttpEngine.java:635)
+	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.execute(HttpURLConnectionImpl.java:471)
+	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.getResponse(HttpURLConnectionImpl.java:407)
+	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.getResponseCode(HttpURLConnectionImpl.java:538)
+	at com.poxo.tittlifashionapplication.data.ApiEngine$Companion.exchange(ApiEngine.kt:160)
+	at com.poxo.tittlifashionapplication.data.ApiEngine.send(ApiEngine.kt:66)
+	at com.poxo.tittlifashionapplication.data.ApiClient.get(ApiClient.kt:18)
+	at com.poxo.tittlifashionapplication.data.ProductSync.fetchAll(ProductSync.kt:268)
+	at com.poxo.tittlifashionapplication.data.ProductSync.fetchAll$default(ProductSync.kt:231)
+	at com.poxo.tittlifashionapplication.ui.sync.SyncDataActivity.fetchProducts(SyncDataActivity.kt:236)
+	at com.poxo.tittlifashionapplication.ui.sync.SyncDataActivity.startSync$lambda$17(SyncDataActivity.kt:190)
+	at com.poxo.tittlifashionapplication.ui.sync.SyncDataActivity.$r8$lambda$GVntOIzG3TbbZmTBeeGJU7f8BLg(Unknown Source:0)
+	at com.poxo.tittlifashionapplication.ui.sync.SyncDataActivity$$ExternalSyntheticLambda13.run(D8$$SyntheticClass:0)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1162)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:636)
+	at java.lang.Thread.run(Thread.java:764)
+Caused by: java.net.SocketException: Socket closed
+	at java.net.SocketInputStream.read(SocketInputStream.java:203)
+	at java.net.SocketInputStream.read(SocketInputStream.java:139)
+	at com.android.okhttp.okio.Okio$2.read(Okio.java:136)
+	at com.android.okhttp.okio.AsyncTimeout$2.read(AsyncTimeout.java:211)
+	... 22 more
+12-30 19:53:25.746 21727 21727 W AudioTrack: Client adjusted notificationFrames from 1024 to 256 for frameCount 960
+2026-12-30 19:53:26.709  I  UhfSession: UHF reader powered up
+2026-12-30 19:56:50.033  I  UhfSession: UHF reader powered down: idle for 3 min
