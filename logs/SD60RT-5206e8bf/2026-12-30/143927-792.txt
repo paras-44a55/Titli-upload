@@ -1,0 +1,33 @@
+# pushed 2026-12-30 14:39:27.792 (scheduled)
+# app=2.3 (build 14) device=alps SD60RT display=V.SD60RT.2.1.29.2019120516 android=8.1.0 (sdk 27) server=http://164.52.223.163:4636 location=TITLI BHILWARA
+# bytes 172676..176255
+
+2026-12-30 14:38:57.743  I  Session: app=2.3 (build 14) device=alps SD60RT display=V.SD60RT.2.1.29.2019120516 android=8.1.0 (sdk 27) server=<not configured> location=TITLI BHILWARA
+2026-12-30 14:38:57.763  I  LogUploader: Automatic log push on: paras-44a55/Titli-upload@log every 30 min as SD60RT-5206e8bf
+2026-12-30 14:38:57.774  I  Net: wifi connected
+2026-12-30 14:38:57.778  I  Net: wifi has internet (rssi -53 dBm)
+--------- beginning of main
+12-30 14:39:06.508  7490  7522 W System.err: java.net.SocketTimeoutException: failed to connect to /164.52.223.163 (port 4636) from /10.5.49.221 (port 40880) after 8000ms
+12-30 14:39:06.509  7490  7522 W System.err: 	at libcore.io.IoBridge.connectErrno(IoBridge.java:185)
+12-30 14:39:06.509  7490  7522 W System.err: 	at libcore.io.IoBridge.connect(IoBridge.java:130)
+12-30 14:39:06.509  7490  7522 W System.err: 	at java.net.PlainSocketImpl.socketConnect(PlainSocketImpl.java:129)
+12-30 14:39:06.509  7490  7522 W System.err: 	at java.net.AbstractPlainSocketImpl.doConnect(AbstractPlainSocketImpl.java:356)
+12-30 14:39:06.509  7490  7522 W System.err: 	at java.net.AbstractPlainSocketImpl.connectToAddress(AbstractPlainSocketImpl.java:200)
+12-30 14:39:06.510  7490  7522 W System.err: 	at java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:182)
+12-30 14:39:06.510  7490  7522 W System.err: 	at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:357)
+12-30 14:39:06.510  7490  7522 W System.err: 	at java.net.Socket.connect(Socket.java:626)
+12-30 14:39:06.510  7490  7522 W System.err: 	at com.android.okhttp.internal.Platform.connectSocket(Platform.java:145)
+12-30 14:39:06.510  7490  7522 W System.err: 	at com.android.okhttp.internal.io.RealConnection.connectSocket(RealConnection.java:141)
+12-30 14:39:06.510  7490  7522 W System.err: 	at com.android.okhttp.internal.io.RealConnection.connect(RealConnection.java:112)
+12-30 14:39:06.510  7490  7522 W System.err: 	at com.android.okhttp.internal.http.StreamAllocation.findConnection(StreamAllocation.java:184)
+12-30 14:39:06.510  7490  7522 W System.err: 	at com.android.okhttp.internal.http.StreamAllocation.findHealthyConnection(StreamAllocation.java:126)
+12-30 14:39:06.510  7490  7522 W System.err: 	at com.android.okhttp.internal.http.StreamAllocation.newStream(StreamAllocation.java:95)
+12-30 14:39:06.510  7490  7522 W System.err: 	at com.android.okhttp.internal.http.HttpEngine.connect(HttpEngine.java:299)
+12-30 14:39:06.511  7490  7522 W System.err: 	at com.android.okhttp.internal.http.HttpEngine.sendRequest(HttpEngine.java:237)
+12-30 14:39:06.511  7490  7522 W System.err: 	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.execute(HttpURLConnectionImpl.java:461)
+12-30 14:39:06.511  7490  7522 W System.err: 	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.getResponse(HttpURLConnectionImpl.java:407)
+12-30 14:39:06.511  7490  7522 W System.err: 	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.getResponseCode(HttpURLConnectionImpl.java:538)
+12-30 14:39:06.511  7490  7522 W System.err: 	at com.poxo.tittlifashionapplication.ui.login.LoginActivity.checkBaseUrlAndLoadDevices$lambda$28(LoginActivity.kt:395)
+12-30 14:39:06.511  7490  7522 W System.err: 	at com.poxo.tittlifashionapplication.ui.login.LoginActivity.$r8$lambda$nxYQi5EMqmj3SGEKoN4CwSW-lYY(Unknown Source:0)
+12-30 14:39:06.511  7490  7522 W System.err: 	at com.poxo.tittlifashionapplication.ui.login.LoginActivity$$ExternalSyntheticLambda18.run(D8$$SyntheticClass:0)
+12-30 14:39:06.511  7490  7522 W System.err: 	at java.lang.Thread.run(Thread.java:764)
