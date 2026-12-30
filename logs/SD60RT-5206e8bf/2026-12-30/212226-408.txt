@@ -1,0 +1,31 @@
+# pushed 2026-12-30 21:22:26.408 (scheduled)
+# app=2.4 (build 15) device=alps SD60RT display=V.SD60RT.2.1.29.2019120516 android=8.1.0 (sdk 27) server=http://10.5.50.171:5190 location=TITLI FASHIONS SURAT
+# bytes 239982..243693
+
+12-30 20:53:59.457 29129 29139 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.poxo.tittlifashionapplication/databases/titliFashion' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-30 20:54:03.501 29129 30242 W System.err: java.net.SocketTimeoutException: failed to connect to /10.5.50.171 (port 5190) from /10.5.49.221 (port 33760) after 8000ms
+12-30 20:54:03.502 29129 30242 W System.err: 	at libcore.io.IoBridge.connectErrno(IoBridge.java:185)
+12-30 20:54:03.502 29129 30242 W System.err: 	at libcore.io.IoBridge.connect(IoBridge.java:130)
+12-30 20:54:03.502 29129 30242 W System.err: 	at java.net.PlainSocketImpl.socketConnect(PlainSocketImpl.java:129)
+12-30 20:54:03.502 29129 30242 W System.err: 	at java.net.AbstractPlainSocketImpl.doConnect(AbstractPlainSocketImpl.java:356)
+12-30 20:54:03.502 29129 30242 W System.err: 	at java.net.AbstractPlainSocketImpl.connectToAddress(AbstractPlainSocketImpl.java:200)
+12-30 20:54:03.502 29129 30242 W System.err: 	at java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:182)
+12-30 20:54:03.502 29129 30242 W System.err: 	at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:357)
+12-30 20:54:03.502 29129 30242 W System.err: 	at java.net.Socket.connect(Socket.java:626)
+12-30 20:54:03.503 29129 30242 W System.err: 	at com.android.okhttp.internal.Platform.connectSocket(Platform.java:145)
+12-30 20:54:03.503 29129 30242 W System.err: 	at com.android.okhttp.internal.io.RealConnection.connectSocket(RealConnection.java:141)
+12-30 20:54:03.503 29129 30242 W System.err: 	at com.android.okhttp.internal.io.RealConnection.connect(RealConnection.java:112)
+12-30 20:54:03.503 29129 30242 W System.err: 	at com.android.okhttp.internal.http.StreamAllocation.findConnection(StreamAllocation.java:184)
+12-30 20:54:03.503 29129 30242 W System.err: 	at com.android.okhttp.internal.http.StreamAllocation.findHealthyConnection(StreamAllocation.java:126)
+12-30 20:54:03.503 29129 30242 W System.err: 	at com.android.okhttp.internal.http.StreamAllocation.newStream(StreamAllocation.java:95)
+12-30 20:54:03.503 29129 30242 W System.err: 	at com.android.okhttp.internal.http.HttpEngine.connect(HttpEngine.java:299)
+12-30 20:54:03.503 29129 30242 W System.err: 	at com.android.okhttp.internal.http.HttpEngine.sendRequest(HttpEngine.java:237)
+12-30 20:54:03.503 29129 30242 W System.err: 	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.execute(HttpURLConnectionImpl.java:461)
+12-30 20:54:03.503 29129 30242 W System.err: 	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.getResponse(HttpURLConnectionImpl.java:407)
+12-30 20:54:03.503 29129 30242 W System.err: 	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.getResponseCode(HttpURLConnectionImpl.java:538)
+12-30 20:54:03.504 29129 30242 W System.err: 	at com.poxo.tittlifashionapplication.ui.login.LoginActivity.checkBaseUrlAndLoadDevices$lambda$30(LoginActivity.kt:390)
+12-30 20:54:03.504 29129 30242 W System.err: 	at com.poxo.tittlifashionapplication.ui.login.LoginActivity.$r8$lambda$O4JEJraQFt_hbBhxG_FhN89Lc-k(Unknown Source:0)
+12-30 20:54:03.504 29129 30242 W System.err: 	at com.poxo.tittlifashionapplication.ui.login.LoginActivity$$ExternalSyntheticLambda19.run(D8$$SyntheticClass:0)
+12-30 20:54:03.504 29129 30242 W System.err: 	at java.lang.Thread.run(Thread.java:764)
+12-30 20:55:50.302 29129 29743 W OkHttpClient: A connection to https://api.github.com/ was leaked. Did you forget to close a response body?
+12-30 20:55:50.303 29129 29743 W OkHttpClient: A connection to https://api.github.com/ was leaked. Did you forget to close a response body?
